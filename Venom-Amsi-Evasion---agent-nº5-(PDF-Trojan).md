@@ -18,3 +18,10 @@ uses wine32 + ResourceHacker.exe to be abble to replace the binary.exe icon to c
 - GCC (mingw32)
 - Wine (32bits)
   - ResourceHacker.exe
+
+
+### GCC Manual Install
+
+### Wine (32its) Install
+
+### ResourceHacker Install
