@@ -32,7 +32,7 @@ uses wine32 + ResourceHacker.exe to be abble to replace the binary.exe icon to c
 
 <br /><br />
 
-### Wine (32its) Install
+### Wine (32bits) Install
 **Description:** Wine (32bits) its required for venom to be able to execute the Server.exe thats going to recive the tcp connection<br />
 **`Remark:`** venom requires the use of **wine (32its)** because the Server/Client are x86 architecture compiled binarys<br /><br />
 
@@ -63,6 +63,11 @@ uses wine32 + ResourceHacker.exe to be abble to replace the binary.exe icon to c
   - `sudo WINEARCH=win32 WINEPREFIX=/root/.wine32 winecfg`
   - `cd venom/bin`
   - `wine msiexec /i wine-mono-4.9.4.msi`
+
+- How to revert wine32 (32bits) to use x64 architecture again ?
+```
+sudo WINEARCH=win64 WINEPREFIX=/root/.wine winecfg
+```
 
 <br /><br />
 
