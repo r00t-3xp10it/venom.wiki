@@ -36,14 +36,14 @@ uses wine32 + ResourceHacker.exe to be abble to replace the binary.exe icon to c
 **Description:** Wine (32bits) its required for venom to be able to execute the Server.exe thats going to recive the tcp connection<br />
 **`Remark:`** venom requires the use of **wine (32its)** because the Server/Client are x86 architecture compiled binarys<br /><br />
 
-- **x86 (32bits) Architectures:**
-  - Install Wine
+**x86 (32bits) Architectures:**
+- Install Wine
 ```
   sudo apt-get update && apt-get install wine
   winecfg
 ```
 
-  - Install wine-mono
+- Install wine-mono
 ```
   cd venom/bin
   wine msiexec /i wine-mono-4.9.4.msi
