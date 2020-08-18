@@ -10,3 +10,5 @@ the Client.exe (reverse tcp shell) from attacker's apache2 webserver using Power
 
 
 ### Social engineering
+This Module has created to allow attacker's to deliver one binary.exe disguised as one PDF document. for this effect venom<br />
+uses wine32 + ResourceHacker.exe to be abble to replace the binary.exe icon to conrrespond to one pdf document.
