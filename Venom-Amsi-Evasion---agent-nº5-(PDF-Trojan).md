@@ -95,3 +95,11 @@ venom uses wine32 + ResourceHacker.exe to be able to replace the binary.exe icon
 ```
 
 <br /><br />
+
+---
+
+<br />
+
+### Final Notes:
+
+<br /><br />
