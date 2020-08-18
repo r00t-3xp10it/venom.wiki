@@ -4,9 +4,9 @@
 **Module:** `venom (main menu) => Categorie nº8 (Amsi Evasion) => Agent nº5 (PDF Trojan)`<br /><br />
 
 ### Description
-This Venom module will ask the attacker to insert a PDF document, create a C program that will be compiled with the help<br />
-of GCC (mingw32) into a binary.exe where is main task its to download and run the attacker Legitimate PDF document and<br />
-the Client.exe (reverse tcp shell) from attacker's apache2 webserver using PowerShell interpreter to execute commands.<br /><br />
+This Venom module will ask the attacker to insert a PDF document, create a [C program](https://gist.github.com/r00t-3xp10it/001fb01363e4b2b7ffab447cfe9090eb) that will be compiled with the help<br />
+of [GCC (mingw32)](gfg) into a binary.exe where is main task its to download and run the attacker Legitimate PDF document and<br />
+the [Client.exe (reverse tcp shell)](gft) from attacker's apache2 webserver using PowerShell interpreter to execute commands.<br /><br />
 
 
 ### Social engineering
