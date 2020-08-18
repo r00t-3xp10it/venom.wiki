@@ -38,12 +38,16 @@ uses wine32 + ResourceHacker.exe to be abble to replace the binary.exe icon to c
 
 - **x86 (32bits) Architectures:**
   - Install Wine
-  - `sudo apt-get update && apt-get install wine`
-  - `winecfg`
+```
+  sudo apt-get update && apt-get install wine
+  winecfg
+```
 
   - Install wine-mono
-  - `cd venom/bin`
-  - `wine msiexec /i wine-mono-4.9.4.msi`
+```
+  cd venom/bin
+  wine msiexec /i wine-mono-4.9.4.msi
+```
 
 <br />
 
