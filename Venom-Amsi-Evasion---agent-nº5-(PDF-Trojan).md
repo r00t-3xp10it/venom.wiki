@@ -11,8 +11,8 @@ the [Client.exe (reverse tcp shell)](https://github.com/r00t-3xp10it/venom/tree/
 
 
 ### Social engineering
-This Module has created to allow attacker's to deliver one binary.exe disguised as one PDF document. for this effect venom<br />
-uses wine32 + ResourceHacker.exe to be abble to replace the binary.exe icon to conrrespond to one pdf document.<br /><br />
+This module was created to allow the attacker to deliver a binary.exe disguised as a PDF document. for this effect,<br />
+venom uses wine32 + ResourceHacker.exe to be able to replace the binary.exe icon to match a pdf document icon.<br /><br />
 
 
 ### Module Dependencies
