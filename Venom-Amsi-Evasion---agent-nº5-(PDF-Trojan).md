@@ -24,6 +24,12 @@ venom uses wine32 + ResourceHacker.exe to be able to replace the binary.exe icon
 
 ---
 
+### Module screenshots
+
+<br />
+
+---
+
 <br />
 
 ### GCC Manual Install
