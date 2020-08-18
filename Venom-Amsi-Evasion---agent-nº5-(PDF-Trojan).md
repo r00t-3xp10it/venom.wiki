@@ -86,6 +86,7 @@ uses wine32 + ResourceHacker.exe to be abble to replace the binary.exe icon to c
 
 ### ResourceHacker Install (x86|x64)
 **Description:** ResourceHacker.exe its required for venom to be able to replace the dropper.exe icon for one pdf icon.<br />
+**`Remark:`** Install ResourceHacker under **`Program Files`** folder ..not **`Program Files (x86)`**<br />
 
 - Install ResourceHacker
 ```
