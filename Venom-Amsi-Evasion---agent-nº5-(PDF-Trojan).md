@@ -5,5 +5,5 @@
 
 ### Description
 This Venom module will ask the attacker to insert a PDF document, create a C program that will be compiled with the help<br />
-of GCC (mingw32) into a binary.exe where your main task is to download and run the attacker Legitimate PDF document and<br />
-Client.exe (reverse tcp shell) using the PowerShell interpreter to execute commands.<br /><br />
+of GCC (mingw32) into a binary.exe where is main task its to download and run the attacker Legitimate PDF document and<br />
+the Client.exe (reverse tcp shell) using the PowerShell interpreter to execute commands.<br /><br />
