@@ -33,10 +33,8 @@ uses wine32 + ResourceHacker.exe to be abble to replace the binary.exe icon to c
 <br /><br />
 
 ### Wine (32its) Install
-**Description:** Wine (32bits) its required for venom to be able to execute the Server.exe thats going to recive the tcp connaction<br />
+**Description:** Wine (32bits) its required for venom to be able to execute the Server.exe thats going to recive the tcp connection<br />
 **`Remark:`** venom requires the use of **wine (32its)** because the Server/Client are x86 architecture compiled binarys<br /><br />
-
-<br /><br />
 
 - **x86 (32bits) Architectures:**
   - `sudo apt-get update && apt-get install wine`
