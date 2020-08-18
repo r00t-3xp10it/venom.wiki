@@ -49,7 +49,7 @@ uses wine32 + ResourceHacker.exe to be abble to replace the binary.exe icon to c
   wine msiexec /i wine-mono-4.9.4.msi
 ```
 
-<br />
+<br /><br />
 
 **x64 (64bits) Architectures:**
 - Install Wine
@@ -87,8 +87,10 @@ uses wine32 + ResourceHacker.exe to be abble to replace the binary.exe icon to c
 ### ResourceHacker Install (x86|x64)
 **Description:** ResourceHacker.exe its required for venom to be able to replace the dropper.exe icon for one pdf icon.<br />
 
-  - Install ResourceHacker
-  - `cd venom/bin`
-  - `wine reshacker_setup.exe`
+- Install ResourceHacker
+```
+  cd venom/bin
+  wine reshacker_setup.exe
+```
 
 <br /><br />
