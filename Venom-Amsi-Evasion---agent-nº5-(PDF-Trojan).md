@@ -15,8 +15,6 @@ uses wine32 + ResourceHacker.exe to be abble to replace the binary.exe icon to c
 
 <br /><br />
 
----
-
 ### Module Dependencies
 - GCC (mingw32)
 - Wine (32bits)
@@ -26,6 +24,10 @@ uses wine32 + ResourceHacker.exe to be abble to replace the binary.exe icon to c
 <br /><br />
 
 ### GCC Manual Install
+**Description:** GCC (mingw32) its required for venom to be able to compile the dropper.c (template folder) into one binary.exe<br />
+
+- **x86 (32bits) Architectures:** `sudo apt-get update && apt-get install mingw32 -y`
+- **x64 (64bits) Architectures:** `sudo apt-get update && apt-get install mingw-w64 -y`
 
 <br /><br />
 
