@@ -1,7 +1,7 @@
 <br />
 
 
-**syntax:**`venom => Categorie 8 => Agent nº 5`
+`venom (main menu) => Categorie 8 (Amsi Evasion) => Agent nº 5 (PDF Trojan)`
 
 ### Description
 This Venom module will ask the attacker to insert a PDF document, create a C program that will be compiled
