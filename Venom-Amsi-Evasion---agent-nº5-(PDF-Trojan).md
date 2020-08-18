@@ -1,7 +1,7 @@
 <br />
 
 
-**Module:** `venom (main menu) => Categorie nº 8 (Amsi Evasion) => Agent nº 5 (PDF Trojan)`<br /><br />
+**Module:** `venom (main menu) => Categorie nº8 (Amsi Evasion) => Agent nº5 (PDF Trojan)`<br /><br />
 
 ### Description
 This Venom module will ask the attacker to insert a PDF document, create a C program that will be compiled
