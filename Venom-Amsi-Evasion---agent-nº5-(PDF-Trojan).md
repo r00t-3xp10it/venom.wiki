@@ -27,7 +27,7 @@ venom uses wine32 + ResourceHacker.exe to be able to replace the binary.exe icon
 <br />
 
 ### GCC Manual Install
-**Description:** GCC (mingw32) its required for venom to be able to compile the dropper.c (template folder) into one binary.exe<br />
+**Description:** GCC (mingw32 or mingw-w64) its required for venom to be able to compile the dropper.c into one binary.exe<br />
 
 - **x86 (32bits) Architectures:** `sudo apt-get update && apt-get install mingw32 -y`
 - **x64 (64bits) Architectures:** `sudo apt-get update && apt-get install mingw-w64 -y`
