@@ -25,10 +25,10 @@ venom uses wine32 + ResourceHacker.exe to be able to replace the binary.exe icon
 <br />
 
 ### Wiki Quick JumpLinks
-**[1] - [GCC (mingw32 or mingw-w64) Manual Install](http://non-existence)**
-**[2] - [Wine (32bits) Install - Mandatory](http://non-existence)**
-**[3] - [ResourceHacker Install (x86|x64)](http://non-existence)**
-**[4] - [Final Notes/Credits](http://non-existence)**
+**[1] - [GCC (mingw32 or mingw-w64) Manual Install](https://github.com/r00t-3xp10it/venom/wiki/Venom-Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#gcc-mingw32-or-mingw-w64-manual-install)**<br />
+**[2] - [Wine (32bits) Install - Mandatory](http://non-existence)**<br />
+**[3] - [ResourceHacker Install (x86|x64)](http://non-existence)**<br />
+**[4] - [Final Notes/Credits](http://non-existence)**<br /><br />
 
 ---
 
