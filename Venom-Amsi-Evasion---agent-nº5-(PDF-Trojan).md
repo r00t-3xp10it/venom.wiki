@@ -48,7 +48,7 @@ venom uses wine32 + ResourceHacker.exe to be able to replace the binary.exe icon
 
 ### Wine (32bits) Install
 **Description:** Wine (32bits) its required for venom to be able to execute the Server.exe thats going to recive the tcp connection<br />
-**`Remark:`** venom requires the use of **wine (32its)** because the Server/Client are x86 architecture compiled binarys<br /><br />
+**Remark:** venom requires the use of **wine (32its)** because the Server/Client are x86 architecture compiled binarys<br /><br />
 
 **x86 (32bits) Architectures:**
 - Install Wine
@@ -100,7 +100,7 @@ venom uses wine32 + ResourceHacker.exe to be able to replace the binary.exe icon
 
 ### ResourceHacker Install (x86|x64)
 **Description:** ResourceHacker.exe its required for venom to be able to replace the dropper.exe icon for one pdf icon.<br />
-**`Remark:`** Install ResourceHacker under **`Program Files`** folder ..not **`Program Files (x86)`**<br />
+**Remark:** Install ResourceHacker under: wine **`Program Files`** folder .. do NOT install it on: **`Program Files (x86)`**<br />
 
 - Install ResourceHacker
 ```
