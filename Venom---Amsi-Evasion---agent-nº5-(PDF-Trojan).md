@@ -66,7 +66,7 @@ sudo apt-get update && apt-get install mingw32 -y
 sudo apt-get update && apt-get install mingw-w64 -y
 ```
 
-- **[jump-to-top](https://github.com/r00t-3xp10it/venom/wiki/Venom-Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#module)**
+- **[jump-to-top](https://github.com/r00t-3xp10it/venom/wiki/Venom---Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#module)**
 ---
 
 <br /><br />
@@ -124,7 +124,7 @@ sudo apt-get update && apt-get install mingw-w64 -y
   sudo WINEARCH=win64 WINEPREFIX=/root/.wine winecfg
 ```
 
-- **[jump-to-top](https://github.com/r00t-3xp10it/venom/wiki/Venom-Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#module)**
+- **[jump-to-top](https://github.com/r00t-3xp10it/venom/wiki/Venom---Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#module)**
 ---
 
 <br /><br />
@@ -143,7 +143,7 @@ sudo apt-get update && apt-get install mingw-w64 -y
 
 <br /><br />
 
-- **[jump-to-top](https://github.com/r00t-3xp10it/venom/wiki/Venom-Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#module)**
+- **[jump-to-top](https://github.com/r00t-3xp10it/venom/wiki/Venom---Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#module)**
 ---
 
 <br />
@@ -152,6 +152,6 @@ sudo apt-get update && apt-get install mingw-w64 -y
 Venom framework users can in last case (bugs related to this wiki) edit the main script (venom.sh) to better config the tool<br />
 ![ok](https://user-images.githubusercontent.com/23490060/90580974-0ca0ef00-e1c2-11ea-8ce0-4308a0855ecb.png)<br />
 
-- **[jump-to-top](https://github.com/r00t-3xp10it/venom/wiki/Venom-Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#module)**
+- **[jump-to-top](https://github.com/r00t-3xp10it/venom/wiki/Venom---Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#module)**
 
 <br /><br />
