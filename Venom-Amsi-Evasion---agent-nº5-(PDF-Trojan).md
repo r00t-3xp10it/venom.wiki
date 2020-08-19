@@ -56,6 +56,8 @@ sudo apt-get update && apt-get install mingw32 -y
 sudo apt-get update && apt-get install mingw-w64 -y
 ```
 
+---
+
 <br /><br />
 
 ### Wine (32bits) Install
@@ -107,6 +109,8 @@ sudo apt-get update && apt-get install mingw-w64 -y
 ```
   sudo WINEARCH=win64 WINEPREFIX=/root/.wine winecfg
 ```
+
+---
 
 <br /><br />
 
