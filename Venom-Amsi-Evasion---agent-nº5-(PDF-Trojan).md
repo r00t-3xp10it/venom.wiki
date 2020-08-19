@@ -19,7 +19,7 @@ venom uses wine32 + ResourceHacker.exe to be able to replace the binary.exe icon
 ### Module Dependencies
 - [GCC (mingw32 or mingw-w64)](https://gcc.gnu.org/)
 - [Wine (32bits)](https://www.winehq.org/)
-  - [wine-mono-4.9.4 or bigger](https://dl.winehq.org/wine/wine-mono/)
+  - [wine-mono-4.9.4 (or 5.0.1)](https://dl.winehq.org/wine/wine-mono/)
   - [ResourceHacker.exe](http://www.angusj.com/resourcehacker/)
 
 ---
