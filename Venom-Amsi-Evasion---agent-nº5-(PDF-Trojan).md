@@ -42,8 +42,17 @@ venom uses wine32 + ResourceHacker.exe to be able to replace the binary.exe icon
 **Remark:** Chose the rigth command based on your system architecture in use (x86 OR x64)<br />
 **Remark:** Further information about this topic can be found **[`here`](https://cyberdef.wordpress.com/2020/02/08/cant-download-mingw32-on-kali-4-17/)**<br />
 
-- **x86 (32bits) Architectures:** `sudo apt-get update && apt-get install mingw32 -y`
-- **x64 (64bits) Architectures:** `sudo apt-get update && apt-get install mingw-w64 -y`
+**x86 (32bits) Architectures:**
+- Install mingw32
+```
+sudo apt-get update && apt-get install mingw32 -y
+```
+
+**x64 (64bits) Architectures:**
+- Install mingw-W64
+```
+sudo apt-get update && apt-get install mingw-w64 -y
+```
 
 <br /><br />
 
