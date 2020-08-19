@@ -39,7 +39,7 @@ venom uses wine32 + ResourceHacker.exe to be able to replace the binary.exe icon
 
 ### GCC Manual Install
 **Description:** GCC (mingw32 or mingw-w64) its required for venom to be able to compile the dropper.c into one binary.exe<br />
-**Remark:** Chose the rigth command based on your system architecture in use (x86 OR x64)<br />
+**Remark:** Chose the rigth command based on your OS system architecture in use (x86 OR x64)<br />
 **Remark:** Further information about this topic can be found **[`here`](https://cyberdef.wordpress.com/2020/02/08/cant-download-mingw32-on-kali-4-17/)**<br />
 
 **x86 (32bits) Architectures:**
@@ -47,6 +47,8 @@ venom uses wine32 + ResourceHacker.exe to be able to replace the binary.exe icon
 ```
 sudo apt-get update && apt-get install mingw32 -y
 ```
+
+<br /><br />
 
 **x64 (64bits) Architectures:**
 - Install mingw-W64
@@ -58,7 +60,7 @@ sudo apt-get update && apt-get install mingw-w64 -y
 
 ### Wine (32bits) Install
 **Description:** Wine (32bits) its required for venom to be able to execute the Server.exe thats going to recive the tcp connection<br />
-**Remark:** venom requires the use of **wine (32its)** because the Server/Client are x86 architecture compiled binarys<br /><br />
+**Remark:** venom requires the use of **wine (32bits)** because the Server/Client are x86 architecture compiled binarys<br /><br />
 
 **x86 (32bits) Architectures:**
 - Install Wine
