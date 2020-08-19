@@ -133,8 +133,8 @@ sudo apt-get update && apt-get install mingw-w64 -y
 ### ResourceHacker Install (x86|x64)
 **Description:** ResourceHacker.exe its required for venom to be able to replace the dropper.exe icon for one pdf icon.<br />
 **Remark:** Install ResourceHacker under: wine **`Program Files`** folder .. do NOT install it on: **`Program Files (x86)`**<br />
-**Remark:** ResourceHacker default (x86) installation path: `/root/.wine/drive_c/Program Files/ResourceHacker.exe` (venom)<br />
-**Remark:** ResourceHacker default (x64) installation path: `/root/.wine32/drive_c/Program Files/ResourceHacker.exe` (venom)<br />
+**Remark:** ResourceHacker venom default (x86) installation path: `/root/.wine/drive_c/Program Files/ResourceHacker.exe`<br />
+**Remark:** ResourceHacker venom default (x64) installation path: `/root/.wine32/drive_c/Program Files/ResourceHacker.exe`<br />
 
 - Install ResourceHacker
 ```
