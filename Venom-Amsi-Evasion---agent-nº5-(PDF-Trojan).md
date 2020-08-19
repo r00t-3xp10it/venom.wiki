@@ -17,10 +17,10 @@ venom uses wine32 + ResourceHacker.exe to be able to replace the binary.exe icon
 ![rep](https://user-images.githubusercontent.com/23490060/90574975-3baf6480-e1b2-11ea-9722-d139595a45b6.png)<br /><br />
 
 ### Module Dependencies
-- [GCC (mingw32 or mingw-w64)](https://gcc.gnu.org/)
-- [Wine (32bits)](https://www.winehq.org/)
-  - [wine-mono-4.9.4 (Or latest version)](https://dl.winehq.org/wine/wine-mono/)
-  - [ResourceHacker.exe](http://www.angusj.com/resourcehacker/)
+- [GCC => (mingw32 or mingw-w64)](https://gcc.gnu.org/)
+- [Wine => (32bits)](https://www.winehq.org/)
+  - [wine-mono-4.9.4 => (Or latest version)](https://dl.winehq.org/wine/wine-mono/)
+  - [ResourceHacker.exe => (32bits binary)](http://www.angusj.com/resourcehacker/)
 
 ---
 
@@ -52,7 +52,7 @@ sudo apt-get update && apt-get install mingw32 -y
 
 **x64 (64bits) Architectures:**
 - Install mingw-W64
-  - **Remark:** Remmenber that if target OS its x86 (32bits) the dropper.exe
+  - **Remark:** Remmenber that if target OS its x86 (32bits) the dropper.exe<br />
     will not execute if compiled with x64 mingw-W64 library (non compatible arch)
 ```
 sudo apt-get update && apt-get install mingw-w64 -y
@@ -64,7 +64,8 @@ sudo apt-get update && apt-get install mingw-w64 -y
 
 ### Wine (32bits) Install
 **Description:** Wine (32bits) its required for venom to be able to execute the Server.exe thats going to recive the tcp connection<br />
-**Remark:** venom requires the use of **wine (32bits)** because the Server/Client are x86 architecture compiled binarys<br /><br />
+**Remark:** venom requires the use of **wine (32bits)** because the Server/Client are x86 architecture compiled binarys<br />
+- **Remark:** Remmenber that **ResourceHacker.exe** provided by venom its an x86 (32bits) binary o it requires wine32<br /><br />
 
 **x86 (32bits) Architectures:**
 - Install Wine
