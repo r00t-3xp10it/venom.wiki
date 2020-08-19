@@ -109,6 +109,8 @@ sudo apt-get update && apt-get install mingw-w64 -y
 <br /><br />
 
 **How to revert wine32 (32bits) to use x64 architecture again ?**
+  - **Remark:** Venom framework will revert **`wine32`** arch settings used by this module<br />
+  to previous state after (system default) after have finished is job (**`revert wine32 => wine64`**).
 ```
   sudo WINEARCH=win64 WINEPREFIX=/root/.wine winecfg
 ```
