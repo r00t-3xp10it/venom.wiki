@@ -156,7 +156,7 @@ Venom framework users can in last case (bugs related to this wiki) edit the main
 <br />
 
 ### Credits
-@ShantyDamayanti (my geek wife) @Codings9 (debug) | @An Ik (debug)
+@Shanty Damayanti (my geek wife) | @codings9 (debug) | @An Ik (debug)
 
 - **[jump-to-top](https://github.com/r00t-3xp10it/venom/wiki/Venom---Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#module)**
 
