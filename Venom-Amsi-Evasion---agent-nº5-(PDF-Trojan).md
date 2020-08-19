@@ -65,7 +65,7 @@ sudo apt-get update && apt-get install mingw-w64 -y
 ### Wine (32bits) Install
 **Description:** Wine (32bits) its required for venom to be able to execute the Server.exe thats going to recive the tcp connection<br />
 **Remark:** venom requires the use of **wine (32bits)** because the Server/Client are x86 architecture compiled binarys<br />
-- **Remark:** Remmenber that **ResourceHacker.exe** provided by venom its an x86 (32bits) binary o it requires wine32<br /><br />
+**Remark:** Remmenber that **ResourceHacker.exe** provided by venom its an x86 (32bits) binary o it requires wine32<br /><br />
 
 **x86 (32bits) Architectures:**
 - Install Wine
