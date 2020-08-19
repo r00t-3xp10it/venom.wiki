@@ -153,6 +153,11 @@ sudo apt-get update && apt-get install mingw-w64 -y
 Venom framework users can in last case (bugs related to this wiki) edit the main script (venom.sh) to better config the tool<br />
 ![confs](https://user-images.githubusercontent.com/23490060/90650583-f895d580-e233-11ea-94ee-f5f4e170559f.png)<br />
 
+<br />
+
+### Credits
+@ShantyDamayanti (my geek wife) @Codings9 (debug) | @An Ik (debug)
+
 - **[jump-to-top](https://github.com/r00t-3xp10it/venom/wiki/Venom---Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#module)**
 
 <br /><br />
