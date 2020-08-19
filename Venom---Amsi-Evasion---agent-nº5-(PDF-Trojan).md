@@ -151,7 +151,7 @@ sudo apt-get update && apt-get install mingw-w64 -y
 
 ### Final Notes/Credits
 Venom framework users can in last case (bugs related to this wiki) edit the main script (venom.sh) to better config the tool<br />
-![venomconf](https://user-images.githubusercontent.com/23490060/90675252-1d994100-e252-11ea-9dc2-5464fa8d5374.png)<br />
+![venomconfgs](https://user-images.githubusercontent.com/23490060/90676562-1d9a4080-e254-11ea-86f9-7819e9a58828.png)<br />
 
 <br />
 
