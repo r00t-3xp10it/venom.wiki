@@ -52,6 +52,8 @@ sudo apt-get update && apt-get install mingw32 -y
 
 **x64 (64bits) Architectures:**
 - Install mingw-W64
+  - **Remark:** Remmenber that if target OS its x86 (32bits) the dropper.exe
+    will not execute if compiled with x64 mingw-W64 library (non compatible arch)
 ```
 sudo apt-get update && apt-get install mingw-w64 -y
 ```
