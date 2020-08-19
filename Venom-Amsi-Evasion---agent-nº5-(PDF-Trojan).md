@@ -22,6 +22,11 @@ venom uses wine32 + ResourceHacker.exe to be able to replace the binary.exe icon
   - [wine-mono-4.9.4 => (Or latest version)](https://dl.winehq.org/wine/wine-mono/)
   - [ResourceHacker.exe => (32bits binary)](http://www.angusj.com/resourcehacker/)
 
+<br />
+
+### Wiki Quick JumpLinks
+**[1][blablabla](http://non-existence)**
+
 ---
 
 ### Module screenshots
@@ -58,6 +63,7 @@ sudo apt-get update && apt-get install mingw32 -y
 sudo apt-get update && apt-get install mingw-w64 -y
 ```
 
+- **[jump-to-top](https://github.com/r00t-3xp10it/venom/wiki/Venom-Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#module)**
 ---
 
 <br /><br />
