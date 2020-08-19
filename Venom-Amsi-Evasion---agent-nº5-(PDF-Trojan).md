@@ -28,7 +28,7 @@ venom uses wine32 + ResourceHacker.exe to be able to replace the binary.exe icon
 **[1] - [GCC (mingw32 or mingw-w64) Manual Install](https://github.com/r00t-3xp10it/venom/wiki/Venom-Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#gcc-mingw32-or-mingw-w64-manual-install)**<br />
 **[2] - [Wine (32bits) Install - Mandatory](https://github.com/r00t-3xp10it/venom/wiki/Venom-Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#wine-32bits-install---mandatory)**<br />
 **[3] - [ResourceHacker Install (x86|x64)](https://github.com/r00t-3xp10it/venom/wiki/Venom-Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#resourcehacker-install-x86x64)**<br />
-**[4] - [Final Notes/Credits](http://non-existence)**<br /><br />
+**[4] - [Final Notes/Credits](https://github.com/r00t-3xp10it/venom/wiki/Venom-Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#final-notes)**<br /><br />
 
 ---
 
@@ -124,6 +124,7 @@ sudo apt-get update && apt-get install mingw-w64 -y
   sudo WINEARCH=win64 WINEPREFIX=/root/.wine winecfg
 ```
 
+- **[jump-to-top](https://github.com/r00t-3xp10it/venom/wiki/Venom-Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#module)**
 ---
 
 <br /><br />
@@ -142,12 +143,15 @@ sudo apt-get update && apt-get install mingw-w64 -y
 
 <br /><br />
 
+- **[jump-to-top](https://github.com/r00t-3xp10it/venom/wiki/Venom-Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#module)**
 ---
 
 <br />
 
-### Final Notes:
+### Final Notes/Credits
 Venom framework users can in last case (bugs related to this wiki) edit the main script (venom.sh) to better config the tool<br />
 ![ok](https://user-images.githubusercontent.com/23490060/90580974-0ca0ef00-e1c2-11ea-8ce0-4308a0855ecb.png)<br />
+
+- **[jump-to-top](https://github.com/r00t-3xp10it/venom/wiki/Venom-Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#module)**
 
 <br /><br />
