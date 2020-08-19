@@ -40,7 +40,7 @@ venom uses wine32 + ResourceHacker.exe to be able to replace the binary.exe icon
 ![pdf1](https://user-images.githubusercontent.com/23490060/90577728-897b9b00-e1b9-11ea-925f-1662e86c54c5.png)
 ![pdf2](https://user-images.githubusercontent.com/23490060/90577763-99937a80-e1b9-11ea-92e8-2758221c388c.png)
 ![pdf3](https://user-images.githubusercontent.com/23490060/90578479-52a68480-e1bb-11ea-9d5e-1e8070060f8e.png)
-![pdf4](https://user-images.githubusercontent.com/23490060/90577806-ad3ee100-e1b9-11ea-9e2e-94028c143c72.png)
+![mega](https://user-images.githubusercontent.com/23490060/90668967-c773d000-e248-11ea-9851-eaa32fcb9b08.png)
 
 ---
 
