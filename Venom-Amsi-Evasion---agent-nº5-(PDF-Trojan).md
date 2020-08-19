@@ -118,5 +118,7 @@ venom uses wine32 + ResourceHacker.exe to be able to replace the binary.exe icon
 <br />
 
 ### Final Notes:
+Venom framework users can in last case (bugs related to this wiki) edit the main script (venom.sh) to better config the tool<br />
+![ok](https://user-images.githubusercontent.com/23490060/90580974-0ca0ef00-e1c2-11ea-8ce0-4308a0855ecb.png)<br />
 
 <br /><br />
