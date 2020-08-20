@@ -154,6 +154,9 @@ sudo apt-get update && apt-get install mingw-w64 -y
 Venom framework users can in last case (bugs related to this wiki) edit the main script (venom.sh) to better config the tool<br />
 ![venomconfgs](https://user-images.githubusercontent.com/23490060/90676562-1d9a4080-e254-11ea-86f9-7819e9a58828.png)<br />
 
+**Remark:** Venom will does **not** stop the Client.exe on target-Host, we need to do it manually..<br />
+![taskman](https://user-images.githubusercontent.com/23490060/90702638-a11f5600-e283-11ea-9fc1-ed8cfe121a06.png)<br />
+
 <br />
 
 ### Credits
