@@ -68,7 +68,7 @@ sudo apt-get update && apt-get install mingw32 -y
 sudo apt-get update && apt-get install mingw-w64 -y
 ```
 
-- **[jump-to-top](https://github.com/r00t-3xp10it/venom/wiki/Venom---Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#module)**
+- **[jump-to-top](https://github.com/r00t-3xp10it/venom/wiki/Venom---Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#octocat-module)**
 ---
 
 <br /><br />
@@ -141,7 +141,7 @@ sudo apt-get update && apt-get install mingw-w64 -y
    wine program.exe
 ```
 
-- **[jump-to-top](https://github.com/r00t-3xp10it/venom/wiki/Venom---Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#module)**
+- **[jump-to-top](https://github.com/r00t-3xp10it/venom/wiki/Venom---Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#octocat-module)**
 ---
 
 <br /><br />
@@ -160,7 +160,7 @@ sudo apt-get update && apt-get install mingw-w64 -y
 
 <br /><br />
 
-- **[jump-to-top](https://github.com/r00t-3xp10it/venom/wiki/Venom---Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#module)**
+- **[jump-to-top](https://github.com/r00t-3xp10it/venom/wiki/Venom---Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#octocat-module)**
 ---
 
 <br />
@@ -183,6 +183,6 @@ Venom framework users can in last case (bugs related to this wiki) edit the main
 |@codings9|for helping me debug Server\Client execution on linux x64 system|
 |@An Ik|for helping me debug venom.sh (agent nº5 module) on linux x64 systems|
 
-- **[jump-to-top](https://github.com/r00t-3xp10it/venom/wiki/Venom---Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#module)**
+- **[jump-to-top](https://github.com/r00t-3xp10it/venom/wiki/Venom---Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#octocat-module)**
 
 <br /><br />
