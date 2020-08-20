@@ -47,7 +47,7 @@ venom uses wine32 + ResourceHacker.exe to be able to replace the binary.exe icon
 
 <br />
 
-### GCC (mingw32 or mingw-w64) Manual Install
+### 🧊 GCC (mingw32 or mingw-w64) Manual Install
 **Description:** GCC (mingw32 or mingw-w64) its required for venom to be able to compile the dropper.c into one binary.exe<br />
 **Remark:** Chose the rigth command based on your system architecture in use (x86 OR x64) OR based on venom settings file<br />
 **Remark:** Further information about this topic can be found **[`here`](https://cyberdef.wordpress.com/2020/02/08/cant-download-mingw32-on-kali-4-17/)**<br />
@@ -73,7 +73,7 @@ sudo apt-get update && apt-get install mingw-w64 -y
 
 <br /><br />
 
-### Wine (32bits) Install - Mandatory
+### 🧊 Wine (32bits) Install - Mandatory
 **Description:** Wine (32bits) its required for venom to be able to execute the Server.exe thats going to recive the tcp connection<br />
 **Remark:** venom requires the use of **wine (32bits)** because the Server/Client are x86 architecture compiled binarys<br />
 **Remark:** Remmenber that **ResourceHacker.exe** provided by venom its an x86 (32bits) binary. So... requires wine32<br /><br />
@@ -91,7 +91,7 @@ sudo apt-get update && apt-get install mingw-w64 -y
   wine msiexec /i wine-mono-4.9.4.msi
 ```
 
-- **`Example (dont execute):`** how to run x86 (32bits) appl after all steps done
+⚙️ **`Example: (dont execute)`** how to run x86 (32bits) appl after all steps done ❓
 ```
    wine program.exe
 ```
@@ -105,7 +105,7 @@ sudo apt-get update && apt-get install mingw-w64 -y
   winecfg
 ```
 
-- install wine32 in x64 architectures
+- install wine32 in x64 architectures systems
 ```
   sudo dpkg --add-architecture i386
   sudo apt-get update
@@ -122,21 +122,21 @@ sudo apt-get update && apt-get install mingw-w64 -y
   wine msiexec /i wine-mono-4.9.4.msi
 ```
 
-- **`Example (dont execute):`** how to run x86 (32bits) appl - in x64 (64bits) system, after all steps done.
+⚙️ **`Example: (dont execute)`** how to run x86 (32bits) appl - in x64 (64bits) system, after all steps done ❓
 ```
    wine program.exe
 ```
 
 <br /><br />
 
-**How to revert wine32 (32bits) to use x64 architecture again ? (manual)**
+**How to revert wine32 (32bits) to use x64 architecture again** ❓
   - **Remark:** In x64 architectures Venom framework will auto-revert **`wine32`** arch settings used by this module to work<br />
   to previous state (system default) after have finished is job (**`revert wine32 => wine64`**) using the follow command:
 ```
   sudo WINEARCH=win64 WINEPREFIX=/root/.wine winecfg
 ```
 
-- **`Example (dont execute):`** how to run x64 (64bits) appl after all steps done
+⚙️ **`Example: (dont execute)`** how to run x64 (64bits) appl after all steps done ❓
 ```
    wine program.exe
 ```
@@ -146,7 +146,7 @@ sudo apt-get update && apt-get install mingw-w64 -y
 
 <br /><br />
 
-### ResourceHacker Install (x86|x64)
+### 🧊 ResourceHacker Install (x86|x64)
 **Description:** ResourceHacker.exe its required for venom to be able to replace the dropper.exe icon for one pdf icon.<br />
 **Remark:** Install ResourceHacker under: wine **`Program Files`** folder .. do NOT install it on: **`Program Files (x86)`**<br />
 **Remark:** RH venom default (x86) install: `/root/.wine/drive_c/Program Files/Resource Hacker/ResourceHacker.exe`<br />
@@ -169,13 +169,18 @@ sudo apt-get update && apt-get install mingw-w64 -y
 Venom framework users can in last case (bugs related to this wiki) edit the main script (venom.sh) to better config the tool<br />
 ![venomconfgs](https://user-images.githubusercontent.com/23490060/90676562-1d9a4080-e254-11ea-86f9-7819e9a58828.png)<br />
 
-**Remark:** Venom will does **not** stop the Client.exe on target-Host, we need to do it manually..<br />
+**Remark:** Venom does **not** stop the Client.exe (process) on target-Host, we need to do it manually ..<br />
 ![taskman](https://user-images.githubusercontent.com/23490060/90702638-a11f5600-e283-11ea-9fc1-ed8cfe121a06.png)<br />
 
 <br />
 
-### Credits
-@Shanty Damayanti (my geek wife) | @codings9 (debug) | @An Ik (debug)
+### 🥇 Credits
+
+|Name|Job|
+|---|---|
+|@Shanty Damayanti (my geek wife)|for having 'commissioned' me this service|
+|@codings9|for helping me debug Server\Client execution on linux x64 system|
+|@An Ik|for helping me debug venom.sh (agent nº5 module) on linux x64 systems|
 
 - **[jump-to-top](https://github.com/r00t-3xp10it/venom/wiki/Venom---Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#module)**
 
