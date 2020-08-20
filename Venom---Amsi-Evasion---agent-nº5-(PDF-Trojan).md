@@ -91,6 +91,11 @@ sudo apt-get update && apt-get install mingw-w64 -y
   wine msiexec /i wine-mono-4.9.4.msi
 ```
 
+- Example how to run x86 (32bits) appl after all steps done
+```
+   wine program.exe
+```
+
 <br /><br />
 
 **x64 (64bits) Architectures:**
@@ -117,6 +122,11 @@ sudo apt-get update && apt-get install mingw-w64 -y
   wine msiexec /i wine-mono-4.9.4.msi
 ```
 
+- Example how to run x86 (32bits) appl - in x64 (64bits) system, after all steps done.
+```
+   wine program.exe
+```
+
 <br /><br />
 
 **How to revert wine32 (32bits) to use x64 architecture again ? (manual)**
@@ -124,6 +134,11 @@ sudo apt-get update && apt-get install mingw-w64 -y
   to previous state (system default) after have finished is job (**`revert wine32 => wine64`**) using the follow command:
 ```
   sudo WINEARCH=win64 WINEPREFIX=/root/.wine winecfg
+```
+
+- Example how to run x64 (64bits) appl after all steps done
+```
+   wine program.exe
 ```
 
 - **[jump-to-top](https://github.com/r00t-3xp10it/venom/wiki/Venom---Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#module)**
