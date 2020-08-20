@@ -1,23 +1,23 @@
 <br />
 
 
-### Module:
+### :octocat: Module:
 `venom => Categorie nº8 (Amsi Evasion) => Agent nº5 (PDF Trojan)`<br /><br />
 
-### Description
+### :octocat: Description
 This Venom module will ask the attacker to insert a PDF document, creates a [C program](https://gist.github.com/r00t-3xp10it/001fb01363e4b2b7ffab447cfe9090eb) that will be compiled with the help<br />
 of [GCC (mingw32)](https://github.com/r00t-3xp10it/venom/wiki/Venom-Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#gcc-manual-install) into a binary.exe where is main task its to download and run the attacker Legitimate PDF document and<br />
 the [Client.exe (reverse tcp shell)](https://github.com/r00t-3xp10it/venom/tree/master/bin/Client.exe) from attacker's apache2 webserver. Using for that the Remote-Host PowerShell interpreter.<br /><br />
 
 
-### Social engineering
+### :octocat: Social engineering
 This module was created to allow the attacker to deliver a binary.exe disguised as a PDF document. for this effect,<br />
 venom uses wine32 + ResourceHacker.exe to be able to replace the binary.exe icon to match a pdf document icon.<br />
 'For when the target executes the dropper..To download/run the pdf and to download/run the Client.exe (in background)'<br />
 
 ![rep](https://user-images.githubusercontent.com/23490060/90574975-3baf6480-e1b2-11ea-9722-d139595a45b6.png)<br /><br />
 
-### Module Dependencies
+### :octocat: Module Dependencies
 - [GCC => (mingw32 or mingw-w64)](https://gcc.gnu.org/)
 - [Wine => (32bits Mandatory)](https://www.winehq.org/)
   - [wine-mono-4.9.4 => (Or latest version)](https://dl.winehq.org/wine/wine-mono/)
@@ -25,7 +25,7 @@ venom uses wine32 + ResourceHacker.exe to be able to replace the binary.exe icon
 
 <br />
 
-### Wiki Quick JumpLinks
+### :octocat: Wiki Quick JumpLinks
 **[1] - [GCC (mingw32 or mingw-w64) Manual Install](https://github.com/r00t-3xp10it/venom/wiki/Venom---Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#gcc-mingw32-or-mingw-w64-manual-install)**<br />
 **[2] - [Wine (32bits) Install - Mandatory](https://github.com/r00t-3xp10it/venom/wiki/Venom---Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#wine-32bits-install---mandatory)**<br />
 **[3] - [ResourceHacker Install (x86|x64)](https://github.com/r00t-3xp10it/venom/wiki/Venom---Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#resourcehacker-install-x86x64)**<br />
@@ -34,7 +34,7 @@ venom uses wine32 + ResourceHacker.exe to be able to replace the binary.exe icon
 
 ---
 
-### Module screenshots
+### :octocat: Module screenshots
 
 <br />
 
@@ -47,7 +47,7 @@ venom uses wine32 + ResourceHacker.exe to be able to replace the binary.exe icon
 
 <br />
 
-### 🧊 GCC (mingw32 or mingw-w64) Manual Install
+### 📦 GCC (mingw32 or mingw-w64) Manual Install
 **Description:** GCC (mingw32 or mingw-w64) its required for venom to be able to compile the dropper.c into one binary.exe<br />
 **Remark:** Chose the rigth command based on your system architecture in use (x86 OR x64) OR based on venom settings file<br />
 **Remark:** Further information about this topic can be found **[`here`](https://cyberdef.wordpress.com/2020/02/08/cant-download-mingw32-on-kali-4-17/)**<br />
@@ -73,7 +73,7 @@ sudo apt-get update && apt-get install mingw-w64 -y
 
 <br /><br />
 
-### 🧊 Wine (32bits) Install - Mandatory
+### 📦 Wine (32bits) Install - Mandatory
 **Description:** Wine (32bits) its required for venom to be able to execute the Server.exe thats going to recive the tcp connection<br />
 **Remark:** venom requires the use of **wine (32bits)** because the Server/Client are x86 architecture compiled binarys<br />
 **Remark:** Remmenber that **ResourceHacker.exe** provided by venom its an x86 (32bits) binary. So... requires wine32<br /><br />
@@ -146,7 +146,7 @@ sudo apt-get update && apt-get install mingw-w64 -y
 
 <br /><br />
 
-### 🧊 ResourceHacker Install (x86|x64)
+### 📦 ResourceHacker Install (x86|x64)
 **Description:** ResourceHacker.exe its required for venom to be able to replace the dropper.exe icon for one pdf icon.<br />
 **Remark:** Install ResourceHacker under: wine **`Program Files`** folder .. do NOT install it on: **`Program Files (x86)`**<br />
 **Remark:** RH venom default (x86) install: `/root/.wine/drive_c/Program Files/Resource Hacker/ResourceHacker.exe`<br />
@@ -174,7 +174,7 @@ Venom framework users can in last case (bugs related to this wiki) edit the main
 
 <br />
 
-### 🥇 Credits
+### 🥇 Credits & Special Thanks 🎉
 
 |Name|Job|
 |---|---|
