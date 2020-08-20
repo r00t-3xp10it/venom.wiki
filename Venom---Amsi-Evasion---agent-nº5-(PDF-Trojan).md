@@ -178,7 +178,7 @@ Venom framework users can in last case (bugs related to this wiki) edit the main
 
 |Name|Job|
 |---|---|
-|@Shanty Damayanti (my geek wife)|for having 'commissioned' me this service|
+|@Shanty Damayanti (my geek wife)|for having 'commissioned' me this service (pdf trojan)|
 |@codings9|for helping me debug Server\Client execution on linux x64 system|
 |@An Ik|for helping me debug venom.sh (agent nº5 module) on linux x64 systems|
 
