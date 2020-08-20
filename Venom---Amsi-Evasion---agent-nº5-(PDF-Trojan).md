@@ -166,9 +166,6 @@ sudo apt-get update && apt-get install mingw-w64 -y
 <br />
 
 ### Final Notes/Credits
-Venom framework users can in last case (bugs related to this wiki) edit the main script (venom.sh) to better config the tool<br />
-![venomconfgs](https://user-images.githubusercontent.com/23490060/90676562-1d9a4080-e254-11ea-86f9-7819e9a58828.png)<br />
-
 **Remark:** Venom does **not** stop the Client.exe (process) on target-Host, we need to do it manually ..<br />
 **Remark:** I have named the Client description field to: `Cumulative Security Update KB4524147 (client)` for easy find.<br />
 ![taskman](https://user-images.githubusercontent.com/23490060/90702638-a11f5600-e283-11ea-9fc1-ed8cfe121a06.png)<br />
