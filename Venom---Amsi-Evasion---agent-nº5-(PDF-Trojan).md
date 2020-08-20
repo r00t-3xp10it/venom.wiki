@@ -180,8 +180,8 @@ Venom framework users can in last case (bugs related to this wiki) edit the main
 |Name|Job|
 |---|---|
 |@Shanty Damayanti (my geek wife)|for having 'commissioned' me this service (pdf trojan)|
-|@codings9|for helping me debug Server\Client execution on linux x64 system|
-|@An Ik|for helping me debug venom.sh (agent nº5 module) on linux x64 systems|
+|@codings9|[for helping me debug Server\Client execution on linux x64 system](https://gist.github.com/r00t-3xp10it/13e1bd5c657a1bd38bdf0a82d0e63309#gistcomment-3154075)|
+|@An Ik|[for helping me debug venom.sh (agent nº5 module) on linux x64 systems](https://gist.github.com/r00t-3xp10it/001fb01363e4b2b7ffab447cfe9090eb)|
 
 - **[jump-to-top](https://github.com/r00t-3xp10it/venom/wiki/Venom---Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#octocat-module)**
 
