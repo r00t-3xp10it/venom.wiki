@@ -91,7 +91,7 @@ sudo apt-get update && apt-get install mingw-w64 -y
   wine msiexec /i wine-mono-4.9.4.msi
 ```
 
-- Example how to run x86 (32bits) appl after all steps done
+- **`Example (dont execute):`** how to run x86 (32bits) appl after all steps done
 ```
    wine program.exe
 ```
@@ -122,7 +122,7 @@ sudo apt-get update && apt-get install mingw-w64 -y
   wine msiexec /i wine-mono-4.9.4.msi
 ```
 
-- Example how to run x86 (32bits) appl - in x64 (64bits) system, after all steps done.
+- **`Example (dont execute):`** how to run x86 (32bits) appl - in x64 (64bits) system, after all steps done.
 ```
    wine program.exe
 ```
@@ -136,7 +136,7 @@ sudo apt-get update && apt-get install mingw-w64 -y
   sudo WINEARCH=win64 WINEPREFIX=/root/.wine winecfg
 ```
 
-- Example how to run x64 (64bits) appl after all steps done
+- **`Example (dont execute):`** how to run x64 (64bits) appl after all steps done
 ```
    wine program.exe
 ```
