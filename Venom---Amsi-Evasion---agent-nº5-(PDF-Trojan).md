@@ -170,7 +170,7 @@ sudo apt-get update && apt-get install mingw-w64 -y
 **Remark:** I have named the Client description field to: `Cumulative Security Update KB4524147 (client)` for easy find.<br />
 ![taskman](https://user-images.githubusercontent.com/23490060/90702638-a11f5600-e283-11ea-9fc1-ed8cfe121a06.png)<br /><br />
 
-**Remark:** If you have **wine** installed in a diferent location ( **/root/.wine** = Kali default location) venom users can still<br />
+**Remark:** If you have **`wine`** installed in a diferent location ( **`/root/.wine`** = Kali default location) then venom users can still<br />
 config a diferent location editing venom **`settings`** file that contains the **'wine absoluct path'** that this module requires<br />
 ![oki](https://user-images.githubusercontent.com/23490060/90844151-2aee2280-e35b-11ea-8a82-6be3ecf011aa.png)<br />
 
