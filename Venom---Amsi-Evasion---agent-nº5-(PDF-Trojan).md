@@ -94,11 +94,6 @@ sudo apt-get update && apt-get install mingw-w64 -y
   wine msiexec /i wine-mono-4.9.4.msi
 ```
 
-⚙️ **`Example: (dont execute)`** how to run x86 (32bits) appl after all steps done ❓
-```
-   wine program.exe
-```
-
 <br /><br />
 
 **x64 (64bits) Architectures:**
@@ -116,7 +111,15 @@ sudo apt-get update && apt-get install mingw-w64 -y
   sudo apt-get install -y wine wine32:i386 wine64 libwine libwine:i386 fonts-wine winbind winetricks
 ```
 
+<br />
+
 - Config wine to use 32bits applications
+
+|syntax|description|
+|---|---|
+|WINEARCH=win64|Wine will start a 64-bit environment by default. You can change this behavior (to 32-bit) using the **WINEARCH** environment variable.<br />|
+|WINEPREFIX=/root/.wine|By default, Wine stores its configuration files and installed Windows programs in **`/root/`.wine** under Kali linux distributions.<br />But You can override the location Wine uses for a prefix with the **WINEPREFIX** environment variable.|
+
 ```
   sudo mkdir -p /run/user/0/
   sudo WINEARCH=win32 WINEPREFIX=/root/.wine32 winecfg
@@ -125,23 +128,15 @@ sudo apt-get update && apt-get install mingw-w64 -y
   wine msiexec /i wine-mono-4.9.4.msi
 ```
 
-⚙️ **`Example: (dont execute)`** how to run x86 (32bits) appl - in x64 (64bits) system, after all steps done ❓
-```
-   wine program.exe
-```
-
 <br /><br />
+
+---
 
 **How to revert wine32 (32bits) to use x64 architecture again** ❓
   - **Remark:** In x64 architectures Venom framework will auto-revert **`wine32`** arch settings used by this module to work<br />
   to previous state (system default) after have finished is job (**`revert wine32 => wine64`**) using the follow command:
 ```
   sudo WINEARCH=win64 WINEPREFIX=/root/.wine winecfg
-```
-
-⚙️ **`Example: (dont execute)`** how to run x64 (64bits) appl after all steps done ❓
-```
-   wine program.exe
 ```
 
 **Remark:** If you have **`wine`** installed in a diferent location ( **`/root/.wine`** = Kali default location) then venom users can still<br />
