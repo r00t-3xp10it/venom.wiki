@@ -15,7 +15,7 @@ This module was created to allow the attacker to deliver a binary.exe disguised 
 venom uses wine32 + ResourceHacker.exe to be able to replace the binary.exe icon to match a pdf document icon.<br />
 'For when the target executes the dropper..To download/run the pdf and to download/run the Client.exe (in background)'<br />
 
-![ggg](https://user-images.githubusercontent.com/23490060/90900600-966adb00-e3c1-11ea-90e8-bd5e07c2927a.png)<br /><br />
+![skematic](https://user-images.githubusercontent.com/23490060/90901123-5c4e0900-e3c2-11ea-8c85-62498d6b7093.png)<br /><br />
 
 ### :octocat: Module Dependencies
 - [GCC => (mingw32 or mingw-w64)](https://gcc.gnu.org/)
