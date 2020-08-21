@@ -50,6 +50,8 @@ venom uses wine32 + ResourceHacker.exe to be able to replace the binary.exe icon
 
 ---
 
+## Remark: venom framework will try to Auto-Install all module dependencies at first run.
+
 <br />
 
 ### 📦 GCC (mingw32 or mingw-w64) Manual Install
