@@ -29,7 +29,7 @@ venom uses wine32 + ResourceHacker.exe to be able to replace the binary.exe icon
 **[1] - [GCC (mingw32 or mingw-w64) Manual Install](https://github.com/r00t-3xp10it/venom/wiki/Venom---Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#-gcc-mingw32-or-mingw-w64-manual-install)**<br />
 **[2] - [Wine (32bits) Install - Mandatory](https://github.com/r00t-3xp10it/venom/wiki/Venom---Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#-wine-32bits-install---mandatory)**<br />
 **[3] - [ResourceHacker Install (x86|x64)](https://github.com/r00t-3xp10it/venom/wiki/Venom---Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#-resourcehacker-install-x86x64)**<br />
-**[4] - [Final Notes/Credits](https://github.com/r00t-3xp10it/venom/wiki/Venom---Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#final-notescredits)**<br />
+**[4] - [Credits](https://github.com/r00t-3xp10it/venom/wiki/Venom---Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#credits)**<br />
 **[5] - [Report Issues](https://github.com/r00t-3xp10it/venom/issues)**<br /><br />
 
 ---
@@ -144,6 +144,10 @@ sudo apt-get update && apt-get install mingw-w64 -y
    wine program.exe
 ```
 
+**Remark:** If you have **`wine`** installed in a diferent location ( **`/root/.wine`** = Kali default location) then venom users can still<br />
+config a diferent location editing venom **`settings`** file that contains the **'wine absoluct path'** that this module requires<br />
+![oki](https://user-images.githubusercontent.com/23490060/90844151-2aee2280-e35b-11ea-8a82-6be3ecf011aa.png)<br />
+
 - **[jump-to-top](https://github.com/r00t-3xp10it/venom/wiki/Venom---Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#octocat-module)**
 ---
 
@@ -165,13 +169,6 @@ sudo apt-get update && apt-get install mingw-w64 -y
 
 - **[jump-to-top](https://github.com/r00t-3xp10it/venom/wiki/Venom---Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#octocat-module)**
 ---
-
-<br />
-
-### Final Notes/Credits
-**Remark:** If you have **`wine`** installed in a diferent location ( **`/root/.wine`** = Kali default location) then venom users can still<br />
-config a diferent location editing venom **`settings`** file that contains the **'wine absoluct path'** that this module requires<br />
-![oki](https://user-images.githubusercontent.com/23490060/90844151-2aee2280-e35b-11ea-8a82-6be3ecf011aa.png)<br />
 
 <br />
 
