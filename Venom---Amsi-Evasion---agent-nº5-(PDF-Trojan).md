@@ -50,7 +50,7 @@ venom uses wine32 + ResourceHacker.exe to be able to replace the binary.exe icon
 
 ---
 
-## Remark: venom framework will try to Auto-Install all module dependencies at first run.
+## Remark: venom framework will Auto-Install all module dependencies at first run.
 
 <br />
 
