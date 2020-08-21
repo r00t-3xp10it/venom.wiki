@@ -45,12 +45,12 @@ venom uses wine32 + ResourceHacker.exe to be able to replace the binary.exe icon
 ![3](https://user-images.githubusercontent.com/23490060/90891843-489ba600-e3b4-11ea-9f9d-6a0b06b33550.png)<br /><br />
 
 **Remark:** Venom does **not** stop the Client.exe (process) on target-Host remotely, we need to do it manually ..<br />
-**Remark:** I have named the Client description field to: `Cumulative Security Update KB4524147 (client)` for easy find.<br />
+I have named the Client description field to: `Cumulative Security Update KB4524147 (client)` for easy find in TaskManager.<br />
 ![taskman](https://user-images.githubusercontent.com/23490060/90702638-a11f5600-e283-11ea-9fc1-ed8cfe121a06.png)<br /><br />
 
 ---
 
-## Remark: venom framework will Auto-Install all module dependencies at first run.
+## Remark: venom will Auto-Install all module dependencies at first run.
 
 <br />
 
