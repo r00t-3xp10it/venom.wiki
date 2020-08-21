@@ -41,7 +41,8 @@ venom uses wine32 + ResourceHacker.exe to be able to replace the binary.exe icon
 ![pdf1](https://user-images.githubusercontent.com/23490060/90577728-897b9b00-e1b9-11ea-925f-1662e86c54c5.png)<br />
 ![pdf2](https://user-images.githubusercontent.com/23490060/90577763-99937a80-e1b9-11ea-92e8-2758221c388c.png)<br />
 ![pdf3](https://user-images.githubusercontent.com/23490060/90578479-52a68480-e1bb-11ea-9d5e-1e8070060f8e.png)<br />
-![ban](https://user-images.githubusercontent.com/23490060/90834542-6af4db80-e342-11ea-906d-c4e45ed7e6f7.png)<br />
+![ban](https://user-images.githubusercontent.com/23490060/90834542-6af4db80-e342-11ea-906d-c4e45ed7e6f7.png)<br /><br />
+
 **Remark:** Venom does **not** stop the Client.exe (process) on target-Host, we need to do it manually ..<br />
 **Remark:** I have named the Client description field to: `Cumulative Security Update KB4524147 (client)` for easy find.<br />
 ![taskman](https://user-images.githubusercontent.com/23490060/90702638-a11f5600-e283-11ea-9fc1-ed8cfe121a06.png)<br /><br />
