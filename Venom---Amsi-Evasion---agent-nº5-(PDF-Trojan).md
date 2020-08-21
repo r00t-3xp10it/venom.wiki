@@ -122,7 +122,7 @@ sudo apt-get update && apt-get install mingw-w64 -y
 |WINEPREFIX=/root/.wine|By default, Wine stores its config files and installed Windows programs in **`/root/`.wine**<br />under Kali linux distributions. But You can override the location Wine uses for a prefix with<br />the **WINEPREFIX** environment variable. ( if you wish to install it on a diferent location. )|
 
 ```
-  sudo mkdir -p /run/user/0/
+  if ! [ -d "/run/user/0/" ]; then sudo mkdir -p /run/user/0/ ;fi
   sudo WINEARCH=win32 WINEPREFIX=/root/.wine32 winecfg
 
   cd venom/bin
