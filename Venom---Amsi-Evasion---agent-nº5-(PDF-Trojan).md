@@ -139,10 +139,6 @@ sudo apt-get update && apt-get install mingw-w64 -y
   sudo WINEARCH=win64 WINEPREFIX=/root/.wine winecfg
 ```
 
-**Remark:** If you have **`wine`** installed in a diferent location ( **`/root/.wine`** = Kali default location) then venom users can still<br />
-config a diferent location editing venom **`settings`** file that contains the **'wine absoluct path'** that this module requires<br />
-![oki](https://user-images.githubusercontent.com/23490060/90844151-2aee2280-e35b-11ea-8a82-6be3ecf011aa.png)<br />
-
 - **[jump-to-top](https://github.com/r00t-3xp10it/venom/wiki/Venom---Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#octocat-module)**
 ---
 
