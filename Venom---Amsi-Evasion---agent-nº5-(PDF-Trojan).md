@@ -27,7 +27,7 @@ venom uses wine32 + ResourceHacker.exe to be able to replace the binary.exe icon
 
 ### :octocat: Wiki Quick JumpLinks
 **[1] - [GCC (mingw32 or mingw-w64) Manual Install](https://github.com/r00t-3xp10it/venom/wiki/Venom---Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#-gcc-mingw32-or-mingw-w64-manual-install)**<br />
-**[2] - [Wine (32bits) Install - Mandatory](https://github.com/r00t-3xp10it/venom/wiki/Venom---Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#-wine-32bits-install---mandatory)**<br />
+**[2] - [Wine (32-bit) Install - Mandatory](https://github.com/r00t-3xp10it/venom/wiki/Venom---Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#-wine-32bits-install---mandatory)**<br />
 **[3] - [ResourceHacker Install (x86|x64)](https://github.com/r00t-3xp10it/venom/wiki/Venom---Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#-resourcehacker-install-x86x64)**<br />
 **[4] - [Credits Special Thanks](https://github.com/r00t-3xp10it/venom/wiki/Venom---Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#-credits--special-thanks-)**<br />
 **[5] - [Report Issues](https://github.com/r00t-3xp10it/venom/issues)**<br /><br />
@@ -53,10 +53,10 @@ venom uses wine32 + ResourceHacker.exe to be able to replace the binary.exe icon
 
 ### 📦 GCC (mingw32 or mingw-w64) Manual Install
 **Description:** GCC (mingw32 or mingw-w64) its required for venom to be able to compile the dropper.c into one binary.exe<br />
-**Remark:** Chose the rigth command based on your system architecture in use (x86 OR x64) OR based on venom settings file<br />
+**Remark:** Chose the rigth command based on your system architecture in use (x86 OR x64) OR based on **venom settings file**<br />
 **Remark:** Further information about this topic can be found **[`here`](https://cyberdef.wordpress.com/2020/02/08/cant-download-mingw32-on-kali-4-17/)**<br />
 
-**x86 (32bits) Architectures:**
+**x86 (32-bit) Architectures:**
 - Install mingw32
 ```
 sudo apt-get update && apt-get install mingw32 -y
@@ -64,10 +64,10 @@ sudo apt-get update && apt-get install mingw32 -y
 
 <br /><br />
 
-**x64 (64bits) Architectures:**
+**x64 (64-bit) Architectures:**
 - Install mingw-W64
-  - **Remark:** Remmenber that if target OS its x86 (32bits) the dropper.exe<br />
-    will not execute if compiled with x64 mingw-W64 library (non compatible arch)
+  - **Remark:** Remmenber that if target OS its x86 (32-bit) then the dropper.exe<br />
+    will not execute if compiled with x64 mingw-W64 library (non compatible architecture)
 ```
 sudo apt-get update && apt-get install mingw-w64 -y
 ```
@@ -77,12 +77,12 @@ sudo apt-get update && apt-get install mingw-w64 -y
 
 <br /><br />
 
-### 📦 Wine (32bits) Install - Mandatory
-**Description:** Wine (32bits) its required for venom to be able to execute the Server.exe thats going to recive the tcp connection<br />
-**Remark:** venom requires the use of **wine (32bits)** because the Server/Client are x86 architecture compiled binarys<br />
-**Remark:** Remmenber that **ResourceHacker.exe** provided by venom its an x86 (32bits) binary. So... requires wine32<br /><br />
+### 📦 Wine (32-bit) Install - Mandatory
+**Description:** Wine (32-bit) its required for venom to be able to execute the Server.exe thats going to recive the tcp connection<br />
+**Remark:** venom requires the use of **wine (32-bit)** because the Server/Client are x86 architecture compiled binarys<br />
+**Remark:** Remmenber that **ResourceHacker.exe** provided by venom its an x86 (32-bit) binary. So... requires wine32<br /><br />
 
-**x86 (32bits) Architectures:**
+**x86 (32-bit) Architectures:**
 - Install Wine
 ```
   sudo apt-get update && apt-get install wine
@@ -97,7 +97,7 @@ sudo apt-get update && apt-get install mingw-w64 -y
 
 <br /><br />
 
-**x64 (64bits) Architectures:**
+**x64 (64-bit) Architectures:**
 - Install Wine
 ```
   sudo apt-get update && apt-get install wine
@@ -114,11 +114,11 @@ sudo apt-get update && apt-get install mingw-w64 -y
 
 <br />
 
-- Config wine to use 32bits applications
+- Config wine to use 32-bit applications
 
 |syntax|description|
 |---|---|
-|WINEARCH=win32|Wine will start a 64-bit environment by default. You can change this behavior (to 32-bit)<br />using the **WINEARCH** environment variable. You can combine this with **WINEPREFIX** to<br />make a separate win32 and win64 environment ( wine multi-arch supoort )|
+|WINEARCH=win32|Wine will start a 64-bit environment by default. You can change this behavior (to 32-bit)<br />using the **WINEARCH** environment variable. You can combine this with **WINEPREFIX** to<br />make a separate win32 and win64 environment ( wine multi-arch support )|
 |WINEPREFIX=/root/.wine|By default, Wine stores its config files and installed Windows programs in **`/root/`.wine**<br />under Kali linux distributions. But You can override the location Wine uses for a prefix with<br />the **WINEPREFIX** environment variable. ( if you wish to install it on a diferent location. )|
 
 ```
@@ -133,8 +133,8 @@ sudo apt-get update && apt-get install mingw-w64 -y
 
 ---
 
-**How to revert wine32 (32bits) to use x64 architecture again** ❓
-  - **Remark:** In x64 architectures Venom framework will auto-revert **`wine32`** arch settings used by this module to work<br />
+**How to revert wine32 (32-bit) to use x64 (64-bit) architecture again** ❓
+  - **Remark:** In x64 architectures Venom framework will auto-revert **`wine32`** arch settings set by this module to work<br />
   to previous state (system default) after have finished is job (**`revert wine32 => wine64`**) using the follow command:
 ```
   sudo WINEARCH=win64 WINEPREFIX=/root/.wine winecfg
