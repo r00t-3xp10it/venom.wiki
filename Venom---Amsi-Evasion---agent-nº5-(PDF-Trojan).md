@@ -170,6 +170,9 @@ sudo apt-get update && apt-get install mingw-w64 -y
 **Remark:** I have named the Client description field to: `Cumulative Security Update KB4524147 (client)` for easy find.<br />
 ![taskman](https://user-images.githubusercontent.com/23490060/90702638-a11f5600-e283-11ea-9fc1-ed8cfe121a06.png)<br />
 
+**Remark:** venom **`settings`** file contains **'wine install absoluct path'** that this module requires to work<br />
+![oki](https://user-images.githubusercontent.com/23490060/90843928-9f749180-e35a-11ea-8d91-9165ac0b9017.png)<br />
+
 <br />
 
 ### 🥇 Credits & Special Thanks 🎉
