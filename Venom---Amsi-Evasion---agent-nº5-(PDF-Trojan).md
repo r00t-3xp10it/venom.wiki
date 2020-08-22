@@ -123,7 +123,7 @@ sudo apt-get update && apt-get install mingw-w64 -y
 |---|---|
 |WINEARCH=win32|Wine will start a 64-bit environment by default. You can change this behavior (to 32-bit)<br />using the **WINEARCH** environment variable. You can combine this with **WINEPREFIX** to<br />make a separate win32 and win64 environment ( wine multi-arch support )|
 |WINEPREFIX=/root/.wine|By default, Wine stores its config files and installed Windows programs in **`/root/`.wine**<br />under Kali linux distributions. But You can override the location Wine uses for a prefix with<br />the **WINEPREFIX** environment variable. ( if you wish to install it on a diferent location. )|
-|winecfg|Winecfg is a GUI configuration tool for Wine, designed to make life a little easier than editing the wine registry.|
+|winecfg|Winecfg is a GUI configuration tool for Wine, designed to make life a little easier than<br />editing the wine registry.|
 
 ```
   if ! [ -d "/run/user/0/" ]; then sudo mkdir -p /run/user/0/ ;fi
