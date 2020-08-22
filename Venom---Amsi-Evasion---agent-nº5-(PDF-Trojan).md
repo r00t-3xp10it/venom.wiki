@@ -130,7 +130,7 @@ sudo apt-get update && apt-get install mingw-w64 -y
   sudo WINEARCH=win32 WINEPREFIX=/root/.wine32 winecfg
 
   cd venom/bin
-  wget https://dl.winehq.org/wine/wine-mono/4.9.3/wine-mono-4.9.4.msi
+  wget https://dl.winehq.org/wine/wine-mono/4.9.4/wine-mono-4.9.4.msi
   wine msiexec /i wine-mono-4.9.4.msi
 ```
 
