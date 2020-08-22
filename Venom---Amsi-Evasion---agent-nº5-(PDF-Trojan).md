@@ -126,7 +126,7 @@ sudo apt-get update && apt-get install mingw-w64 -y
 |winecfg|Winecfg is a GUI configuration tool for Wine, designed to make life a little easier than<br />editing the wine registry.|
 
 ```
-  if ! [ -d "/run/user/0/" ]; then sudo mkdir -p /run/user/0/ ;fi
+  if [ ! -d "/run/user/0/" ]; then sudo mkdir -p /run/user/0/;fi
   sudo WINEARCH=win32 WINEPREFIX=/root/.wine32 winecfg
 
   cd venom/bin
