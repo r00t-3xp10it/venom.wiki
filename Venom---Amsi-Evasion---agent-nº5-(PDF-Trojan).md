@@ -95,6 +95,7 @@ sudo apt-get update && apt-get install mingw-w64 -y
 - Install wine-mono
 ```
   cd venom/bin
+  wget https://dl.winehq.org/wine/wine-mono/4.9.4/wine-mono-4.9.4.msi
   wine msiexec /i wine-mono-4.9.4.msi
 ```
 
