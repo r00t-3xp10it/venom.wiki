@@ -82,7 +82,7 @@ sudo apt-get update && apt-get install mingw-w64 -y
 
 ### 📦 Wine (32-bit) Install - Mandatory
 **Description:** Wine (32-bit) its required for venom to be able to execute the Server.exe thats going to recive the tcp connection<br />
-**Remark:** venom requires the use of **wine (32-bit)** because the Server/Client are x86 architecture compiled binarys<br /><br />
+**Remark:** venom requires the use of **wine (32-bit)** because the Server/Client are x86 (32-bit) architecture compiled binarys<br /><br />
 
 **x86 (32-bit) Architectures:**
 - Install Wine
