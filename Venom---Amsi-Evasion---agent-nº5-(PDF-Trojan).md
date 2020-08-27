@@ -175,7 +175,7 @@ sudo apt-get update && apt-get install mingw-w64 -y
 |---|---|
 |Shanty Damayanti (my geek wife)|for having 'commissioned' me this service (pdf trojan)|
 |@codings9|[for helping me debug PDF Trojan Server\Client execution on linux x64 system](https://gist.github.com/r00t-3xp10it/13e1bd5c657a1bd38bdf0a82d0e63309#gistcomment-3153563)|
-|An Ik|[for helping me debug venom.sh (agent nº5 PDF Trojan) on linux x64 systems](https://gist.github.com/r00t-3xp10it/001fb01363e4b2b7ffab447cfe9090eb)|
+|daniel durea|[for helping me debug venom.sh (agent nº5 PDF Trojan) on linux x64 systems](https://gist.github.com/r00t-3xp10it/001fb01363e4b2b7ffab447cfe9090eb)|
 
 - **[jump-to-top](https://github.com/r00t-3xp10it/venom/wiki/Venom---Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#octocat-module)**
 
