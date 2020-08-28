@@ -167,6 +167,12 @@ sudo apt-get update && apt-get install mingw-w64 -y
 - **[jump-to-top](https://github.com/r00t-3xp10it/venom/wiki/Venom---Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#octocat-module)**
 ---
 
+<br /
+
+### Final Notes
+![archconfigs](https://user-images.githubusercontent.com/23490060/91530495-17b2f800-e903-11ea-9a38-825e46321cbd.png)
+
+
 <br />
 
 ### 🥇 Credits & Special Thanks 🎉
