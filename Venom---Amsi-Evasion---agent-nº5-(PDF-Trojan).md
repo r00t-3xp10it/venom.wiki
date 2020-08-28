@@ -42,7 +42,6 @@ venom uses wine32 + ResourceHacker.exe to be able to replace the binary.exe icon
 ![1](https://user-images.githubusercontent.com/23490060/90891530-c317f600-e3b3-11ea-9336-de4a7b277306.png)<br />
 ![2](https://user-images.githubusercontent.com/23490060/90891683-01adb080-e3b4-11ea-9776-a7594e37bd0c.png)<br />
 ![4](https://user-images.githubusercontent.com/23490060/90891782-2bff6e00-e3b4-11ea-9db5-e89fe1059b26.png)<br />
-![3](https://user-images.githubusercontent.com/23490060/90891843-489ba600-e3b4-11ea-9f9d-6a0b06b33550.png)<br />
 ![uau](https://user-images.githubusercontent.com/23490060/91529711-b179a580-e901-11ea-8288-8f05e24b4512.png)<br /><br />
 
 **Remark:** Venom does **not** stop the Client.exe (process) on target-Host remotely, we need to do it manually ..<br />
