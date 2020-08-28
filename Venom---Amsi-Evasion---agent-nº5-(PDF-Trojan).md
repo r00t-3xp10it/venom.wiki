@@ -170,7 +170,7 @@ sudo apt-get update && apt-get install mingw-w64 -y
 <br />
 
 ### Final Notes
-If you are facing installation issues, than as last resource users can edit **`venom.sh`** to better config toolkit.
+If you are facing installation issues, than as last resource users can edit **`venom.sh`** script to better config the toolkit.
 ![archconfigs](https://user-images.githubusercontent.com/23490060/91530495-17b2f800-e903-11ea-9a38-825e46321cbd.png)
 
 
