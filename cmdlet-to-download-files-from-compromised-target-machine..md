@@ -46,31 +46,17 @@
 
    4º - In attacker PC access **`'http://RHOST:8086/'`** (web browser) to read/browse/download files.<br />
 
-<br />
-
-### :octocat: Social Engineering
-
-   If executed (webserver.ps1) without any **parameters** ...<br />
-   The cmdlet will search for **`python`** installation, if it does not find it, then<br />
-   search for **`curl`** (downloader), If it does not find it then activates **`-SForce 4`**<br />
-
-   If curl its found, then cmdlet downloads python-3.9.0.exe from python.og to $Env:TMP folder<br />
-   checks if file was been successfull downloaded, if yes, then starts one MsgBox alerting user<br />
-   that he has a python security update available for install, and executes the python-3.9.0.exe<br />
-
-
-
 <br /><br />
 
 ### :octocat: List of cmdlet parameters available
 
-|parameter|description|type|default value|
-|---|---|---|---|
-|-SPath|webserver working directory (remote)|string|"$Env:UserProfile"|
-|-SPort|webserver http port to use|int|"8086"|
-|-SBin|webserver ip address to bind|string|$null **(*)**|
-|-SForce|python installation social engineering|int|'0'|
-|-STime|python installation delay time between loops|int|'16'|
+|parameter|description|type|default value|syntax|
+|---|---|---|---|---|
+|-SPath|webserver working directory (remote)|string|"$Env:UserProfile"|.\webserver.ps1 -SPath "$Env:TMP"|
+|-SPort|webserver http port to use|int|"8086"|.\webserver.ps1 -SPort 8111|
+|-SBin|webserver ip address to bind|string|$null **(*)**|.\webserver.ps1 -SBind 127.0.0.1|
+|-SForce|python installation social engineering|int|'0'|.\webserver.ps1 -SForce 10|
+|-STime|python installation delay time between loops|int|'16'|.\webserver.ps1 -STime 16|
 
 **(*)** If not set any ip addr to bind, then webserver.ps1 auto-binds the remote ip addr.
 
