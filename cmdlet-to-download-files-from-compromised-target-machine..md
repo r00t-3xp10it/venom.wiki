@@ -16,7 +16,7 @@
 
    venom amsi evasion agents are reverse tcp shell's written in diferent languages (**ps|python|C-exe**).<br />
    Thats means attacker gets back a **cmd** prompt to interact with remote system. A fews days ago in a github<br />
-   conversation **`@europol123`** have ask me how do i download files from compromissed machine using shell access ?<br /><br />
+   conversation **`@europol123`** have ask me how to download files from compromissed machine using shell access ?<br /><br />
    **My response:** Use python http.server executed on target machine to build an webserver, and then access it on<br />
    attacker web browser to be abble to read/download/browse directorys. **<= REMARK:** http.server its limited to<br />
    what he can do derivated to remote directorys ACL permissions (F)(R)(W) attributes, depending of **shell** privileges ..<br /><br />
