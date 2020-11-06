@@ -19,7 +19,7 @@
    conversation **`@europol123`** have ask me how to download files from compromissed machine using shell access ?<br /><br />
    **My response:** Use python http.server executed on target machine to build an webserver, and then access it on<br />
    attacker web browser to be abble to read/download/browse directorys. **<= REMARK:** http.server its limited to<br />
-   what he can do derivated to remote directorys ACL permissions (F)(R)(W) attributes, depending of **shell** privileges ..<br /><br />
+   what he can do derivated to remote directorys **[`ACL permissions`](https://docs.microsoft.com/en-us/windows/win32/secauthz/access-control-lists)** (F)(R)(W) attributes, depending of **shell** privileges ..<br /><br />
    **His response:** And if target machine does not have python (http.server) installed ??<br /><br />
    **My response:** Use Social Engineering technic to trick target user into installing python..<br />
    **Note:** webserver.ps1 does not require admin privileges to work (but its limited to **ACL** permissions without it) ..<br />
