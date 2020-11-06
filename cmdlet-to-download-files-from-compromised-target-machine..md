@@ -51,38 +51,6 @@
 ### :octocat: Social Engineering
 
    If executed (webserver.ps1) without any **parameters** ...<br />
-   - Then the cmdlet search for **python** installation<br />
-     - **Found:** => Silent start the python http.server for us.<br />
-        -- The next tasks will not be executed then --
-   - The cmdlet search for **curl** installation (downloader)<br />
-     - **Found:** => Download python-3.9.0.exe binary from python.og<br />
-       - Remote Spawn's the Social Engineering MsgBox alerting for one python update<br />
-         - search for python-3.9.0 in $Env:TMP remote folder<br />
-           - **Found:** => Execute python windows installer<br />
-           - **Not Found:** => Activate **`-SForce 4`** parameter to use powershell Start-BitsTransfer (downloader)<br />
-             -- If **`-SForce`** parameter its **not** activated, then webserver.ps1 starts the http.server --<br /><br />
-
-   If executed (webserver.ps1) with **`-SForce 2`** parameter ...<br />
-   - Then the cmdlet search for **python** installation<br />
-     - **Found:** => Silent start the python http.server for us.<br />
-        -- The next tasks will not be executed then --<br />
-
-     - **Not Found:** => Search for python-3.9.0 in $Env:TMP remote folder<br />
-       - **found:** => Remote Spawn's the Social Engineering MsgBox alerting for one python update<br />
-         - Executes python windows installer<br />
-           - **`GOTO LOOP FUNCTION`**
-       - **not found:** => download it using Start-BitsTransfer<br />
-           - **`GOTO LOOP FUNCTION`**
-         - search for **python** installation<br />
-           - Search for python-3.9.0 in $Env:TMP remote folder<br />
-             - Executes python windows installer<br />
-               - **`GOTO LOOP FUNCTION`**
-                 - search for **python** installation<br />
-
-                   - Search for python-3.9.0 in $Env:TMP remote folder<br />
-                     - 
-
-
 
 
 <br /><br />
