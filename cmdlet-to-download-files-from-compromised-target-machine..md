@@ -48,15 +48,15 @@
 
 <br /><br />
 
-### :octocat: List of cmdlet parameters available
+### :octocat: List of cmdlet available parameter
 
 |parameter|description|type|default value|
 |---|---|---|---|
 |-SPath|webserver working directory (remote)|string|"$Env:UserProfile"|
 |-SPort|webserver http port to use|int|"8086"|
 |-SBin|webserver ip address to bind|string|$null **(*)**|
-|-SForce|python installation social engineering|int|'0'|
-|-STime|python installation delay time between loops|int|'16'|
+|-SForce|execute python windows installer the number of times set by -SForce parameter|int|'0'|
+|-STime|execute python windows installer with delay time between execution loops|int|'16'|
 
 **(*)** If not set any ip addr to bind, then webserver.ps1 auto-binds the remote ip addr.
 
