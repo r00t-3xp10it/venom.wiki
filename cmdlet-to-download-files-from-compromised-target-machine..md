@@ -46,6 +46,14 @@
 
    4º - In attacker PC access **`'http://RHOST:8086/'`** (web browser) to read/browse/download files.<br />
 
+<br />
+
+### :octocat: Social Engineering
+
+   If executed (webserver.ps1) without any **parameters**, then the cmdlet checks for **python** installation<br />
+   And if it finds it then silent start the python http.server for us. If 
+
+
 <br /><br />
 
 ### :octocat: List of cmdlet parameters available
