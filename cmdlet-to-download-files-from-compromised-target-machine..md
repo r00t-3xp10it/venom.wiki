@@ -24,6 +24,7 @@
    **My response:** Use Social Engineering technic to trick target user into installing python..<br />
    **Note:** webserver.ps1 does not require admin privileges to work (but its limited without it) ..<br />
    And thats the main reason why **[`webserver.ps1`](https://github.com/r00t-3xp10it/venom/blob/master/aux/webserver.ps1)** have born ...<br />
+![hui](https://user-images.githubusercontent.com/23490060/98138211-c56df480-1eba-11eb-886b-4e068f9ed857.png)
 
 <br /><br />
 
@@ -49,6 +50,7 @@
         powershell -W 1 -File "$Env:TMP\webserver.ps1" -SForce 3 -STime 16
 
    4º - In attacker PC access **`'http://RHOST:8086/'`** (web browser) to read/browse/download files.<br />
+![ijk](https://user-images.githubusercontent.com/23490060/98397228-ef5c1e00-2056-11eb-80b8-440fea0f8660.png)
 
 <br /><br />
 
