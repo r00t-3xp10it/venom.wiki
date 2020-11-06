@@ -10,7 +10,7 @@
    Optional Dependencies: curl|Start-BitsTransfer<br />
    PS cmdlet Dev version: v1.5<br />
 
-<br />
+<br /><br />
 
 ### :octocat: The reason why:
 
@@ -25,7 +25,7 @@
    **Note:** webserver.ps1 does not require admin privileges to work (but its limited without it) ..<br />
    And thats the main reason why **[`webserver.ps1`](https://github.com/r00t-3xp10it/venom/blob/master/aux/webserver.ps1)** have born ...<br />
 
-<br />
+<br /><br />
 
 ### :octocat: Description
 
@@ -33,7 +33,7 @@
    to download files from target machine. It uses social engineering to trick target user into install<br />
    Python-3.9.0.exe as a python security update if the target user does not have python installed.<br />
    This cmdlet then uses curl native binary (LolBin) to download/execute the python windows installer<br />
-   The follow 4 steps describes how to use webserver.ps1 on venom reverse tcp shell's<br /><br />
+   The follow 4 steps describes how to use webserver.ps1 on venom reverse tcp shell's<br />
 
    1º - Place this cmdlet in attacker machine apache2 webroot<br />
 
@@ -64,7 +64,7 @@
 
 **(*)** If not set any ip addr to bind, then webserver.ps1 auto-binds the remote ip addr.<br />
 
-<br />
+<br /><br />
 
 ### :octocat: Download cmdlet
 
