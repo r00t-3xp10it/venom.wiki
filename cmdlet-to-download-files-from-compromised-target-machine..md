@@ -22,14 +22,14 @@
    what he can do derivated to remote directorys **[`ACL permissions`](https://docs.microsoft.com/en-us/windows/win32/secauthz/access-control-lists)** (F)(R)(W) attributes, depending of **shell** privileges ..<br /><br />
    **His response:** And if target machine does not have python (http.server) installed ??<br /><br />
    **My response:** Use [Social Engineering](https://www.webroot.com/us/en/resources/tips-articles/what-is-social-engineering) technic to trick target user into installing python..<br />
-   **Note:** webserver.ps1 does not require admin privileges to work (but its limited to **ACL** permissions without it) ..<br />
+   **Note:** [webserver.ps1](https://github.com/r00t-3xp10it/venom/blob/master/aux/webserver.ps1) does not require admin privileges to work (but its limited to **ACL** permissions without it) ..<br />
 ![hui](https://user-images.githubusercontent.com/23490060/98138211-c56df480-1eba-11eb-886b-4e068f9ed857.png)
 
 <br /><br />
 
 ### :octocat: Description
 
-   This cmdlet has written to assist [venom](https://github.com/r00t-3xp10it/venom) amsi evasion reverse tcp shell's (agents) with the ability to download files from target machine. It uses social engineering to trick target user into install Python-3.9.0.exe as a python security update if the target user does not have python installed. This cmdlet uses curl|Start-BitsTransfer native binary [(LolBins)](https://lolbas-project.github.io/#) to download the python windows installer from www.python.org - The follow 4 steps describes how to use webserver.ps1 on venom reverse tcp shell's (handlers)<br />
+   This cmdlet has written to assist [venom](https://github.com/r00t-3xp10it/venom) amsi evasion reverse tcp shell's (agents) with the ability to download files from target machine. It uses social engineering to trick target user into install Python-3.9.0.exe as a python security update if the target user does not have python installed. This cmdlet uses curl|Start-BitsTransfer native binary [(LolBins)](https://lolbas-project.github.io/#) to download the python windows installer from www.python.org - The follow 4 steps describes how to use [webserver.ps1](https://github.com/r00t-3xp10it/venom/blob/master/aux/webserver.ps1) on venom reverse tcp shell's (handlers)<br />
 
    1º - Place this cmdlet in attacker machine apache2 webroot<br />
 
@@ -59,13 +59,13 @@
 |-SForce|execute the python windows installer **'xx'** number of times (loop) and check<br />after each execution for python success installation to exit the loop function.<br />**OR** exit loop function if the nº of attempts reach the **-SForce** parameter value|int|0|
 |-STime|execute the python windows installer with **'xx'** delay time between executions<br />The delay time its set in seconds and adds extra 4 seconds to the total time.<br />**Example:** -STime 16 (16+4=20) takes 20 sec between each interaction in total.|int|16|
 
-**(*)** If not set any ip addr to bind, then webserver.ps1 auto-binds the remote ip addr.<br />
+**(*)** If not set any ip address to bind, then [webserver.ps1](https://github.com/r00t-3xp10it/venom/blob/master/aux/webserver.ps1) auto-binds the remote ip addr.<br />
 
 <br /><br />
 
 ### :octocat: Download cmdlet
 
-    r00t@armagedon: wget https://raw.githubusercontent.com/r00t-3xp10it/venom/master/aux/webserver.ps1
+    r00t@armagedon:~$ wget https://raw.githubusercontent.com/r00t-3xp10it/venom/master/aux/webserver.ps1
 
 ### :octocat: Access cmdlet comment based help
 
