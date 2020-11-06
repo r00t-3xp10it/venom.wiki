@@ -52,7 +52,7 @@
 
 |parameter|description|type|default value|
 |---|---|---|---|
-|-SPath|webserver working directory (remote)|string|**"$Env:UserProfile"**|
+|-SPath|webserver working directory absoluct path (remote)|string|**"$Env:UserProfile"**|
 |-SPort|webserver http port to use|int|**"8086"**|
 |-SBin|webserver ip address to bind|string|**$null** **(*)**|
 |-SForce|execute the python windows installer **'xx'** number of times (loop)|int|**'0'**|
