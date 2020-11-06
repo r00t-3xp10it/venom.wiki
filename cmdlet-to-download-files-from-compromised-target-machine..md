@@ -18,7 +18,7 @@
    Thats means attacker gets back a **cmd** prompt to interact with remote system. A fews days ago in a github<br />
    conversation **`@europol123`** have ask me how to download files from compromissed machine using shell access ?<br />
    Because many of the native tools installed required some type of authentication or administrator privileges ..<br /><br />
-   **My response:** python http.server  (userland) exec on target machine to build an webserver, and then access it on<br />
+   **My response:** Use python http.server (userland) on target machine to build an webserver, and then access it on<br />
    attacker web browser to be abble to read/download/browse directorys. **<= REMARK:** http.server its limited to<br />
    what he can do derivated to remote directorys **[`ACL permissions`](https://docs.microsoft.com/en-us/windows/win32/secauthz/access-control-lists)** (F)(R)(W) attributes, depending of **shell** privileges ..<br /><br />
    **His response:** And if target machine does not have python (http.server) installed ??<br /><br />
