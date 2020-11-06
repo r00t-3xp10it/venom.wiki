@@ -51,6 +51,18 @@
 ### :octocat: Social Engineering
 
    If executed (webserver.ps1) without any **parameters** ...<br />
+   Search for python installation<br />
+   **found:** => Silent starts http.server<br />
+   -- The next steps are not executed then --<br /><br />
+
+      - **not found:** => search for **curl** installation<br />
+        - **found:** => Download python windows installer<br />
+          - Remote Spawn's Social Engineering MsgBox<br />
+            - search for **$Env:TMP\python-3.9.0.exe** installer<br />
+              - **found:** => Execute python windows installer<br />
+              - **not found:** => Activate -SForce parameter to use powershell Start-BitsTransfer<br />
+        - **not found:** => Activate -SForce parameter to use powershell Start-BitsTransfer<br />
+
 
 
 <br /><br />
