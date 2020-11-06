@@ -16,4 +16,6 @@
    Thats meens attacker gets back a **cmd** prompt to interact with remote system. A fews days ago in a github<br />
    conversation **`@europol123`** have ask me how do i download files from compromissed machine using shell access ?<br /><br />
    **My response:** Use python http.server executed on target machine to build an webserver, and then access it on<br />
-   attacker web browser..
+   attacker web browser to be abble to read/download/browse directorys. **<= REMARK:** http.server its limmited to<br />
+   what he can do derivated to directory ACL permissions (F)(R)(W) attributes ..
+..
