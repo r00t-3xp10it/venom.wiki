@@ -65,6 +65,8 @@
 
 ### :octocat: Download cmdlet
 
+Wget Download|[Manual download](https://github.com/r00t-3xp10it/venom/blob/master/aux/webserver.ps1)
+
     r00t@armagedon:~$ wget https://raw.githubusercontent.com/r00t-3xp10it/venom/master/aux/webserver.ps1
 
 ### :octocat: Access cmdlet comment based help
