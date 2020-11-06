@@ -54,7 +54,7 @@
 |---|---|---|---|
 |-SPath|webserver working directory absoluct path (remote)|string|**"$Env:UserProfile"**|
 |-SPort|webserver http port to use|int|**"8086"**|
-|-SBin|webserver ip address to bind|string|**$null** **(*)**|
+|-SBind|webserver ip address to bind|string|**$null** **(*)**|
 |-SForce|execute the python windows installer **'xx'** number of times (loop)|int|**'0'**|
 |-STime|execute python windows installer with delay time between execution loops|int|**'16'**|
 
