@@ -29,8 +29,7 @@
 
 ### :octocat: Description
 
-   This cmdlet has written to assist venom amsi evasion reverse tcp shell's (agents) with the ability<br />
-   to download files from target machine. It uses social engineering to trick target user into install<br />
+   This cmdlet has written to assist venom amsi evasion reverse tcp shell's (agents) with the ability to download files from target machine. It uses social engineering to trick target user into install<br />
    Python-3.9.0.exe as a python security update if the target user does not have python installed.<br />
    This cmdlet uses curl|Start-BitsTransfer native binary(s) to download the python windows installer<br />
    The follow 4 steps describes how to use webserver.ps1 on venom reverse tcp shell's<br />
