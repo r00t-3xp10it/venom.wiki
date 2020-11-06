@@ -38,7 +38,7 @@
    1º - Place this cmdlet in attacker machine apache2 webroot<br />
 
         cp venom/aux/webserver.ps1 /var/www/html/webserver.ps1
-        service apache2 start  <= Skip this step if venom its up and running. ;)
+        service apache2 start  <= 'Skip this step if venom its up and running' ;)
 
    2º - Then upload the webserver using the reverse tcp shell prompt (handler)<br />
 
