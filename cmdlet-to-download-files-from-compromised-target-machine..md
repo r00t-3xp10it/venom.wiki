@@ -51,17 +51,12 @@
 ### :octocat: Social Engineering
 
    If executed (webserver.ps1) without any **parameters** ...<br />
-   Search for python installation<br />
-   **found:** => Silent starts http.server<br />
-   -- The next steps are not executed then --<br /><br />
+   The cmdlet will search for **`python`** installation, if it does not find it, then<br />
+   search for **`curl`** (downloader), If it does not find it then activates **`-SForce 4`**<br />
 
-      - **not found:** => search for **curl** installation<br />
-        - **found:** => Download python windows installer<br />
-          - Remote Spawn's Social Engineering MsgBox<br />
-            - search for **$Env:TMP\python-3.9.0.exe** installer<br />
-              - **found:** => Execute python windows installer<br />
-              - **not found:** => Activate -SForce parameter to use powershell Start-BitsTransfer<br />
-        - **not found:** => Activate -SForce parameter to use powershell Start-BitsTransfer<br />
+   If curl its found, then cmdlet downloads python-3.9.0.exe from python.og to $Env:TMP folder<br />
+   checks if file was been successfull downloaded, if yes, then starts one MsgBox alerting user<br />
+   that he has a python security update available for install, and executes the python-3.9.0.exe<br />
 
 
 
