@@ -45,4 +45,17 @@
 
    4º - In attacker PC access **`'http://RHOST/8086/'`** (web browser) to read/browse/download files.<br />
 
-<br />
+<br /><br />
+
+### :octocat: List of cmdlet parameters available
+
+|parameter|description|type|default value|
+|---|---|---|---|
+|-SPath|webserver working directory (remote)|string|"$Env:UserProfile"|
+|-SPort|webserver http port to use|int|"8086"|
+|-SBin|webserver ip address to bind|string|$null **(*)**|
+|-SForce|python installation social engineering|int|'0'|
+|-STime|python installation delay time between loops|int|'16'|
+
+**(*)** If not set any ip addr to bind, then webserver.ps1 auto-binds the remote ip addr.
+
