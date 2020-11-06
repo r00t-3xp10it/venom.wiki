@@ -1,3 +1,5 @@
+![banner](https://user-images.githubusercontent.com/23490060/98272205-bd7c8600-1f88-11eb-87ad-d6ba15cb77d2.png)<br /><br />
+
 ### :octocat: SYNOPSIS:
 
 **cmdlet to read/browse/download files from compromised target machine (windows).**
