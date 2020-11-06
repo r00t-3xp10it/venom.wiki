@@ -59,7 +59,7 @@
 |-SPath|webserver working directory absoluct path (remote)|string|"$Env:UserProfile"|
 |-SPort|webserver http port to use (from 8080 to 8999)|int|"8086"|
 |-SBind|webserver ip address to bind (LocalHost or ip address)|string|$null **(*)**|
-|-SForce|execute the python windows installer **'xx'** number of times (loop) and check for python success installation<br/>to exit loop function OR exit loop function if the number of attempts reaches the value input by -SForce parameter|int|'0'|
+|-SForce|execute the python windows installer **'xx'** number of times (loop) and check<br />for python success installation to exit loop function. OR exit loop function if<br />the number of attempts reaches the value input by -SForce parameter|int|'0'|
 |-STime|execute the python windows installer with **'xx'** delay time between executions|int|'16'|
 
 **(*)** If not set any ip addr to bind, then webserver.ps1 auto-binds the remote ip addr.<br />
