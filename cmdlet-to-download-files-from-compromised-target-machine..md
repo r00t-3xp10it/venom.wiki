@@ -21,7 +21,7 @@
    **His response:** And if target machine does not have python (http.server) installed ??<br /><br />
    **My response:** Use Social Engineering technic to trick target user into installing python..<br />
    And thats the main reason why **[`webserver.ps1`](https://github.com/r00t-3xp10it/venom/blob/master/aux/webserver.ps1)** have born ...<br />
-   Final note: webserver.ps1 does not require administrator privileges to work (but its limmited without it) ..
+   **Note:** webserver.ps1 does not require admin privileges to work (but its limmited without it) ..
 
 <br />
 
