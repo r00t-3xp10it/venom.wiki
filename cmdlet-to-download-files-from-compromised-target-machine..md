@@ -60,7 +60,7 @@
 |-SPort|webserver http port to use (from 8080 to 8999)|int|"8086"|
 |-SBind|webserver ip address to bind (LocalHost or ip address)|string|$null **(*)**|
 |-SForce|execute the python windows installer **'xx'** number of times (loop) and check<br />after each execution for python success installation to exit loop function.<br />**OR** exit loop function if the nº of attempts reache the **-SForce** parameter value|int|'0'|
-|-STime|execute the python windows installer with **'xx'** delay time between executions<br />The delay time its set in seconds and adds extra 4 sec to the total time.<br />Example: -SForce 16 (+4=20) takes 20 seconds between each interaction|int|'16'|
+|-STime|execute the python windows installer with **'xx'** delay time between executions<br />The delay time its set in seconds and adds extra 4 sec to the total time.<br />**Example:** -SForce 16 (+4=20) takes 20 seconds between each interaction.|int|'16'|
 
 **(*)** If not set any ip addr to bind, then webserver.ps1 auto-binds the remote ip addr.<br />
 
