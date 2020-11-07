@@ -76,6 +76,7 @@
 
 - [ ] IF not set any ip address to bind [<**-SBind**>] **`=>`** Then webserver.ps1 auto-binds the target host ip address.
 - [ ] The loop function stops **`=>`** IF 'python installation its found'. OR **`=>`** IF the nº of attemps 'set by [<**-SForce**>] is reached'
+- [ ] All webserver.ps1 parameters are **[`NOT possitional`](https://devblogs.microsoft.com/scripting/the-problem-with-powershell-positional-parameters/)** **`=>`** It means that we can exec then in any order that we desire ..
 
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine#octocat-synopsis)**<br />
 <br /><br />
