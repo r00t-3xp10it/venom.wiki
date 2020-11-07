@@ -64,7 +64,7 @@
 
 |parameter|description|type|default value|
 |---|---|---|---|
-|-SPath|webserver working directory absoluct path (remote)|string|"$Env:USERPROFILE"|
+|-SPath|webserver working directory absoluct path (remote)|string|"$Env:userprofile"|
 |-SPort|webserver http port to use (recomended from 8080 to 8999)|int|8086|
 |-SBind|webserver ip address to bind (localhost or Ip Address)|string|$null|
 |-SForce|execute the python windows installer **'xx'** number of times (loop) and check<br />after each execution for python success installation to exit the loop function.<br />**OR** exit loop function if the nº of attempts reach the **-SForce** parameter value|int|0|
