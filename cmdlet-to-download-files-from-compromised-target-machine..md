@@ -16,7 +16,7 @@
 **[3] - [Cmdlet Parameters](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine.#octocat-cmdlet-parameters)**<br />
 **[4] - [Final Notes](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine.#octocat-final-notes)**<br />
 **[5] - [Download Cmdlet](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine.#octocat-download-cmdlet)**<br />
-**[6] - [Get-Help Cmdlet](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine.#octocat-access-cmdlet-comment-based-help)**<br /><br />
+**[6] - [Get-Help Cmdlet](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine.#octocat-download-cmdlet)**<br /><br />
 
 <br /><br />
 
@@ -92,5 +92,6 @@ Wget Download|[Manual download](https://github.com/r00t-3xp10it/venom/blob/maste
     PS C:\> Get-Help .\webserver.ps1 -full
 
 <br />
+
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine.#octocat-synopsis)**<br />
 
