@@ -74,6 +74,7 @@
 
 ### :octocat: Final Notes
 
+- [ ] IN [<-**SPath**>] parameter declarations its **recomended **to use double [".."] quotes in path declarations.
 - [ ] IF not set any ip address to bind [<**-SBind**>] **`=>`** Then webserver.ps1 auto-binds the target host ip address.
 - [ ] All webserver.ps1 parameters are **[`NOT possitional`](https://devblogs.microsoft.com/scripting/the-problem-with-powershell-positional-parameters/)** **`=>`** It means that we can exec then in any order that we desire ..
 - [ ] The loop function stops **`=>`** IF 'python installation its found'. OR **`=>`** IF the nº of attemps 'set by [<**-SForce**>] is reached'
