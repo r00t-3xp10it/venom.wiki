@@ -10,8 +10,7 @@
    Optional Dependencies: curl|Start-BitsTransfer<br />
    PS cmdlet Dev version: v1.5<br /><br /><br />
 
-
-### :octocat: WIKI QUICK JUMP LINKS
+### :octocat: Wiki Jump Links
 **[1] - [GCC (mingw32 or mingw-w64) Manual Install](https://github.com/r00t-3xp10it/venom/wiki/Venom---Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#-gcc-mingw32-or-mingw-w64-manual-install)**<br />
 **[2] - [Wine (32-bit) Install - Mandatory](https://github.com/r00t-3xp10it/venom/wiki/Venom---Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#-wine-32-bit-install---mandatory)**<br />
 **[3] - [ResourceHacker Install (x86|x64)](https://github.com/r00t-3xp10it/venom/wiki/Venom---Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#-resourcehacker-install-x86x64)**<br />
@@ -21,7 +20,7 @@
 
 <br /><br />
 
-### :octocat: THE REASON WHY
+### :octocat: The Reason Why
 
    [venom](https://github.com/r00t-3xp10it/venom) amsi evasion agents are reverse tcp shell's written in diferent languages (**ps|python|C-exe**).<br />
    Thats means attacker gets back a **'cmd prompt'** to interact with remote system. A fews days ago in a github<br />
@@ -37,7 +36,7 @@
 
 <br /><br />
 
-### :octocat: DESCRIPTION
+### :octocat: Description
 
    This cmdlet has written to assist [venom](https://github.com/r00t-3xp10it/venom) amsi evasion reverse tcp shell's (agents) with the ability to download files from target machine. It uses social engineering to trick target user into install Python-3.9.0.exe as a python security update if the target user does not have python installed. This cmdlet uses curl|Start-BitsTransfer native binary [(LolBins)](https://lolbas-project.github.io/#) to download the python windows installer from www.python.org - The follow 4 steps describes how to use [webserver.ps1](https://github.com/r00t-3xp10it/venom/blob/master/aux/webserver.ps1) on venom reverse tcp shell's (handlers)<br />
 
@@ -59,7 +58,7 @@
 
 <br /><br />
 
-### :octocat: CMDLET AVAILABLE PARAMETERS
+### :octocat: Cmdlet Available Parameters
 
 |parameter|description|type|default value|
 |---|---|---|---|
@@ -74,13 +73,13 @@
 
 <br /><br />
 
-### :octocat: DOWNLOAD CMDLET
+### :octocat: Download Cmdlet
 
 Wget Download|[Manual download](https://github.com/r00t-3xp10it/venom/blob/master/aux/webserver.ps1)
 
     r00t@armagedon:~$ wget https://raw.githubusercontent.com/r00t-3xp10it/venom/master/aux/webserver.ps1
 
-### :octocat: ACCESS CMDLET COMMENT BASED HELP
+### :octocat: Access Cmdlet Comment Based Help
 
     PS C:\> Get-Help .\webserver.ps1 -full
 
