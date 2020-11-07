@@ -18,6 +18,8 @@
 **[5] - [Download Cmdlet](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine#octocat-download-cmdlet)**<br />
 **[6] - [Get-Help Cmdlet](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine#octocat-download-cmdlet)**<br /><br />
 
+---
+
 <br /><br />
 
 ### :octocat: The Reason Why
@@ -70,6 +72,8 @@
 |-STime|execute the python windows installer with **'xx'** delay time between executions<br />The delay time its set in seconds and adds extra 4 seconds to the total time.<br />**eg:** -STime **16** (**16**+4=20) => Delay 20 sec between each **-SForce** interactions|int|16|<br />
 
 ![ok](https://user-images.githubusercontent.com/23490060/98428268-a462fa80-2098-11eb-8708-3f67aa81cfd1.png)<br />
+
+<br /><br />
 
 ### :octocat: Final Notes
 
