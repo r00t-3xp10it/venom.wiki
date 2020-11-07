@@ -74,8 +74,8 @@
 
 ### :octocat: Final Notes
 
-- [ ] 1º - If not set any ip address to bind **`=>`** then webserver.ps1 auto-binds the target host ip address.
-- [ ] 2º - The loop function stops **`=>`** If 'python installation its found'. OR **`=>`** if the nº of attemps 'set by -SForce is reached'
+- [ ] 1º - If not set any ip address to bind (-SBind) **`=>`** then webserver.ps1 auto-binds the target host ip address.
+- [ ] 2º - The loop function stops **`=>`** If 'python installation its found'. OR **`=>`** if the nº of attemps 'set by (-SForce) is reached'
 
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine#octocat-synopsis)**<br />
 <br /><br />
