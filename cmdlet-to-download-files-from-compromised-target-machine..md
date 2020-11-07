@@ -13,11 +13,10 @@
 ### :octocat: Wiki Jump Links
 **[1] - [The Reason Why](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine.#octocat-the-reason-why)**<br />
 **[2] - [Description](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine.#octocat-description)**<br />
-**[3] - [Cmdlet Available Parameters](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine.#octocat-cmdlet-available-parameters)**<br />
+**[3] - [Cmdlet Parameters](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine.#octocat-cmdlet-available-parameters)**<br />
 **[4] - [Final Notes](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine.#octocat-final-notes)**<br />
 **[5] - [Download Cmdlet](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine.#octocat-download-cmdlet)**<br />
-**[6] - [Access Cmdlet Comment Based Help](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine.#octocat-access-cmdlet-comment-based-help)**<br /><br />
-
+**[6] - [Get-Help Cmdlet](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine.#octocat-access-cmdlet-comment-based-help)**<br /><br />
 
 <br /><br />
 
@@ -33,7 +32,8 @@
    **His response:** And if target machine does not have python (http.server) installed ??<br /><br />
    **My response:** Use [Social Engineering](https://www.webroot.com/us/en/resources/tips-articles/what-is-social-engineering) technic to trick target user into installing python..<br />
    **Note:** [webserver.ps1](https://github.com/r00t-3xp10it/venom/blob/master/aux/webserver.ps1) does not require admin privileges to work (but its limited to **[`ACL permissions`](https://docs.microsoft.com/en-us/windows/win32/secauthz/access-control-lists)** **(F)(R)** without it) ..<br />
-![hui](https://user-images.githubusercontent.com/23490060/98138211-c56df480-1eba-11eb-886b-4e068f9ed857.png)
+![hui](https://user-images.githubusercontent.com/23490060/98138211-c56df480-1eba-11eb-886b-4e068f9ed857.png)<br />
+**[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine.#octocat-synopsis)**<br />
 
 <br /><br />
 
@@ -55,11 +55,12 @@
         [SKYNET] C:\Users\pedro\Desktop> powershell -W 1 -File "$Env:TMP\webserver.ps1" -SForce 3 -STime 16
 
    4º - In attacker PC access **`'http://RHOST:8086/'`** (web browser) to read/browse/download files.<br />
-![ijk](https://user-images.githubusercontent.com/23490060/98397228-ef5c1e00-2056-11eb-80b8-440fea0f8660.png)
+![ijk](https://user-images.githubusercontent.com/23490060/98397228-ef5c1e00-2056-11eb-80b8-440fea0f8660.png)<br />
+**[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine.#octocat-synopsis)**<br />
 
 <br /><br />
 
-### :octocat: Cmdlet Available Parameters
+### :octocat: Cmdlet Parameters
 
 |parameter|description|type|default value|
 |---|---|---|---|
@@ -70,13 +71,14 @@
 |-STime|execute the python windows installer with **'xx'** delay time between executions<br />The delay time its set in seconds and adds extra 4 seconds to the total time.<br />**eg:** -STime **16** (**16**+4=20) => Delay 20 sec between each **-SForce** interactions|int|16|
 
 **(*) If not set any ip address to bind, then [webserver.ps1](https://github.com/r00t-3xp10it/venom/blob/master/aux/webserver.ps1) auto-binds the remote ip addr.**<br />
-![ok](https://user-images.githubusercontent.com/23490060/98428268-a462fa80-2098-11eb-8708-3f67aa81cfd1.png)
+![ok](https://user-images.githubusercontent.com/23490060/98428268-a462fa80-2098-11eb-8708-3f67aa81cfd1.png)<br />
+**[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine.#octocat-synopsis)**<br />
 
 <br /><br />
 
-
 ### :octocat: Final Notes
 
+**[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine.#octocat-synopsis)**<br />
 <br />
 
 ### :octocat: Download Cmdlet
@@ -85,9 +87,10 @@ Wget Download|[Manual download](https://github.com/r00t-3xp10it/venom/blob/maste
 
     r00t@armagedon:~$ wget https://raw.githubusercontent.com/r00t-3xp10it/venom/master/aux/webserver.ps1
 
-### :octocat: Access Cmdlet Comment Based Help
+### :octocat: Get-Help Cmdlet
 
     PS C:\> Get-Help .\webserver.ps1 -full
 
 <br />
+**[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine.#octocat-synopsis)**<br />
 
