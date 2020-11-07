@@ -1,18 +1,27 @@
 ![banner](https://user-images.githubusercontent.com/23490060/98272205-bd7c8600-1f88-11eb-87ad-d6ba15cb77d2.png)<br /><br />
 
-### :octocat: SYNOPSIS:
+### :octocat: SYNOPSIS
 
-**cmdlet to read/browse/download files from compromised target machine (windows).**
+**'cmdlet to read/browse/download files from compromised target machine (windows)'.**
 
    Author: r00t-3xp10it (SSA RedTeam @2020)<br />
    Tested Under: Windows 10 - Build 18363<br />
    Required Dependencies: python (http.server)<br />
    Optional Dependencies: curl|Start-BitsTransfer<br />
-   PS cmdlet Dev version: v1.5<br />
+   PS cmdlet Dev version: v1.5<br /><br /><br />
+
+
+### :octocat: WIKI QUICK JUMP LINKS
+**[1] - [GCC (mingw32 or mingw-w64) Manual Install](https://github.com/r00t-3xp10it/venom/wiki/Venom---Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#-gcc-mingw32-or-mingw-w64-manual-install)**<br />
+**[2] - [Wine (32-bit) Install - Mandatory](https://github.com/r00t-3xp10it/venom/wiki/Venom---Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#-wine-32-bit-install---mandatory)**<br />
+**[3] - [ResourceHacker Install (x86|x64)](https://github.com/r00t-3xp10it/venom/wiki/Venom---Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#-resourcehacker-install-x86x64)**<br />
+**[4] - [Credits Special Thanks](https://github.com/r00t-3xp10it/venom/wiki/Venom---Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#-credits--special-thanks-)**<br />
+**[5] - [Report Issues](https://github.com/r00t-3xp10it/venom/issues)**<br /><br />
+
 
 <br /><br />
 
-### :octocat: The reason why:
+### :octocat: THE REASON WHY
 
    [venom](https://github.com/r00t-3xp10it/venom) amsi evasion agents are reverse tcp shell's written in diferent languages (**ps|python|C-exe**).<br />
    Thats means attacker gets back a **'cmd prompt'** to interact with remote system. A fews days ago in a github<br />
@@ -28,7 +37,7 @@
 
 <br /><br />
 
-### :octocat: Description
+### :octocat: DESCRIPTION
 
    This cmdlet has written to assist [venom](https://github.com/r00t-3xp10it/venom) amsi evasion reverse tcp shell's (agents) with the ability to download files from target machine. It uses social engineering to trick target user into install Python-3.9.0.exe as a python security update if the target user does not have python installed. This cmdlet uses curl|Start-BitsTransfer native binary [(LolBins)](https://lolbas-project.github.io/#) to download the python windows installer from www.python.org - The follow 4 steps describes how to use [webserver.ps1](https://github.com/r00t-3xp10it/venom/blob/master/aux/webserver.ps1) on venom reverse tcp shell's (handlers)<br />
 
@@ -50,7 +59,7 @@
 
 <br /><br />
 
-### :octocat: List of cmdlet available parameters
+### :octocat: CMDLET AVAILABLE PARAMETERS
 
 |parameter|description|type|default value|
 |---|---|---|---|
@@ -65,13 +74,13 @@
 
 <br /><br />
 
-### :octocat: Download cmdlet
+### :octocat: DOWNLOAD CMDLET
 
 Wget Download|[Manual download](https://github.com/r00t-3xp10it/venom/blob/master/aux/webserver.ps1)
 
     r00t@armagedon:~$ wget https://raw.githubusercontent.com/r00t-3xp10it/venom/master/aux/webserver.ps1
 
-### :octocat: Access cmdlet comment based help
+### :octocat: ACCESS CMDLET COMMENT BASED HELP
 
     PS C:\> Get-Help .\webserver.ps1 -full
 
