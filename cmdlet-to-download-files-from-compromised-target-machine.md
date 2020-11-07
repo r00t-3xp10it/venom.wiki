@@ -66,7 +66,7 @@
 |---|---|---|---|
 |-SPath|webserver working directory absoluct path (remote)|string|"$Env:UserProfile"|
 |-SPort|webserver http port to use (recomended from 8080 to 8999)|int|8086|
-|-SBind|webserver ip address to bind (localhost or Ip Address)|string|$null **(*)**|
+|-SBind|webserver ip address to bind (localhost or Ip Address)|string|$null                                            **(*)**|
 |-SForce|execute the python windows installer **'xx'** number of times (loop) and check<br />after each execution for python success installation to exit the loop function.<br />**OR** exit loop function if the nº of attempts reach the **-SForce** parameter value|int|0 **(\*\*)**|
 |-STime|execute the python windows installer with **'xx'** delay time between executions<br />The delay time its set in seconds and adds extra 4 seconds to the total time.<br />**eg:** -STime **16** (**16**+4=20) => Delay 20 sec between each **-SForce** interactions|int|16|
 
