@@ -72,7 +72,7 @@
 
 **(*) If not set any ip address to bind, then [webserver.ps1](https://github.com/r00t-3xp10it/venom/blob/master/aux/webserver.ps1) auto-binds the remote ip addr.**<br />
 ![ok](https://user-images.githubusercontent.com/23490060/98428268-a462fa80-2098-11eb-8708-3f67aa81cfd1.png)<br />
-**(\*\*) Remark: The loop function stops. If python installation its found. OR: if the nº of attemps set by -Sforce is reached**<br />
+**(\*\*) Remark: The loop function stops. If 'python installation its found'. OR: if the nº of attemps 'set by -Sforce is reached'**<br />
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine#octocat-synopsis)**<br />
 
 <br /><br />
