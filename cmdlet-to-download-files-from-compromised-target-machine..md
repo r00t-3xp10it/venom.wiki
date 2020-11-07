@@ -14,8 +14,9 @@
 **[1] - [The Reason Why](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine.#octocat-the-reason-why)**<br />
 **[2] - [Description](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine.#octocat-description)**<br />
 **[3] - [Cmdlet Available Parameters](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine.#octocat-cmdlet-available-parameters)**<br />
-**[4] - [Credits Special Thanks](https://github.com/r00t-3xp10it/venom/wiki/Venom---Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#-credits--special-thanks-)**<br />
-**[5] - [Report Issues](https://github.com/r00t-3xp10it/venom/issues)**<br /><br />
+**[4] - [Final Notes](https://github.com)**<br />
+**[5] - [Download Cmdlet](https://github.com/r00t-3xp10it/venom/issues)**<br />
+**[6] - [Access Cmdlet Comment Based Help](https://github.com/r00t-3xp10it/venom/issues)**<br /><br />
 
 
 <br /><br />
@@ -72,6 +73,11 @@
 ![ok](https://user-images.githubusercontent.com/23490060/98428268-a462fa80-2098-11eb-8708-3f67aa81cfd1.png)
 
 <br /><br />
+
+
+### :octocat: Final Notes
+
+<br />
 
 ### :octocat: Download Cmdlet
 
