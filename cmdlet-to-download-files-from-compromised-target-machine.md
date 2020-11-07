@@ -53,7 +53,7 @@
 
    3º - Now remote execute webserver using the reverse tcp shell prompt (handler)<br />
 
-        [SKYNET] C:\Users\pedro\Desktop> powershell -W 1 -File "$Env:TMP\webserver.ps1" -SForce 3 -STime 16
+        [SKYNET] C:\Users\pedro\Desktop> powershell -W 1 -File "$Env:TMP\webserver.ps1" -SForce 
 
    4º - In attacker PC access **`'http://RHOST:8086/'`** (web browser) to read/browse/download files.<br />
 ![ijk](https://user-images.githubusercontent.com/23490060/98397228-ef5c1e00-2056-11eb-80b8-440fea0f8660.png)<br />
@@ -69,7 +69,7 @@
 |-SPort|webserver http port to use (recomended from 8080 to 8999)|int|8086|
 |-SBind|webserver ip address to bind (localhost or Ip Address)|string|$null|
 |-SForce|execute the python windows installer **'xx'** number of times (loop) and check<br />after each execution for python success installation to exit the loop function.<br />**OR** exit loop function if the nº of attempts reach the **-SForce** parameter value|int|0|
-|-STime|execute the python windows installer with **'xx'** delay time between executions<br />The delay time its set in seconds and adds extra 4 seconds to the total time.<br />**eg:** -STime **16** (**16**+4=20) => Delay 20 sec between each **-SForce** interactions|int|16|<br />
+|-STime|execute the python windows installer with **'xx'** delay time between executions<br />The delay time its set in seconds and adds extra 4 seconds to the total time.<br />**eg:** -STime **16** (**16**+4=20) => Delays 20 sec between each **-SForce** interaction|int|16|<br />
 
 ![ok](https://user-images.githubusercontent.com/23490060/98428268-a462fa80-2098-11eb-8708-3f67aa81cfd1.png)<br />
 
