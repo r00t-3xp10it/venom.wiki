@@ -16,7 +16,7 @@
 **[3] - [Cmdlet Available Parameters](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine.#octocat-cmdlet-available-parameters)**<br />
 **[4] - [Final Notes](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine.#octocat-final-notes)**<br />
 **[5] - [Download Cmdlet](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine.#octocat-download-cmdlet)**<br />
-**[6] - [Access Cmdlet Comment Based Help](https://github.com/r00t-3xp10it/venom/issues)**<br /><br />
+**[6] - [Access Cmdlet Comment Based Help](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine.#octocat-access-cmdlet-comment-based-help)**<br /><br />
 
 
 <br /><br />
