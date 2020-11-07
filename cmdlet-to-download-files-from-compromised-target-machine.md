@@ -31,7 +31,6 @@
    what he can do derivated to remote directorys **[`ACL permissions`](https://docs.microsoft.com/en-us/windows/win32/secauthz/access-control-lists)** (F)(R)(W) attributes. (depends of **shell** privileges)<br /><br />
    **His response:** And if target machine does not have python (http.server) installed ??<br /><br />
    **My response:** Use [Social Engineering](https://www.webroot.com/us/en/resources/tips-articles/what-is-social-engineering) technic to trick target user into installing python..<br />
-   **Note:** [webserver.ps1](https://github.com/r00t-3xp10it/venom/blob/master/aux/webserver.ps1) does not require admin privileges to work (but its limited to **[`ACL permissions`](https://docs.microsoft.com/en-us/windows/win32/secauthz/access-control-lists)** **(F)(R)** without it) ..<br />
 ![hui](https://user-images.githubusercontent.com/23490060/98138211-c56df480-1eba-11eb-886b-4e068f9ed857.png)<br />
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine#octocat-synopsis)**<br />
 
@@ -78,6 +77,7 @@
 - [ ] IF not set any ip address to bind [<**-SBind**>] **`=>`** Then webserver.ps1 auto-binds the target host ip address.
 - [ ] All webserver.ps1 parameters are **[`NOT possitional`](https://devblogs.microsoft.com/scripting/the-problem-with-powershell-positional-parameters/)** **`=>`** It means that we can exec then in any order that we desire ..
 - [ ] The loop function stops **`=>`** IF 'python installation its found'. OR **`=>`** IF the nº of attemps 'set by [<**-SForce**>] is reached'
+- [ ] [webserver.ps1](https://github.com/r00t-3xp10it/venom/blob/master/aux/webserver.ps1) does not require admin privileges to work (but its limited to **[`ACL permissions`](https://docs.microsoft.com/en-us/windows/win32/secauthz/access-control-lists)** **(F)(R)** without it) ..<br />
 
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine#octocat-synopsis)**<br />
 <br /><br />
