@@ -79,7 +79,7 @@
 
 - [ ] IN [<-**SPath**>] parameter declarations its **recomended** the use of double "..." quotes in path declarations.
 - [ ] IF not set any ip address to bind [<**-SBind**>] **`=>`** Then webserver.ps1 auto-binds the target host ip address.
-- [ ] Use **`CTRL+C`** to abort the webserver (IF webserver its used under **venom**, then ctrl+c will exit the rev tcp shell also.)
+- [ ] Use **`CTRL+C`** to abort the webserver (IF **CTRL+C** its pressed in **reverse tcp shell**, then it will close it also)
 - [ ] All webserver.ps1 parameters are **[`NOT possitional`](https://devblogs.microsoft.com/scripting/the-problem-with-powershell-positional-parameters/)** **`=>`** It means that we can exec then in any order that we desire ..
 - [ ] The loop function stops **`=>`** IF 'python installation its found'. OR **`=>`** IF the nº of attemps 'set by [<**-SForce**>] is reached'
 - [ ] webserver.ps1 does not require admin privileges to work. **(But its limited by [`ACL permissions`](https://docs.microsoft.com/en-us/windows/win32/secauthz/access-control-lists) (R)(W) without admin privs)**<br />
