@@ -13,7 +13,7 @@
 ### :octocat: Wiki Jump Links
 **[1] - [The Reason Why](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine.#octocat-the-reason-why)**<br />
 **[2] - [Description](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine.#octocat-description)**<br />
-**[3] - [ResourceHacker Install (x86|x64)](https://github.com/r00t-3xp10it/venom/wiki/Venom---Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#-resourcehacker-install-x86x64)**<br />
+**[3] - [Cmdlet Available Parameters](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine.#octocat-cmdlet-available-parameters)**<br />
 **[4] - [Credits Special Thanks](https://github.com/r00t-3xp10it/venom/wiki/Venom---Amsi-Evasion---agent-n%C2%BA5-(PDF-Trojan)#-credits--special-thanks-)**<br />
 **[5] - [Report Issues](https://github.com/r00t-3xp10it/venom/issues)**<br /><br />
 
