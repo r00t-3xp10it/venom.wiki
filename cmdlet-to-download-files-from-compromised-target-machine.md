@@ -80,12 +80,12 @@
 
 - [x] A List of cmdline commands (**to execute in reverse tcp shell**) can be found **[`here`]()**<br />
 - [ ] Use **`CTRL+C`** to abort the webserver (IF **CTRL+C** its pressed in **reverse tcp shell**, then it exit the shell also)
-- [ ] IN [<-**SPath**>] parameter declarations its **recomended** the use of double "..." quotes in path declarations.
-- [ ] IF not set any ip address to bind [<**-SBind**>] **`=>`** Then webserver.ps1 auto-binds the target host ip address.
-- [ ] All webserver.ps1 parameters are **[`NOT possitional`](https://devblogs.microsoft.com/scripting/the-problem-with-powershell-positional-parameters/)** **`=>`** It means that we can exec then in any order that we desire ..
+- [x] IN [<-**SPath**>] parameter declarations its **recomended** the use of double "..." quotes in path declarations.
+- [x] IF not set any ip address to bind [<**-SBind**>] Then webserver.ps1 **auto-binds** the target host ip address.
+- [x] All webserver.ps1 parameters are **[`NOT possitional`](https://devblogs.microsoft.com/scripting/the-problem-with-powershell-positional-parameters/)** It means that we can exec then in any order that we desire ..
 - [ ] The loop function stops **`=>`** IF 'python installation its found'. OR **`=>`** IF the nº of attemps 'set by [<**-SForce**>] is reached'
-- [ ] webserver.ps1 does not require admin privileges to work. **(But its limited by [`ACL permissions`](https://docs.microsoft.com/en-us/windows/win32/secauthz/access-control-lists) (R)(W) without admin privs)**<br />
-- [ ] webserver.ps1 spawn's **'powershell'** and **'python'** child process(s) while working. And spawn's **'curl'** or **'Start-BitsTransfer'** downloaders process(s) while downloading. (Task Manager)<br />
+- [x] webserver.ps1 does not require admin privileges to work. **(But its limited by [`ACL permissions`](https://docs.microsoft.com/en-us/windows/win32/secauthz/access-control-lists) (R)(W) without admin privs)**<br />
+- [x] webserver.ps1 spawn's **'powershell'** and **'python'** child process(s) while working. And spawn's **'curl'** or **'Start-BitsTransfer'** downloaders process(s) while downloading. (Task Manager)<br />
 
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine#octocat-synopsis)**<br />
 <br /><br />
