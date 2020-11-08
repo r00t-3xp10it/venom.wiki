@@ -78,7 +78,7 @@
 
 ### :octocat: Final Notes
 
-- [ ] A List of cmdline commands (**to execute in reverse tcp shell**) can be found **[`here`]()**<br />
+- [ ] A List of cmdline commands (**to execute in reverse tcp shell**) can be found **[`here`](https://github.com/r00t-3xp10it/venom/wiki/CmdLine-&-Scripts-for-reverse-TCP-shell-addicts)**<br />
 - [ ] Use **`CTRL+C`** to abort the webserver (IF **CTRL+C** its pressed in **reverse tcp shell**, then it exit the shell also)
 - [x] IN [<-**SPath**>] parameter declarations its **recomended** the use of double "..." quotes in path declarations.
 - [x] IF not set any ip address to bind [<**-SBind**>] Then webserver.ps1 **auto-binds** the target host ip address.
