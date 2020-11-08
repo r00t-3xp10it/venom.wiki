@@ -105,4 +105,6 @@ Wget Download|[Manual download](https://github.com/r00t-3xp10it/venom/blob/maste
 
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine#octocat-synopsis)**<br />
 
-## SSA RedTeam @2020
+<br />
+
+## :octocat: SSA RedTeam @2020
