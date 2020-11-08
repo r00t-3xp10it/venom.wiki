@@ -35,6 +35,8 @@
    **His response:** And if target machine does not have python (http.server) installed ??<br /><br />
    **My response:** Use [Social Engineering](https://www.webroot.com/us/en/resources/tips-articles/what-is-social-engineering) technic to trick target user into installing python..<br />
 ![hui](https://user-images.githubusercontent.com/23490060/98138211-c56df480-1eba-11eb-886b-4e068f9ed857.png)<br />
+**Final Note:** webserver.ps1 IF executed through **`powershell -WindowsStyle Hidden`** parameter, then the only thing target user see its the MsgBox lerting for one python security update available (pending) and the python windows installer (Spawning in configurated loops), if target has python installed, then webserver.ps1 only executes the server silent without any interaction with target user.. 
+
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine#octocat-synopsis)**<br />
 
 <br /><br />
