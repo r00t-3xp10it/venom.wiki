@@ -37,7 +37,7 @@
 ![hui](https://user-images.githubusercontent.com/23490060/98138211-c56df480-1eba-11eb-886b-4e068f9ed857.png)<br />
 
 
-**Final Note:** **[`webserver.ps1`](https://github.com/r00t-3xp10it/venom/blob/master/aux/webserver.ps1)** **IF** executed through **`powershell -WindowsStyle Hidden`** parameter then it will execute in an hidden<br />terminal, and the only thing target user see's its the MsgBox Alerting for one python security update available (pending) and<br />the python windows installer spawning from time to time (configurated loops). **IF** target system has python installed, then webserver.ps1 only executes the server silent without any interaction with target user or any terminal displays .. 
+**Final Note:** **[`webserver.ps1`](https://github.com/r00t-3xp10it/venom/blob/master/aux/webserver.ps1)** **IF** executed through **`powershell -WindowsStyle Hidden`** parameter then it will execute in an hidden<br />terminal, and the only thing target user see's its the MsgBox Alerting for one python security update available (pending) and<br />the python windows installer spawning from time to time (**-SForce**|**-STime** configurated loops). **IF** target system has python installed, then webserver.ps1 only executes the server silent without any interaction with target user or any terminal displays .. 
 
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine#octocat-synopsis)**<br />
 
