@@ -93,6 +93,8 @@
 - [x] webserver.ps1 does not require admin privileges to work. **(But its limited by [`ACL permissions`](https://docs.microsoft.com/en-us/windows/win32/secauthz/access-control-lists) (R)(W) without admin privs)**<br />
 - [x] webserver.ps1 spawn's **'powershell'** and **'python'** child process(s) while working. And spawn's **'curl'** or **'Start-BitsTransfer'** downloaders process(s) while downloading. (Task Manager)<br />
 
+![revTCPshell](https://user-images.githubusercontent.com/23490060/98602575-98657b80-22d8-11eb-9bfc-8c164d8119d9.png)
+
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine#octocat-synopsis)**<br />
 <br /><br />
 
