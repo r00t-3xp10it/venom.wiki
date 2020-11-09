@@ -96,7 +96,7 @@
 ![revTCPshell](https://user-images.githubusercontent.com/23490060/98602575-98657b80-22d8-11eb-9bfc-8c164d8119d9.png)
 
 **Advantages on using this script insted of executing: `python -m http.server LHOST LPORT` on reverse TCP shell**
-- This script uses Social Engineering to trick target user into installing python (http.server)<br />
+- This script uses Social Engineering technic to trick target user into installing python (http.server)<br />
 
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine#octocat-synopsis)**<br />
 
