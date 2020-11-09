@@ -3,7 +3,7 @@
 
 <br /><br />
 
-### :octocat: Enumeration
+### :octocat: Host-Enumeration
 
 |cmdline|Description|
 |---|---|
@@ -28,7 +28,7 @@
 
 <br /><br />
 
-### :octocat: NetWork
+### :octocat: Host-NetWork
 
 |cmdline|Description|
 |---|---|
@@ -37,7 +37,7 @@
 
 <br /><br />
 
-### :octocat: FileSystem
+### :octocat: Host-FileSystem
 
 |cmdline|Description|
 |---|---|
@@ -52,7 +52,7 @@
 
 <br /><br />
 
-### :octocat: Credentials
+### :octocat: Host-Credentials
 
 |cmdline|Description|
 |---|---|
