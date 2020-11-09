@@ -5,7 +5,7 @@
 
 ### :octocat: Wiki Jump Links
 **[1] - [Host-Enumeration](https://github.com/r00t-3xp10it/venom/wiki/CmdLine-&-Scripts-for-reverse-TCP-shell-addicts#octocat-host-enumeration)**<br />
-**[2] - [Host-NetWork](https://github.com/r00t-3xp10it/venom/wiki/CmdLine-&-Scripts-for-reverse-TCP-shell-addicts#octocat-host-enumeration)**<br />
+**[2] - [Host-NetWork](https://github.com/r00t-3xp10it/venom/wiki/CmdLine-&-Scripts-for-reverse-TCP-shell-addicts#octocat-host-network)**<br />
 **[3] - [Host-FileSystem](https://github.com/r00t-3xp10it/venom/wiki/CmdLine-&-Scripts-for-reverse-TCP-shell-addicts#octocat-host-enumeration)**<br />
 **[4] - [Host-Credentials](https://github.com/r00t-3xp10it/venom/wiki/CmdLine-&-Scripts-for-reverse-TCP-shell-addicts#octocat-host-enumeration)**<br />
 **[5] - [Auxiliary-Modules](https://github.com/r00t-3xp10it/venom/wiki/CmdLine-&-Scripts-for-reverse-TCP-shell-addicts#octocat-host-enumeration)**<br />
