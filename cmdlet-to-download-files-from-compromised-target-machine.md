@@ -96,9 +96,7 @@
 ![revTCPshell](https://user-images.githubusercontent.com/23490060/98602575-98657b80-22d8-11eb-9bfc-8c164d8119d9.png)
 
 **Advantages on using this script insted of executing: `python -m http.server LHOST LPORT` on reverse TCP shell**
-- 1º - IF we execute **`python -m http.server LHOST LPORT`** then the only way to stop webserver its to press **`CTRL+C`**<br />
-       in reverse tcp shell prompt. But if we do that we send the 'brake' command to our reverse tcp shell also (closing it).<br />allow
-- 2º - This script uses Social Engineering to trick target user into installing python (http.server)<br />
+- This script uses Social Engineering to trick target user into installing python (http.server)<br />
 
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine#octocat-synopsis)**<br />
 
