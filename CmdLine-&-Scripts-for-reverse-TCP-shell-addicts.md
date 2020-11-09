@@ -32,7 +32,7 @@
 
 |cmdline|Description|
 |---|---|
-|cmd /R ipconfig /displaydns | findstr /C:"Record Name" /C:"A (Host) Record"|List Remote-Host DNS Entrys|
+|cmd /R ipconfig /displaydns \| findstr /C:"Record Name" /C:"A (Host) Record"|List Remote-Host DNS Entrys|
 
 
 <br /><br />
