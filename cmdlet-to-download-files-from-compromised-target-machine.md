@@ -86,7 +86,7 @@
 - [ ] A List of cmdline commands (**to execute in reverse tcp shell(s)**) can be found **[`here`](https://github.com/r00t-3xp10it/venom/wiki/CmdLine-&-Scripts-for-reverse-TCP-shell-addicts)**<br />
 - [x] IN [<-**SPath**>] parameter declarations its **recomended** the use of double "..." quotes in path inputs.
 - [x] IF not set any ip address to bind [<**-SBind**>] Then webserver.ps1 **auto-binds** the target host ip address.
-- [ ] Use **`CTRL+C`** to stop webserver **(IF CTRL+C its pressed inside reverse tcp shell, it will close the shell also.)**
+- [ ] Execute **`cmd /c taskkill /F /IM Python.exe`** inside the reverse tcp shell prompt (or any other console) to stop the webserver
 - [x] All webserver.ps1 parameters are **[`NOT possitional`](https://devblogs.microsoft.com/scripting/the-problem-with-powershell-positional-parameters/)** It means that we can exec then in any order that we desire ..
 - [x] The loop function stops **`=>`** IF 'python installation its found'. OR **`=>`** IF the nº of attemps 'set by [<**-SForce**>] is reached'
 - [x] webserver.ps1 does not require admin privileges to work. **(But its limited by [`ACL permissions`](https://docs.microsoft.com/en-us/windows/win32/secauthz/access-control-lists) (R)(W) without admin privs)**<br />
