@@ -88,7 +88,7 @@
 - [x] IN [<-**SPath**>] parameter declarations its **recomended** the use of double "..." quotes in path inputs.
 - [x] IF not set any ip address to bind [<**-SBind**>] Then webserver.ps1 **auto-binds** the target host ip address.
 - [x] All webserver.ps1 parameters are **[`NOT possitional`](https://devblogs.microsoft.com/scripting/the-problem-with-powershell-positional-parameters/)** It means that we can exec then in any order that we desire ..
-- [ ] Execute **`cmd /c taskkill /F /IM Python.exe`** in reverse tcp shell prompt (or any other console) to stop the webserver
+- [x] Execute **`cmd /c taskkill /F /IM Python.exe`** in reverse tcp shell prompt (or any other console) to stop the webserver
 - [x] The loop function stops **`=>`** IF 'python installation its found'. OR **`=>`** IF the nº of attemps 'set by [<**-SForce**>] is reached'
 - [x] webserver.ps1 does not require admin privileges to work. **(But its limited by [`ACL permissions`](https://docs.microsoft.com/en-us/windows/win32/secauthz/access-control-lists) (R)(W) without admin privs)**<br />
 - [x] webserver.ps1 spawn's **'powershell'** and **'python'** child process(s) while working. And spawn's **'curl'** or **'Start-BitsTransfer'** downloaders process(s) while downloading. (Task Manager)<br />
