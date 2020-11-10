@@ -97,6 +97,7 @@
 
 **Advantages on using this script insted of executing: `python -m http.server LHOST LPORT` on reverse TCP shell prompt**
 - This script uses **Social Engineering** technic to trick target user into installing python (http.server), IF needed.<br />
+  And has written to be one venom amsi evasion handlers auxiliary with the obvious advantages (hidden execution, etc).<br />
 - This script executes the python process (python -m http.server) **detach (background)** from the parent proccess<br />
   (rev tcp shell => webserver.ps1). Contrary to execute the command directly from the reverse tcp shell prompt<br />
   that the only way to Kill the server proccess its to press **`CTRL+C`** <= This key its send to our reverse tcp shell<br />
