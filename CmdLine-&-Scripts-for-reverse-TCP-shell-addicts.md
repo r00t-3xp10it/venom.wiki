@@ -78,6 +78,7 @@
 |cmdline|Description|
 |---|---|
 |whoami /priv| To see what tokens we have|
+|get-acl $env:programfiles|List Remote-Host Folder Permissions|
 |icacls "$Env:programfiles"|List Remote-Host Folder Permissions|
 |Set-MpPreference -DisableRealtimeMonitoring $true|Disable AV Real time Monitoring|
 |$IsClientAdmin = [bool](([System.Security.Principal.WindowsIdentity]::GetCurrent()).groups -match "S-1-5-32-544");If($IsClientAdmin){echo "Running under Administrator Privileges"}Else{write-host "Running under UserLand Privileges"}|Check shell privileges|
