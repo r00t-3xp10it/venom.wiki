@@ -56,11 +56,14 @@
 
 |cmdline|Description|
 |---|---|
+|pwd|Print Working Directory|
+|Get-Content FileName.txt|Read FileName.txt text file on terminal|
+|cmd /c type FileName.txt|Read FileName.txt text file on terminal|
 |Get-EventLog -LogName "System" -newest 10|List last 10 system eventlogs|
 |Get-EventLog -LogName "Security" -newest 10|List last 10 Security eventlogs|
 |Get-EventLog -LogName "Windows Powershell" -newest 10|List last 10 powershell eventlogs|
 |wevtutil el \| Foreach-Object {wevtutil cl "$_"}|Clear windows event logs|
-|cmd /R shutdown /r /c "shutdown_msg" /t shutdown_time|shutdown remote pc|
+|cmd /R shutdown /r /c "my shutdown msg" /t 10|shutdown remote pc in 10 seconds|
 |Set-Itemproperty -path 'HKLM:\Software\Microsoft\Windows\CurrentVersion\policies\system' -Name 'EnableLUA' -value 0 -Force|Disable remote UAC|
 |Set-Itemproperty -path 'HKLM\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Management' -Name 'MoveImages' -value 0 -Force|Disable ASLR|
 |cmd /R REG ADD HKCU\Software\Microsoft\Windows\CurrentVersion\policies\system /v DisableTaskMgr /t REG_DWORD /d 1 /f|Disable Task Manager|
@@ -85,7 +88,7 @@
 
 |Module|Description|
 |---|---|
-|[GetBrowsers.ps1](https://github.com/r00t-3xp10it/venom/blob/master/bin/meterpeter/mimiRatz/GetBrowsers.ps1)|Enumerate remote host browsers (Home Page, All Browsers Versions, Accepted Language<br />Download Directory, History, Bookmarks, Extentions, Start Page, Stored Creds, User-Agent, Url logins stored, Etc)|
+|[GetBrowsers.ps1](https://github.com/r00t-3xp10it/venom/blob/master/bin/meterpeter/mimiRatz/GetBrowsers.ps1)|Enumerate remote host browsers (Home Page, All Browsers Versions, Accepted Language<br />Download Directory, History, Bookmarks, Extentions, Start Page, Stored Creds, User-Agent, logins stored.)|
 |[CredsPhish.ps1](https://github.com/r00t-3xp10it/venom/blob/master/bin/meterpeter/mimiRatz/CredsPhish.ps1)|Standalone Powershell script that will promp the current user for a valid credential. **(\*\*)**|
 |[CompDefault.ps1](https://github.com/r00t-3xp10it/venom/blob/master/bin/meterpeter/mimiRatz/CompDefault.ps1)|UAC bypass module or to execute one command with high privileges (Admin)|
 |[keylooger.ps1](https://github.com/r00t-3xp10it/venom/blob/master/bin/meterpeter/mimiRatz/keylooger.ps1)|Standalone Powershell Script to Capture keyboard keystrokes **(\*\*)**|
