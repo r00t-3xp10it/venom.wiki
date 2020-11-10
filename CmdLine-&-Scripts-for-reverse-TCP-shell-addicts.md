@@ -38,6 +38,7 @@
 |cmdline|Description|
 |---|---|
 |cmd /c netsh advfirewall show allprofiles|List of firewall rules|
+|cmd /c netsh advfirewall show currentprofile|List of firewall rules|
 |cmd /c netstat -ano\|findstr "ESTABLISHED"|List established connections|
 |python -m http.server --bind 192.168.1.72 8080|start webserver in current directory|
 |Get-SmbShare\|Select-Object Name,Path,Description|List SMB shares|
