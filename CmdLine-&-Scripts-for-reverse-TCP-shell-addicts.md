@@ -60,7 +60,7 @@
 |Get-EventLog -LogName "System" -newest 10|List last 10 system eventlogs|
 |Get-EventLog -LogName "Security" -newest 10|List last 10 Security eventlogs|
 |Get-EventLog -LogName "Windows Powershell" -newest 10|List last 10 powershell eventlogs|
-|wevtutil el \| Foreach-Object {wevtutil cl "$_"}|Clear windows event logs|
+|wevtutil el \| Foreach-Object {wevtutil cl "$_"}|Clear windows event logs (admin privs)|
 |cmd /R shutdown /r /c "my shutdown msg" /t 10|shutdown remote pc in 10 seconds|
 |Get-PSDrive -PSProvider 'FileSystem'\|Select-Object Name,Used,Free,Root\|Format-Table|List Remote-Host Drives Available|
 |Set-Itemproperty -path 'HKLM:\Software\Microsoft\Windows\CurrentVersion\policies\system' -Name 'EnableLUA' -value 0 -Force|Disable remote UAC|
@@ -69,11 +69,6 @@
 |$enable = (([System.Security.Principal.WindowsIdentity]::GetCurrent()).groups -match "S-1-5-32-544");If($enable){cmd /R REG ADD HKCU\Software\Microsoft\Windows\CurrentVersion\policies\system /v DisableTaskMgr /t REG_DWORD /d 0 /f;cmd /R taskkill /F /IM explorer.exe;start explorer.exe}Else{write-host "   [fail] Client Admin Privileges Required (run as administrator)" -ForeGroundColor Red -BackGroundColor Black}|Enable Task Manager|
 |$hidde = (([System.Security.Principal.WindowsIdentity]::GetCurrent()).groups -match "S-1-5-32-544");If($hidde){cmd /R reg add HKCU\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer /v NoDrives /t REG_DWORD /d 67108863 /f;cmd /R taskkill /F /IM explorer.exe;start explorer.exe}Else{write-host "   [fail] Client Admin Privileges Required (run as administrator)" -ForeGroundColor Red -BackGroundColor Black}|Hidde Drives from explorer|
 |$show = (([System.Security.Principal.WindowsIdentity]::GetCurrent()).groups -match "S-1-5-32-544");If($show){Remove-Itemproperty -path 'HKCU:\Software\Microsoft\Windows\CurrentVersion\policies\Explorer' -Name 'NoDrives' -Force;cmd /R taskkill /F /IM explorer.exe;start explorer.exe}Else{write-host "   [fail] Client Admin Privileges Required (run as administrator)" -ForeGroundColor Red -BackGroundColor Black}|Show Drives on explorer|
-
-
----
-
-
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/CmdLine-&-Scripts-for-reverse-TCP-shell-addicts#octocat-description)**<br />
 <br /><br />
 
