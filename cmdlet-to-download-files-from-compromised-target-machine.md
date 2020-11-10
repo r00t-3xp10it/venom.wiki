@@ -99,8 +99,8 @@
 - This script uses **Social Engineering** technic to trick target user into installing python (http.server), IF needed.<br />
 - This script executes the python process (python -m http.server) **detach (background)** from the parent proccess<br />
   (rev tcp shell => webserver.ps1). Contrary to execute the command directly from the reverse tcp shell prompt<br />
-  that the only way to Kill the server proccess its to press **`CTRL+C`** <= This key its send to our reverse tcp<br />
-  shell also, **Closing our connection** to target host. Using webserver.ps1 script, prevents this behavior..
+  that the only way to Kill the server proccess its to press **`CTRL+C`** <= This key its send to our reverse tcp shell<br />
+  also ... **Closing our connection** to target host. Using webserver.ps1 script, prevents this behavior..
 
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine#octocat-synopsis)**<br />
 
