@@ -95,7 +95,7 @@
 
 ![revtcp](https://user-images.githubusercontent.com/23490060/98631416-4b53ca80-2315-11eb-9db4-1182d37e3778.png)
 
-**Advantages on using this script insted of executing: `python -m http.server LHOST LPORT` on reverse TCP shell**
+**Advantages on using this script insted of executing: `python -m http.server LHOST LPORT` on reverse TCP shell prompt**
 - This script uses **Social Engineering** technic to trick target user into installing python (http.server)<br />
 - This script executes the python process (python -m http.server) **detach (background)** from the parent proccess<br />
   (rev tcp shell => webserver.ps1). Contrary to execute the command directly from the reverse tcp shell prompt<br />
