@@ -97,10 +97,11 @@
 
 **Advantages on using this script insted of executing: `python -m http.server LHOST LPORT` on reverse TCP shell**
 - This script uses Social Engineering technic to trick target user into installing python (http.server)<br />
-- This script executes the python process (python -m http.server) detach (background)from parent proccess<br />
-  (webserver.ps1) Contrary to execute the server directly from the reverse tcp shell that the only way to<br />
-  Kill the server proccess its to press **`CTRL+C`** <= this key its send to our reverse tcp shell also closing<br />
-  our conncetion to target host.
+
+- This script executes the python process (python -m http.server) detach (background) from the parent proccess<br />
+  (rev tcp shell => webserver.ps1). Contrary to execute the command directly from the reverse tcp shell prompt<br />
+  that the only way to Kill the server proccess its to press **`CTRL+C`** <= this key its send to our reverse tcp<br />
+  shell also, Closing our connection to target host. Using webserver.ps1 script, prevents this behavior..
 
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine#octocat-synopsis)**<br />
 
