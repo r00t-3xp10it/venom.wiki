@@ -1,4 +1,4 @@
-![yth](https://user-images.githubusercontent.com/23490060/98701726-8257c980-2371-11eb-85ed-889fe3c3306e.png)<br /><br />
+![gt](https://user-images.githubusercontent.com/23490060/98730848-c4463700-2394-11eb-83ca-3c37d99720bd.png)<br /><br />
 
 ### :octocat: SYNOPSIS
 
