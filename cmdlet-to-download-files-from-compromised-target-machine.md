@@ -93,7 +93,7 @@
 - [x] webserver.ps1 does not require admin privileges to work. **(But its limited by [`ACL permissions`](https://docs.microsoft.com/en-us/windows/win32/secauthz/access-control-lists) (R)(W) without admin privs)**<br />
 - [x] webserver.ps1 spawn's **'powershell'** and **'python'** child process(s) while working. And spawn's **'curl'** or **'Start-BitsTransfer'** downloaders process(s) while downloading. (Task Manager)<br />
 
-![revTCPshell](https://user-images.githubusercontent.com/23490060/98602575-98657b80-22d8-11eb-9bfc-8c164d8119d9.png)
+![revtcp](https://user-images.githubusercontent.com/23490060/98631416-4b53ca80-2315-11eb-9db4-1182d37e3778.png)
 
 **Advantages on using this script insted of executing: `python -m http.server LHOST LPORT` on reverse TCP shell**
 - This script uses Social Engineering technic to trick target user into installing python (http.server)<br />
