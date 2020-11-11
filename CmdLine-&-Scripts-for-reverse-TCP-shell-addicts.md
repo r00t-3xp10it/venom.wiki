@@ -60,11 +60,11 @@
 |Get-LocalUser \| ft Name,Enabled,LastLogon|List last logon|
 |Get-Content FileName.txt|Read FileName.txt text file on terminal|
 |cmd /c type FileName.txt|Read FileName.txt text file on terminal|
+|Get-CimInstance Win32_StartupCommand \| select Name, command, Location, User|Startup Commands|
 |Get-EventLog -LogName "System" -newest 10|List last 10 system eventlogs|
 |Get-EventLog -LogName "Security" -newest 10|List last 10 Security eventlogs|
 |Get-EventLog -LogName "Windows Powershell" -newest 10|List last 10 powershell eventlogs|
 |Get-ChildItem "C:\Program Files", "C:\Program Files (x86)" \| ft Parent,Name,LastWriteTime|Installed Software Directories|
-
 |wevtutil el \| Foreach-Object {wevtutil cl "$_"}|Clear windows event logs (admin privs)|
 |cmd /R shutdown /r /c "my shutdown msg" /t 10|shutdown remote pc in 10 seconds|
 |Get-PSDrive -PSProvider 'FileSystem'\|Select-Object Name,Used,Free,Root\|Format-Table|List Remote-Host Drives Available|
