@@ -1,7 +1,7 @@
 ![logo](https://user-images.githubusercontent.com/23490060/98838145-c44d4200-243b-11eb-8cb2-a63415c4a634.png)<br /><br />
 
 ### :octocat: Description
-   TODO:  Replace the venom amsi evasion handler link [**systeminfo|findstr "Host OS Type"**] by this article [url](shorturl.at/efp23) ..
+   TODO:  Replace the venom amsi evasion handler link [**systeminfo|findstr "Host OS Type"**] by this article [url](http://alturl.com/jbdn3) ..
 
 <br /><br />
 
