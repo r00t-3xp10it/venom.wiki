@@ -41,6 +41,7 @@
 |cmd /c netsh advfirewall show allprofiles|List of firewall rules|
 |cmd /c netsh advfirewall show currentprofile|List of firewall rules|
 |python -m http.server --bind 192.168.1.72 8080|start webserver in current directory|
+|curl --list-only "https://example.com/foo/"|List contents of a remote directory|
 |Get-SmbShare\|Select-Object Name,Path,Description|List SMB shares|
 |NET SESSION && if %ERRORLEVEL% EQU 0 (netsh advfirewall set allprofiles state off)|Stop remote firewall|
 |cmd /c ipconfig /displaydns \| findstr /C:"Record Name" /C:"A (Host) Record"|List Remote-Host DNS Entrys|
