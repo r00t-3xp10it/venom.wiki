@@ -1,4 +1,4 @@
-![SEnum](https://user-images.githubusercontent.com/23490060/98760492-494c4300-23cb-11eb-9345-bc91d5b5c288.png)<br /><br />
+![SEnum](https://user-images.githubusercontent.com/23490060/98781772-d359d300-23ee-11eb-8b91-06f141baa773.png)<br /><br />
 
 ### :octocat: SYNOPSIS
 
