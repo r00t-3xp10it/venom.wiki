@@ -78,6 +78,7 @@
 |-SRDelay|Capture remote desktop screenshots with **'xx'** seconds of delay between<br />each capture taken (screenshot capture loop function)|int|2|
 |-SKill  |Kill python (webserver) remote proccess in **'xx'** seconds<br />This parameter can not be used together with other parameters<br />**Kill the webserver in 2 seconds:** .\webserver.ps1 -SKill 2|int|0|
 |-SEnum|Remote Host Web Browser Enumeration<br />DHCP, User-Agent, Default Browser, TCP Headers|string|False|
+|-SPsr|Record remote host keystrokes + screenshots for **xx** seconds|int|0|
 
 ![ok](https://user-images.githubusercontent.com/23490060/98428268-a462fa80-2098-11eb-8708-3f67aa81cfd1.png)<br />
 
@@ -104,6 +105,8 @@
   that the only way to Kill the server proccess its to press **`CTRL+C`** <= This key its send to our reverse tcp shell<br />
   also ... **Closing our connection**. Using webserver.ps1 script prevents this behavior, because it runs the server in<br />
   a diferent thread (orphan process) that our reverse tcp shell process ..
+- This script also allow users to record target host keystrokes + screenshots using [<-Spsr>] parameter, with the help<br />
+  of psr.exe native windows 10 error report service ..
 
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine#octocat-synopsis)**<br />
 
