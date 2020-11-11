@@ -37,6 +37,7 @@
 
 |cmdline|Description|
 |---|---|
+|curl --head "https://example.com"|Fetch HTML headers|
 |cmd /c netstat -ano\|findstr "ESTABLISHED"|List established connections|
 |cmd /c netsh advfirewall show allprofiles|List of firewall rules|
 |cmd /c netsh advfirewall show currentprofile|List of firewall rules|
