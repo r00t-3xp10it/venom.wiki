@@ -1,6 +1,4 @@
-![revTCPshell](https://user-images.githubusercontent.com/23490060/98602575-98657b80-22d8-11eb-9bfc-8c164d8119d9.png)
-
-<br /><br />
+![logo](https://user-images.githubusercontent.com/23490060/98838145-c44d4200-243b-11eb-8cb2-a63415c4a634.png)<br /><br />
 
 ### :octocat: Description
    TODO:  Replace the venom amsi evasion handler link [**systeminfo|findstr "Host OS Type"**] by this article url ..
