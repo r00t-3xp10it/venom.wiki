@@ -63,6 +63,8 @@
 |Get-EventLog -LogName "System" -newest 10|List last 10 system eventlogs|
 |Get-EventLog -LogName "Security" -newest 10|List last 10 Security eventlogs|
 |Get-EventLog -LogName "Windows Powershell" -newest 10|List last 10 powershell eventlogs|
+|Get-ChildItem "C:\Program Files", "C:\Program Files (x86)" \| ft Parent,Name,LastWriteTime|Installed Software Directories|
+
 |wevtutil el \| Foreach-Object {wevtutil cl "$_"}|Clear windows event logs (admin privs)|
 |cmd /R shutdown /r /c "my shutdown msg" /t 10|shutdown remote pc in 10 seconds|
 |Get-PSDrive -PSProvider 'FileSystem'\|Select-Object Name,Used,Free,Root\|Format-Table|List Remote-Host Drives Available|
@@ -83,6 +85,7 @@
 |whoami /priv| To see what tokens we have|
 |get-acl $env:programfiles|List Remote-Host Folder Permissions|
 |icacls "$Env:programfiles"|List Remote-Host Folder Permissions|
+|Get-ChildItem "C:\Program Files*", "C:\Program Files (x86)*" \| % { try { Get-Acl $_ -EA SilentlyContinue \| Where {($_.Access\|select -ExpandProperty IdentityReference) -match "Everyone"} } catch {}}|Folders with Everyone Permissions|
 |Set-MpPreference -DisableRealtimeMonitoring $true|Disable AV Real time Monitoring|
 |$IsClientAdmin = [bool](([System.Security.Principal.WindowsIdentity]::GetCurrent()).groups -match "S-1-5-32-544");If($IsClientAdmin){echo "Running under Administrator Privileges"}Else{write-host "Running under UserLand Privileges"}|Check shell privileges|
 |gwmi -class Win32_Service -Property Name, DisplayName, PathName, StartMode\|Where {$_.StartMode -eq "Auto" -and $_.PathName -notlike "C:\Windows*" -and $_.PathName -notlike '"*"'} \| select PathName,DisplayName,Name|List Remote-Host Unquoted Service Paths.|
