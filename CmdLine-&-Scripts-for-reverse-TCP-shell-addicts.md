@@ -56,6 +56,7 @@
 |cmdline|Description|
 |---|---|
 |pwd|Print Working Directory|
+|Get-EventLog -List|List all event logs|
 |Get-Content FileName.txt|Read FileName.txt text file on terminal|
 |cmd /c type FileName.txt|Read FileName.txt text file on terminal|
 |Get-EventLog -LogName "System" -newest 10|List last 10 system eventlogs|
