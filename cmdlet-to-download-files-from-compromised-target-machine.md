@@ -70,7 +70,7 @@
      (powershell => webserver.ps1). Contrary to execute the command directly from the reverse tcp shell prompt that<br />
      the only way to Kill the server proccess its to press **`CTRL+C`** <= This key its send to our reverse tcp shell also ..<br />
      Closing our shell connection. Using webserver.ps1 script prevents this behavior, because it runs the server in<br />
-     a diferent thread (orphan process) that our reverse tcp shell process ..<br /><br />
+     a diferent thread (orphan process) that our reverse tcp shell process (parent) ..<br /><br />
 **3º** - This cmdlet also allow users to capture host **userclicks** + **screenshots** using the [<-SPsr>] parameter, with the<br />
      help of psr.exe native windows 10 (error report service) LolBin. And **enumerates brower** information using [<-SEnum>]<br />
 
