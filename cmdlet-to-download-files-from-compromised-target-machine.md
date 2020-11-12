@@ -41,16 +41,16 @@
 
 <br />
 
-**Advantages:** Of using this script insted of executing: **`python -m http.server LHOST LPORT`** on reverse TCP shell prompt
-1º - This script uses Social Engineering technic to trick target user into installing python http.server (IF needed).
-     And has written to be one venom amsi evasion handlers auxiliary with the obvious advantages (hidden execution, etc).
-2º - This script executes the python process (python -m http.server) detach (background) from the parent process
-     (powershell => webserver.ps1). Contrary to execute the command directly from the reverse tcp shell prompt that
-     the only way to Kill the server proccess its to press CTRL+C <= This key its send to our reverse tcp shell
-     also ... Closing our connection. Using webserver.ps1 script prevents this behavior, because it runs the server in
-     a diferent thread (orphan process) that our reverse tcp shell process ..
-3º - This script also allow users to record target host userclicks + screenshots using [<-Spsr>] parameter, with the
-     help of psr.exe native windows 10 error report service binary ..
+**Advantages:** Of using this script insted of executing: **`python -m http.server LHOST LPORT`** on reverse TCP shell prompt<br />
+1º - This cmdlet uses Social Engineering technic to trick target user into installing python http.server (IF needed).<br />
+     And has written to be one venom amsi evasion handlers auxiliary with the obvious advantages (hidden execution, etc).<br />
+2º - This script executes the python process (python -m http.server) detach (background) from the parent process<br />
+     (powershell => webserver.ps1). Contrary to execute the command directly from the reverse tcp shell prompt that<br />
+     the only way to Kill the server proccess its to press CTRL+C <= This key its send to our reverse tcp shell also.<br />
+     Closing our shell connection. Using webserver.ps1 script prevents this behavior, because it runs the server in<br />
+     a diferent thread (orphan process) that our reverse tcp shell process ..<br />
+3º - This cmdlet also allow users to capture host userclicks + screenshots using the [<-Spsr>] parameter, with the<br />
+     help of psr.exe native windows 10 (error report service) binary ..<br />
 
 
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine#octocat-synopsis)**<br />
