@@ -46,7 +46,7 @@
      And has written to be one venom amsi evasion handler auxiliary with the obvious advantages (hidden execution).<br /><br />
 **2º** - This script executes the python process (python -m http.server) detach (background) from the parent process<br />
      (powershell => webserver.ps1). Contrary to execute the command directly from the reverse tcp shell prompt that<br />
-     the only way to Kill the server proccess its to press CTRL+C <= This key its send to our reverse tcp shell also.<br />
+     the only way to Kill the server proccess its to press CTRL+C <= This key its send to our reverse tcp shell also ..<br />
      Closing our shell connection. Using webserver.ps1 script prevents this behavior, because it runs the server in<br />
      a diferent thread (orphan process) that our reverse tcp shell process ..<br /><br />
 **3º** - This cmdlet also allow users to capture host userclicks + screenshots using the [<-Spsr>] parameter, with the<br />
