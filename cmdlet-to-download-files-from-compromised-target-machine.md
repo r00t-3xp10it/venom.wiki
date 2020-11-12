@@ -41,7 +41,7 @@
 
 <br />
 
-**Advantages:** Of using this script insted of executing: **`python -m http.server LHOST LPORT`** on reverse TCP shell prompt<br />
+**Advantages: Of using this script insted of executing: `python -m http.server LHOST LPORT` on reverse shell prompt**<br />
 **1º** - This cmdlet uses Social Engineering technic to trick target user into installing python http.server (IF needed).<br />
      And has written to be one venom amsi evasion handler auxiliary with the obvious advantages (hidden execution).<br /><br />
 **2º** - This script executes the python process (python -m http.server) detach (background) from the parent process<br />
@@ -50,8 +50,7 @@
      Closing our shell connection. Using webserver.ps1 script prevents this behavior, because it runs the server in<br />
      a diferent thread (orphan process) that our reverse tcp shell process ..<br /><br />
 **3º** - This cmdlet also allow users to capture host userclicks + screenshots using the [<-Spsr>] parameter, with the<br />
-     help of psr.exe native windows 10 (error report service) binary. And enumerates brower info using [<-SEnum>]<br /><br />
-
+     help of psr.exe native windows 10 (error report service) binary. And enumerates brower info using [<-SEnum>]<br />
 
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine#octocat-synopsis)**<br />
 
