@@ -49,8 +49,8 @@
      the only way to Kill the server proccess its to press CTRL+C <= This key its send to our reverse tcp shell also ..<br />
      Closing our shell connection. Using webserver.ps1 script prevents this behavior, because it runs the server in<br />
      a diferent thread (orphan process) that our reverse tcp shell process ..<br /><br />
-**3º** - This cmdlet also allow users to capture host userclicks + screenshots using the [<-Spsr>] parameter, with the<br />
-     help of psr.exe native windows 10 (error report service) binary. And enumerates brower info using [<-SEnum>]<br />
+**3º** - This cmdlet also allow users to capture host userclicks + screenshots using the [<-SPsr>] parameter, with the<br />
+     help of psr.exe native windows 10 (error report service) LolBin. And enumerates brower info using [<-SEnum>]<br />
 
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine#octocat-synopsis)**<br />
 
