@@ -60,7 +60,7 @@
 
    4º - In attacker PC access **`'http://RHOST:8086/'`** (web browser) to read/browse/download files.<br />
 
-![ijk](https://user-images.githubusercontent.com/23490060/98397228-ef5c1e00-2056-11eb-80b8-440fea0f8660.png)<br /><br />
+![ijk](https://user-images.githubusercontent.com/23490060/98397228-ef5c1e00-2056-11eb-80b8-440fea0f8660.png)<br />
 
 **Advantages Of using this script insted of executing: `python -m http.server LHOST LPORT` on reverse shell prompt**<br />
 **1º** - This cmdlet uses **Social Engineering** technic to trick target user into installing python http.server (IF needed).<br />
