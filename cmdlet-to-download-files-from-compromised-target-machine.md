@@ -39,19 +39,6 @@
 
 **Final Note:** **[`webserver.ps1`](https://github.com/r00t-3xp10it/venom/blob/master/aux/webserver.ps1)** **IF** executed through **`powershell -WindowStyle Hidden`** parameter then it will execute in an hidden<br />terminal, and the only thing target user see's its the MsgBox Alerting for one python security update available (pending) and<br />the python windows installer spawning from time to time ([<**-SForce**>][<**-STime**>] configurated loops). **IF** target system has python installed then webserver only executes the server silent without any interaction with target user or any terminal popup's 
 
-<br />
-
-**Advantages: Of using this script insted of executing: `python -m http.server LHOST LPORT` on reverse shell prompt**<br />
-**1º** - This cmdlet uses **Social Engineering** technic to trick target user into installing python http.server (IF needed).<br />
-     And has written to be one venom amsi evasion handler auxiliary with the obvious advantages (hidden execution).<br /><br />
-**2º** - This script executes the python process (python -m http.server) **detach (background)** from the parent process<br />
-     (powershell => webserver.ps1). Contrary to execute the command directly from the reverse tcp shell prompt that<br />
-     the only way to Kill the server proccess its to press **`CTRL+C`** <= This key its send to our reverse tcp shell also ..<br />
-     Closing our shell connection. Using webserver.ps1 script prevents this behavior, because it runs the server in<br />
-     a diferent thread (orphan process) that our reverse tcp shell process ..<br /><br />
-**3º** - This cmdlet also allow users to capture host **userclicks** + **screenshots** using the [<-SPsr>] parameter, with the<br />
-     help of psr.exe native windows 10 (error report service) LolBin. And **enumerates brower** information using [<-SEnum>]<br />
-
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine#octocat-synopsis)**<br />
 
 <br /><br />
@@ -73,6 +60,18 @@
         [SKYNET] C:\Users\pedro\Desktop> powershell -W 1 -File "$Env:TMP\webserver.ps1" -SForce 3
 
    4º - In attacker PC access **`'http://RHOST:8086/'`** (web browser) to read/browse/download files.<br />
+
+**Advantages Of using this script insted of executing: `python -m http.server LHOST LPORT` on reverse shell prompt**<br />
+**1º** - This cmdlet uses **Social Engineering** technic to trick target user into installing python http.server (IF needed).<br />
+     And has written to be one venom amsi evasion handler auxiliary with the obvious advantages (hidden execution).<br /><br />
+**2º** - This script executes the python process (python -m http.server) **detach (background)** from the parent process<br />
+     (powershell => webserver.ps1). Contrary to execute the command directly from the reverse tcp shell prompt that<br />
+     the only way to Kill the server proccess its to press **`CTRL+C`** <= This key its send to our reverse tcp shell also ..<br />
+     Closing our shell connection. Using webserver.ps1 script prevents this behavior, because it runs the server in<br />
+     a diferent thread (orphan process) that our reverse tcp shell process ..<br /><br />
+**3º** - This cmdlet also allow users to capture host **userclicks** + **screenshots** using the [<-SPsr>] parameter, with the<br />
+     help of psr.exe native windows 10 (error report service) LolBin. And **enumerates brower** information using [<-SEnum>]<br />
+
 ![ijk](https://user-images.githubusercontent.com/23490060/98397228-ef5c1e00-2056-11eb-80b8-440fea0f8660.png)<br />
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine#octocat-synopsis)**<br />
 
