@@ -1,6 +1,6 @@
 ![SEnum](https://user-images.githubusercontent.com/23490060/98781772-d359d300-23ee-11eb-8b91-06f141baa773.png)<br /><br />
 
-### :octocat: SYNOPSIS
+## :octocat: SYNOPSIS
 
 **'cmdlet to read/browse/download files from compromised target machine (windows)'.**
 
@@ -10,7 +10,7 @@
    Optional Dependencies: curl|Start-BitsTransfer<br />
    PS cmdlet Dev version: v1.5<br /><br />
 
-### :octocat: Wiki Jump Links
+## :octocat: Wiki Jump Links
 **[1] - [The Reason Why](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine#octocat-the-reason-why)**<br />
 **[2] - [Cmdlet Description](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine#octocat-cmdlet-description)**<br />
 **[3] - [Cmdlet Parameters](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine#octocat-cmdlet-parameters)**<br />
@@ -23,7 +23,7 @@
 
 <br /><br />
 
-### :octocat: The Reason Why
+## :octocat: The Reason Why
 
    [venom](https://github.com/r00t-3xp10it/venom) amsi evasion agents are reverse tcp shell's written in diferent languages (**ps|python|C-exe**).<br />
    Thats means attacker gets back a **'cmd prompt'** to interact with remote system. A fews days ago in a github<br />
@@ -31,9 +31,10 @@
    'Because many of the native tools installed required some type of authentication or administrator privileges' ..<br /><br />
    **My response:** Use python http.server (userland) on target machine to build an webserver, and then access it on<br />
    attacker web browser to be abble to read/download/browse directorys. **<= REMARK:** http.server its limited to<br />
-   what he can do derivated to remote directorys **[`ACL permissions`](https://docs.microsoft.com/en-us/windows/win32/secauthz/access-control-lists)** (F)(R)(W) attributes. (depends of **shell** privileges)<br /><br />
+   what he can do derivated to remote directorys **[`ACL permissions`](https://docs.microsoft.com/en-us/windows/win32/secauthz/access-control-lists)** (R)(W) attributes. (depending of **shell** privileges)<br /><br />
    **His response:** And if target machine does not have python (http.server) installed ??<br /><br />
    **My response:** Use [Social Engineering](https://www.webroot.com/us/en/resources/tips-articles/what-is-social-engineering) technic to trick target user into installing python..<br />
+
 ![hui](https://user-images.githubusercontent.com/23490060/98138211-c56df480-1eba-11eb-886b-4e068f9ed857.png)<br />
 
 **Final Note:** **[`webserver.ps1`](https://github.com/r00t-3xp10it/venom/blob/master/aux/webserver.ps1)** **IF** executed through **`powershell -WindowStyle Hidden`** parameter then it will execute in an hidden<br />terminal, and the only thing target user see's its the MsgBox Alerting for one python security update available (pending) and<br />the python windows installer spawning from time to time ([<**-SForce**>][<**-STime**>] configurated loops). **IF** target system has python installed then webserver only executes the server silent without any interaction with target user or any terminal popup's 
@@ -42,7 +43,7 @@
 
 <br /><br />
 
-### :octocat: Cmdlet Description
+## :octocat: Cmdlet Description
 
    This cmdlet has written to assist [venom](https://github.com/r00t-3xp10it/venom) amsi evasion reverse tcp shell's (agents) with the ability to download files from target machine. It uses social engineering to trick target user into install Python-3.9.0.exe as a python security update if the target user does not have python installed. This cmdlet uses curl|Start-BitsTransfer native binary [(LolBins)](https://lolbas-project.github.io/#) to download the python windows installer from www.python.org - The follow 4 steps describes how to use [webserver.ps1](https://github.com/r00t-3xp10it/venom/blob/master/aux/webserver.ps1) on venom reverse tcp shell's (handlers)<br />
 
@@ -77,7 +78,7 @@
 
 <br /><br />
 
-### :octocat: Cmdlet Parameters
+## :octocat: Cmdlet Parameters
 
 |parameter|description|type|default value|
 |---|---|---|---|
@@ -96,15 +97,14 @@
 
 <br /><br />
 
-### :octocat: Remarks|Final Notes
+## :octocat: Remarks|Final Notes
 
 - [ ] A List of cmdline commands (**to execute in reverse tcp shell(s)**) can be found **[`here`](https://github.com/r00t-3xp10it/venom/wiki/CmdLine-&-Scripts-for-reverse-TCP-shell-addicts)**<br />
-- [x] IN [<-**SPath**>] parameter declarations its **recomended** the use of double "..." quotes in path inputs.
+- [x] IN [<-**SPath**>] parameter declarations its **recomended** the use of double "..." quotes.
 - [x] IF not set any ip address to bind [<**-SBind**>] Then webserver.ps1 **auto-binds** the target host ip address.
 - [x] All webserver.ps1 parameters are **[`NOT possitional`](https://devblogs.microsoft.com/scripting/the-problem-with-powershell-positional-parameters/)** It means that we can exec then in any order that we desire ..
 - [x] The loop function stops **`=>`** IF 'python installation its found'. OR **`=>`** IF the nº of attemps 'set by [<**-SForce**>] is reached'
 - [x] webserver.ps1 does not require admin privileges to work. **(But its limited by [`ACL permissions`](https://docs.microsoft.com/en-us/windows/win32/secauthz/access-control-lists) (R)(W) without admin privs)**<br />
-- [x] webserver.ps1 spawn's **'powershell'** and **'python'** child process(s) while working. And spawn's **'curl'** or **'Start-BitsTransfer'** downloaders process(s) while downloading. (Task Manager)<br />
 
 ![revtcp](https://user-images.githubusercontent.com/23490060/98631416-4b53ca80-2315-11eb-9db4-1182d37e3778.png)
 
@@ -112,13 +112,13 @@
 
 <br /><br />
 
-### :octocat: Download Cmdlet
+## :octocat: Download Cmdlet
 
 Wget Download|[Manual download](https://github.com/r00t-3xp10it/venom/blob/master/aux/webserver.ps1)
 
     r00t@armagedon:~$ wget https://raw.githubusercontent.com/r00t-3xp10it/venom/master/aux/webserver.ps1
 
-### :octocat: Get-Help Cmdlet
+## :octocat: Get-Help Cmdlet
 
     PS C:\> Get-Help .\webserver.ps1 -full
 
