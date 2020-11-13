@@ -65,7 +65,7 @@
 
 ** *Advantages Of using this script insted of executing: `python -m http.server LHOST LPORT` on reverse shell prompt* **<br />
 **1º** - This cmdlet uses **Social Engineering** technic to trick target user into installing python http.server (IF needed).<br />
-     And has written to be one venom amsi evasion handler auxiliary with the obvious advantages (hidden execution).<br /><br />
+     And has written to be one venom amsi evasion (handler) auxiliary with the obvious advantages (hidden execution).<br /><br />
 **2º** - This script executes the python process (python -m http.server) **detach (background)** from the parent process<br />
      (powershell => webserver.ps1). Contrary to execute the command directly from the reverse tcp shell prompt that<br />
      the only way to Kill the server proccess its to press **`CTRL+C`** <= This key its send to our reverse tcp shell also ..<br />
