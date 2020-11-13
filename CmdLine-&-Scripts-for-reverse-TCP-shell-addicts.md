@@ -18,7 +18,7 @@
 
 ⭕ Stop remote process(s) 🔑 **Privileges:** UserLand
 
-    Taskkill /F /IM Python.exe
+    cmd /c Taskkill /F /IM Python.exe
 
 ⭕ Basic target host enumeration 🔑 **Privileges:** UserLand
 
@@ -26,7 +26,7 @@
 
 ⭕ List Host Schedule Tasks. 🔑 **Privileges:** UserLand
 
-    cmd /R schtasks|findstr "Ready Running"
+    cmd /c schtasks|findstr "Ready Running"
 
 ⭕ Capture desktop screenshot and save to TMP (FileLess) 🔑 **Privileges:** UserLand
 
@@ -60,11 +60,11 @@
 
 ⭕ Fetch HTML headers 🔑 **Privileges:** UserLand
 
-    curl --head "https://example.com"
+    cmd /c curl --head "https://example.com"
 
 ⭕ List established connections 🔑 **Privileges:** UserLand
 
-    cmd /c netstat -ano\|findstr "ESTABLISHED"
+    cmd /c netstat -ano|findstr "ESTABLISHED"
 
 ⭕ List firewall rules 🔑 **Privileges:** UserLand
 
@@ -80,7 +80,7 @@
 
 ⭕ List contents of a remote directory 🔑 **Privileges:** UserLand
 
-    curl --list-only "https://example.com/foo/"
+    cmd /c curl --list-only "https://example.com/foo/"
 
 ⭕ List SMB shares 🔑 **Privileges:** UserLand
 
@@ -88,11 +88,11 @@
 
 ⭕ Stop remote firewall 🔑 **Privileges:** Administrator
 
-    netsh advfirewall set allprofiles state off
+    cmd /c netsh advfirewall set allprofiles state off
 
 ⭕ Start remote firewall 🔑 **Privileges:** Administrator
 
-    netsh advfirewall set allprofiles state on
+    cmd /c netsh advfirewall set allprofiles state on
 
 ⭕ List Host DNS Entrys 🔑 **Privileges:** UserLand
 
