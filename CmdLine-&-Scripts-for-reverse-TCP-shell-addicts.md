@@ -174,11 +174,11 @@
 
     Get-PSDrive -PSProvider 'FileSystem'|Select-Object Name,Used,Free,Root|Format-Table
 
-⭕ Hidde Drives from explorer 🔑 **Privileges:** UserLand
+⭕ Hidde Drives from explorer 🔑 **Privileges:** Adminitrator
 
     cmd /c reg add HKCU\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer /v NoDrives /t REG_DWORD /d 67108863 /f;cmd /c taskkill /F /IM explorer.exe;start explorer.exe
 
-⭕ Show Drives on explorer 🔑 **Privileges:** UserLand
+⭕ Show Drives on explorer 🔑 **Privileges:** Adminitrator
 
     Remove-Itemproperty -path 'HKCU:\Software\Microsoft\Windows\CurrentVersion\policies\Explorer' -Name 'NoDrives' -Force;cmd /c taskkill /F /IM explorer.exe;start explorer.exe
 
