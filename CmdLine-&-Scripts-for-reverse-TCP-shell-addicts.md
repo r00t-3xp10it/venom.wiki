@@ -113,15 +113,15 @@
 
 ⭕ Hidde file with 'system' attribute 🔑 **Privileges:** UserLand
 
-    attrib /s
+    cmd /c attrib -H -S C:\path\to\your\file.doc /S /D
 
 ⭕ List hidden files recursive 🔑 **Privileges:** UserLand
 
-    dir %USERPROFILE% /A:H /S /B
+    cmd /c dir %USERPROFILE% /A:H /S /B
 
 ⭕ List ADS (Alternate Data Streams) entrys 🔑 **Privileges:** UserLand
 
-    dir /r
+    cmd /c dir /r
 
 |cmdline|Description|
 |---|---|
