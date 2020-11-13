@@ -57,9 +57,14 @@
 
 ### :octocat: NetWork
 
+
 ⭕ List established connections 🔑 **Privileges:** UserLand
 
     cmd /c netstat -ano|findstr "ESTABLISHED"
+
+⭕ Start remote firefox browser in sellected url 🔑 **Privileges:** UserLand
+
+    cmd /c start firefox.exe https://www.bing.com/search?q=hacking
 
 ⭕ Start webserver in current directory 🔑 **Privileges:** UserLand
 
