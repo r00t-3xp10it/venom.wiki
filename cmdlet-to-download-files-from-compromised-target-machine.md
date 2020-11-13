@@ -69,7 +69,7 @@
 
 **2º** - This script executes the python process (python -m http.server) **detach (background)** from the parent process<br />
      Contrary to execute the command directly from the reverse tcp shell prompt that the only way to kill the server process<br />
-     its to press **`CTRL+C`** directly from reverse tcp shell prompt. <= This action will not only stops the server (python)<br />
+     its to press **`CTRL+C`** directly from the reverse tcp shell prompt. <= This action will not only stops the server (python)<br />
      but it also stops our reverse tcp connection. Using webserver.ps1 script prevents this behavior because it runs the server<br />
      (python orphan process) and the @webserver.ps1 (powershell parent process) on diferent process thread's (detach).<br /><br />
 
