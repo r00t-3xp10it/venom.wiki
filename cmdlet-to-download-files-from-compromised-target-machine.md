@@ -32,7 +32,7 @@
    **My response:** Use python http.server (userland) on target machine to build an webserver, and then access it on<br />
    attacker web browser to be abble to read/download/browse directorys. **<= REMARK:** http.server its limited to<br />
    what he can do derivated to remote directorys **[`ACL permissions`](https://docs.microsoft.com/en-us/windows/win32/secauthz/access-control-lists)** (R)(W) attributes. (depending of **shell** privileges)<br /><br />
-   **His response:** And if target machine does not have python (http.server) installed ??<br /><br />
+   **His response:** *And if target machine does not have python (http.server) installed ??*<br /><br />
    **My response:** Use [Social Engineering](https://www.webroot.com/us/en/resources/tips-articles/what-is-social-engineering) technic to trick target user into installing python..<br />
 
 ![hui](https://user-images.githubusercontent.com/23490060/98138211-c56df480-1eba-11eb-886b-4e068f9ed857.png)<br />
