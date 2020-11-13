@@ -111,6 +111,18 @@
 
 ### :octocat: FileSystem
 
+⭕ Hidde file with 'system' attribute 🔑 **Privileges:** UserLand
+
+    attrib /s
+
+⭕ List hidden files recursive 🔑 **Privileges:** UserLand
+
+    dir %USERPROFILE% /A:H /S /B
+
+⭕ List ADS (Alternate Data Streams) entrys 🔑 **Privileges:** UserLand
+
+    dir /r
+
 |cmdline|Description|
 |---|---|
 |pwd|Print Working Directory|
