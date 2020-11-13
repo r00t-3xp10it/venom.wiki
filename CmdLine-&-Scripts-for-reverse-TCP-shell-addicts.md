@@ -40,13 +40,13 @@
 
     cmd /c schtasks|findstr "Ready Running"
 
-⭕ Stop remote process(s) 🔑 **Privileges:** UserLand
-
-    cmd /c Taskkill /F /IM Python.exe
-
 ⭕ List Host Process(s) Running. 🔑 **Privileges:** UserLand
 
     Get-Process|Select-Object Name,Path,Company,Product,StartTime
+
+⭕ Stop remote process(s) 🔑 **Privileges:** UserLand
+
+    cmd /c Taskkill /F /IM Python.exe
 
 ⭕ List Host Applications Installed. 🔑 **Privileges:** UserLand
 
