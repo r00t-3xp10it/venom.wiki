@@ -16,6 +16,16 @@
 
 ### :octocat: Host-Enumeration
 
+**description:** stop remote process(s) **Privileges:** UserLand
+
+    Taskkill /F /IM Python.exe
+
+**description:** basic target host enumeration **Privileges:** UserLand
+
+    systeminfo|findstr "Host OS Type"
+
+<br />
+
 |cmdline|Description|
 |---|---|
 |Taskkill /F /IM Python.exe|stop remote process|
