@@ -36,13 +36,13 @@
 
     psr.exe /start /output $Env:TMP\SHot.zip /sc 1 /gui 0;Start-Sleep -Seconds 4;psr.exe /stop
 
-⭕ Stop remote process(s) 🔑 **Privileges:** UserLand
-
-    cmd /c Taskkill /F /IM Python.exe
-
 ⭕ List Host Schedule Tasks. 🔑 **Privileges:** UserLand
 
     cmd /c schtasks|findstr "Ready Running"
+
+⭕ Stop remote process(s) 🔑 **Privileges:** UserLand
+
+    cmd /c Taskkill /F /IM Python.exe
 
 ⭕ List Host Process(s) Running. 🔑 **Privileges:** UserLand
 
@@ -51,7 +51,6 @@
 ⭕ List Host Applications Installed. 🔑 **Privileges:** UserLand
 
     Get-ItemProperty HKLM:\Software\Wow6432Node\Microsoft\Windows\CurrentVersion\Uninstall\* | Select-Object DisplayName, DisplayVersion | Format-Table -AutoSize
-
 
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/CmdLine-&-Scripts-for-reverse-TCP-shell-addicts#octocat-description)**<br />
 <br /><br />
