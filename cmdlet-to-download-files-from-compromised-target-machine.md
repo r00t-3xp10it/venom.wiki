@@ -63,7 +63,7 @@
 
 ![ijk](https://user-images.githubusercontent.com/23490060/98397228-ef5c1e00-2056-11eb-80b8-440fea0f8660.png)<br />
 
-**Advantages Of using this script insted of executing: `python -m http.server LHOST LPORT` on reverse shell prompt**<br />
+** \* Advantages Of using this script insted of executing: `python -m http.server LHOST LPORT` on reverse shell prompt \* **<br />
 **1º** - This cmdlet uses **Social Engineering** technic to trick target user into installing python http.server (IF needed).<br />
      And has written to be one venom amsi evasion handler auxiliary with the obvious advantages (hidden execution).<br /><br />
 **2º** - This script executes the python process (python -m http.server) **detach (background)** from the parent process<br />
