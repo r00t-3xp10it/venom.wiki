@@ -113,6 +113,10 @@
 
 ⭕ Hidde file with 'system' attribute 🔑 **Privileges:** UserLand
 
+    cmd /c attrib +H +S C:\path\to\your\file.doc /S /D
+
+⭕ Un-Hidde file with 'system' attribute 🔑 **Privileges:** UserLand
+
     cmd /c attrib -H -S C:\path\to\your\file.doc /S /D
 
 ⭕ List hidden files recursive 🔑 **Privileges:** UserLand
