@@ -101,6 +101,8 @@
 
 ## :octocat: Remarks|Final Notes
 
+- [x] In reverse tcp shell (handler) execute the webserver using powershell `eg. powershell -W 1 -File`<br />
+      OR else **``.\webserver** will NOT present any ouputs on reverse tcp shell handler.
 - [ ] A List of cmdline commands (**to execute in reverse tcp shell(s)**) can be found **[`here`](https://github.com/r00t-3xp10it/venom/wiki/CmdLine-&-Scripts-for-reverse-TCP-shell-addicts)**<br />
 - [x] IN [<-**SPath**>] parameter declarations its **recomended** the use of double "..." quotes.
 - [x] IF not set any ip address to bind [<**-SBind**>] Then webserver.ps1 **auto-binds** the target host ip address.
