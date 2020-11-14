@@ -108,7 +108,7 @@
 - [x] The loop function stops **`=>`** IF 'python installation its found'. OR **`=>`** IF the nº of attemps 'set by [<**-SForce**>] is reached'
 - [x] webserver.ps1 does not require admin privileges to work. **(But its limited by [`ACL permissions`](https://docs.microsoft.com/en-us/windows/win32/secauthz/access-control-lists) (R)(W) without admin privs)**<br />
 - [x] In reverse tcp shell (handler) execute the webserver using powershell `eg. powershell -W 1 -File "$env:TMP\webserver.ps1"`<br />
-      OR else **`.\webserver`** command will **NOT** present any ouputs on reverse tcp shell handler.
+      OR else **`.\webserver.ps1 [<-parameter>]`** command will **NOT** present any ouputs on reverse tcp shell handler.
 
 ![revtcp](https://user-images.githubusercontent.com/23490060/98631416-4b53ca80-2315-11eb-9db4-1182d37e3778.png)
 
