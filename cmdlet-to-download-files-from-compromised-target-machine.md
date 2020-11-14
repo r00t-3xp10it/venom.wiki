@@ -107,8 +107,8 @@
 - [x] All webserver.ps1 parameters are **[`NOT possitional`](https://devblogs.microsoft.com/scripting/the-problem-with-powershell-positional-parameters/)** It means that we can exec then in any order that we desire ..
 - [x] The loop function stops **`=>`** IF 'python installation its found'. OR **`=>`** IF the nº of attemps 'set by [<**-SForce**>] is reached'
 - [x] webserver.ps1 does not require admin privileges to work. **(But its limited by [`ACL permissions`](https://docs.microsoft.com/en-us/windows/win32/secauthz/access-control-lists) (R)(W) without admin privs)**<br />
-- [x] In reverse tcp shell (handler) execute the webserver using powershell `eg. powershell -W 1 -File`<br />
-      OR else **`.\webserver`** will NOT present any ouputs on reverse tcp shell handler.
+- [x] In reverse tcp shell (handler) execute the webserver using powershell `eg. powershell -W 1 -File "$env:TMP\webserver.ps1"`<br />
+      OR else **`.\webserver`** command will **NOT** present any ouputs on reverse tcp shell handler.
 
 ![revtcp](https://user-images.githubusercontent.com/23490060/98631416-4b53ca80-2315-11eb-9db4-1182d37e3778.png)
 
