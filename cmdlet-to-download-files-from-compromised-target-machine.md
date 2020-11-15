@@ -74,7 +74,8 @@
      (python orphan process) and the @webserver.ps1 (powershell parent process) on diferent process thread's (detach).<br /><br />
 
 **3º** - This cmdlet also allow users to capture host **userclicks** + **screenshots** using the [<-SPsr>] parameter, with the<br />
-     help of psr.exe native windows 10 (error report service) LolBin. And **enumerates brower** information using [<-SEnum>]<br />
+     help of psr.exe native windows 10 (error report service) LolBin. **Enumerates brower** information using [<-SEnum>]<br />
+     And Disable remote firewall if used [<-SFirewall Disable>] parameter (administrator privileges required on shell).<br />
 
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine#octocat-synopsis)**<br />
 
