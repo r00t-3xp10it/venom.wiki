@@ -94,7 +94,7 @@
 |-SKill  |Kill python (webserver) remote proccess in **'xx'** seconds<br />This parameter can not be used together with other parameters<br />**Kill the webserver in 2 seconds:** .\webserver.ps1 -SKill 2|int|0|
 |-SEnum|Remote Host Web Browser Enumeration<br />DHCP, User-Agent, Default Browser, TCP Headers, TCP connection<br />Active Tab Title, default browser install path, browser version, etc.|string|False|
 |-SPsr|Capture host userclicks + screenshots for **'xx'** seconds<br />**Remark:** 'The minimum accepted capture time its 8 seconds'.<br />**Capture userclicks + screenshots for 8 seconds:** .\webserver.ps1 -SPsr 8|int|0|
-|-SFirewall|Disable firewall (if executed with admin privs). This setting prevents the 'incomming connection' firewall warnings but it also triggers Windows Defender 'firewall off' warning (note: webserver still executes if firewall is active). The firewall will be Re-Enabled at @webserver exit [<-SKill>]<br />**Disable firewall:** .\webserver.ps1 -SFirewall Disable|String|False|
+|-SFirewall|Disable firewall (if executed with admin privs). This setting prevents the 'incomming connection' firewall warnings but it also triggers Windows Defender 'firewall off' warning (note: webserver still executes if firewall is active). The firewall will be Re-Enabled at @webserver exit [<-SKill 1>] param.<br />**Disable firewall:** .\webserver.ps1 -SFirewall Disable|String|False|
 
 ![ok](https://user-images.githubusercontent.com/23490060/98428268-a462fa80-2098-11eb-8708-3f67aa81cfd1.png)<br />
 
