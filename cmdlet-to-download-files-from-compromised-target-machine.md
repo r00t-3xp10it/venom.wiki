@@ -129,11 +129,11 @@
 
 Wget Download|[Manual download](https://github.com/r00t-3xp10it/venom/blob/master/aux/webserver.ps1)
 
-    r00t@armagedon:~$ wget https://raw.githubusercontent.com/r00t-3xp10it/venom/master/aux/webserver.ps1
+    wget https://raw.githubusercontent.com/r00t-3xp10it/venom/master/aux/webserver.ps1
 
 ## :octocat: Get-Help Cmdlet
 
-    PS C:\> Get-Help .\webserver.ps1 -full
+    Get-Help .\webserver.ps1 -full
 
 **URL:** [CmdLine & Scripts for reverse TCP shell addicts](https://github.com/r00t-3xp10it/venom/wiki/CmdLine-&-Scripts-for-reverse-TCP-shell-addicts)
 
