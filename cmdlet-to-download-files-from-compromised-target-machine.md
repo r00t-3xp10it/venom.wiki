@@ -97,6 +97,16 @@
 
 ![ok](https://user-images.githubusercontent.com/23490060/98428268-a462fa80-2098-11eb-8708-3f67aa81cfd1.png)<br />
 
+<br />
+
+**Some syntax examples.**
+
+    powershell -W 1 -File "$Env:TMP\webserver.ps1"
+    powershell -W 1 -File "$Env:TMP\webserver.ps1" -SPsr 25 -SBind 127.0.0.1 -SPort 8090
+    powershell -W 1 -File "$Env:TMP\webserver.ps1" -SForce 3 -STime 6 -SRec 3 -SEnum True
+    powershell -W 1 -File "$Env:TMP\webserver.ps1" -SPort 8111 -SPath "$Env:USERPROFILE\Desktop"
+    powershell -W 1 -File "$Env:TMP\webserver.ps1" -SKill 2
+
 <br /><br />
 
 ## :octocat: Remarks|Final Notes
