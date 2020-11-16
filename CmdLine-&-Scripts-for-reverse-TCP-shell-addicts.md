@@ -44,6 +44,10 @@
 
     Get-Process|Select-Object Name,Path,Company,Product,StartTime
 
+⭕ List Host Process(s) Running. 🔑 **Privileges:** UserLand
+
+    cmd /c tasklist /SVC
+
 ⭕ Stop remote process(s) 🔑 **Privileges:** UserLand
 
     cmd /c Taskkill /F /IM Python.exe
