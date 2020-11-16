@@ -98,17 +98,13 @@
 
     cmd /c netsh advfirewall show currentprofile
 
-⭕ Add Rule to firewall 🔑 **Privileges:** Administrator
-
-    cmd /c netsh advfirewall firewall add rule name="Mine Webserver" dir=in action=allow protocol=TCP localport=8080
-
-⭕ Delete Rule from firewall 🔑 **Privileges:** Administrator
-
-    cmd /c netsh advfirewall firewall delete rule name="Mine Webserver"
-
 ⭕ List SMB shares 🔑 **Privileges:** UserLand
 
     Get-SmbShare|Select-Object Name,Path,Description
+
+⭕ Get User Agent 🔑 **Privileges:** UserLand
+
+    Get-ItemProperty -Path "HKCU:\Software\Microsoft\Windows\CurrentVersion\internet settings" -Name 'User Agent' -ErrorAction SilentlyContinue|Select-Object 'User Agent'
 
 ⭕ Stop remote firewall 🔑 **Privileges:** Administrator
 
@@ -118,9 +114,13 @@
 
     cmd /c netsh advfirewall set allprofiles state on
 
-⭕ Get User Agent 🔑 **Privileges:** UserLand
+⭕ Add Rule to firewall 🔑 **Privileges:** Administrator
 
-    Get-ItemProperty -Path "HKCU:\Software\Microsoft\Windows\CurrentVersion\internet settings" -Name 'User Agent' -ErrorAction SilentlyContinue|Select-Object 'User Agent'
+    cmd /c netsh advfirewall firewall add rule name="Mine Webserver" dir=in action=allow protocol=TCP localport=8080
+
+⭕ Delete Rule from firewall 🔑 **Privileges:** Administrator
+
+    cmd /c netsh advfirewall firewall delete rule name="Mine Webserver"
 
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/CmdLine-&-Scripts-for-reverse-TCP-shell-addicts#octocat-description)**<br />
 <br /><br />
