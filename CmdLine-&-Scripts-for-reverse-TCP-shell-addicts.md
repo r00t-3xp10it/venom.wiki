@@ -98,6 +98,14 @@
 
     cmd /c netsh advfirewall show currentprofile
 
+⭕ Add Rule to firewall 🔑 **Privileges:** Administrator
+
+    cmd /c netsh advfirewall firewall add rule name="Mine Webserver" dir=in action=allow protocol=TCP localport=8080
+
+⭕ Delete Rule from firewall 🔑 **Privileges:** Administrator
+
+    cmd /c netsh advfirewall firewall delete rule name="Mine Webserver"
+
 ⭕ List SMB shares 🔑 **Privileges:** UserLand
 
     Get-SmbShare|Select-Object Name,Path,Description
