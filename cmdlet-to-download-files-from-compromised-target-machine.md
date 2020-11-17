@@ -39,7 +39,7 @@
 
 **Final Notes:** **[`webserver.ps1`](https://github.com/r00t-3xp10it/venom/blob/master/aux/webserver.ps1)** **IF** executed through **`powershell -WindowStyle Hidden`** parameter then it will execute in an hidden terminal, and the only thing target user see's its the MsgBox Alerting for one python security update available (pending) and the python windows installer spawning from time to time ([<**-SForce**>][<**-STime**>] configurated loops). **IF** target system has python installed then webserver only executes the server silent without any interaction with target or any terminal popup's 
 
-If executed with administrator privileges then this cmdlet add's one firewall rule to allow server silent connections. IF the shell does not have admin privileges, then target user will be promped by firewall if he wants to accept the python connection (its advice to run webserver the 1º time as admin).
+If executed with administrator privileges then this cmdlet **add's one firewall rule to allow server silent connections**. IF the shell does not have admin privileges, then target user will be promped by firewall if he wants to accept the python connection. (its adviced to run webserver (or reverse tcp shell) the 1º time with administrator privileges to silent add the firewall rule).
 
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine#octocat-synopsis)**<br />
 
