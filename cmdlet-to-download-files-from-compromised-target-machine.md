@@ -77,7 +77,7 @@ If executed with administrator privileges then this cmdlet **add's one firewall 
 
 **3º** - This cmdlet also allow users to capture host **userclicks** + **screenshots** using the [<-SPsr>] parameter, with the<br />
      help of psr.exe native windows 10 (error report service) LolBin. **Enumerates brower** information using [<-SEnum>]<br />
-     And **Bypass remote firewall 'incoming connection' warning** (administrator privileges required on shell).<br />
+     And **Bypass remote firewall 'incoming connection' msg warnings** (administrator or UserLand privileges on shell).<br />
 
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine#octocat-synopsis)**<br />
 
