@@ -41,6 +41,8 @@
 
 If executed with administrator privileges then this cmdlet **add's one firewall rule to allow server silent connections**<br />IF the shell does not have admin privileges, then 'ComputerDefaults.exe' **EOP** will be used to create the firewall rule<br />If you wish to manual delete the firewall rule: `netsh advfirewall firewall delete rule name="python.exe"` (admin)
 
+![add](https://user-images.githubusercontent.com/23490060/99463832-8a45d980-292e-11eb-8c82-53d65d06197c.png)
+
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine#octocat-synopsis)**<br />
 
 <br /><br />
