@@ -122,9 +122,17 @@
 
     cmd /c netsh advfirewall firewall add rule name="Mine Webserver" dir=in action=allow protocol=TCP localport=8080
 
+⭕ Add Rule to firewall 🔑 **Privileges:** Administrator
+
+    netsh advfirewall firewall add rule name="Mine Webserver" description="venom v1.0.17 - python (SE) webserver" program="$Env:LOCALAPPDATA\Programs\python.exe" dir=in action=allow protocol=TCP enable=yes
+
 ⭕ Delete Rule from firewall 🔑 **Privileges:** Administrator
 
     cmd /c netsh advfirewall firewall delete rule name="Mine Webserver"
+
+⭕ Review firewall rule (Name) 🔑 **Privileges:** Administrator
+
+    netsh advfirewall firewall show rule name="Mine Webserver"
 
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/CmdLine-&-Scripts-for-reverse-TCP-shell-addicts#octocat-description)**<br />
 <br /><br />
