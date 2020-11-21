@@ -82,7 +82,9 @@ If executed with administrator privileges then this cmdlet **add's one firewall 
 
 **3º** - This cmdlet also allow users to capture host **userclicks** + **screenshots** using the [<-SPsr>] parameter, with the<br />
      help of psr.exe native windows 10 (error report service) LolBin. **Enumerates brower** information using [<-SEnum>]<br />
-     And **Bypass remote firewall 'incoming connection' msg warnings** (administrator or UserLand privileges on shell).<br />
+     And **Bypass remote firewall 'incoming connection' msg warnings** (administrator or UserLand privileges on shell).<br /><br />
+
+**4º** - his cmdlet allows server **multiple sessions** on diferent ports/directorys allowing us to have many server instances working<br />
 
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine#octocat-synopsis)**<br />
 
