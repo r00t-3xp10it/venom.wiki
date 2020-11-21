@@ -80,7 +80,7 @@ If executed with administrator privileges then this cmdlet **add's one firewall 
      but it also stops our reverse tcp connection. Using webserver.ps1 script prevents this behavior because it runs the server<br />
      (python orphan process) and the @webserver.ps1 (powershell parent process) on diferent process thread's (detach).<br /><br />
 
-**3º** - This cmdlet also allow users to capture host **userclicks** + **screenshots** using the [<-SPsr>] parameter, with the<br />
+**3º** - This cmdlet also allow users to capture **screenshots** of **MouseClicks** using the [<-SPsr>] parameter, with the<br />
      help of psr.exe native windows 10 (error report service) LolBin. **Enumerates brower** information using [<-SEnum>]<br />
      And **Bypass remote firewall 'incoming connection' msg warnings** (administrator or UserLand privileges on shell).<br /><br />
 
