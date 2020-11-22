@@ -85,6 +85,7 @@ If executed with administrator privileges then this cmdlet **add's one firewall 
      And **Bypass remote firewall 'incoming connection' msg warnings** (administrator or UserLand privileges on shell).<br /><br />
 
 **4º** - his cmdlet allows server **multiple sessions** on diferent ports/directorys allowing us to have many server's working<br />
+![multi3](https://user-images.githubusercontent.com/23490060/99862429-a2696300-2b91-11eb-83b2-9c6169b6d159.png)
 
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine#octocat-synopsis)**<br />
 
