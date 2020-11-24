@@ -94,6 +94,10 @@
 
     cmd /c ipconfig /displaydns | findstr /C:"Record Name" /C:"A (Host) Record"
 
+⭕ List Host DNS Entrys 🔑 **Privileges:** UserLand
+
+    Get-WmiObject -query "Select * from MSFT_DNSClientCache" -Namespace "root\standardcimv2" -ErrorAction stop|Select-Object Entry,Name,Data|Format-Table -Wrap|Out-String
+
 ⭕ List firewall rules 🔑 **Privileges:** UserLand
 
     cmd /c netsh advfirewall show allprofiles
