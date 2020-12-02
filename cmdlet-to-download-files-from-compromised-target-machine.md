@@ -116,7 +116,7 @@ If executed with administrator privileges then this cmdlet **add's one firewall 
     powershell -W 1 -File "$Env:TMP\webserver.ps1" -SForce 3 -STime 6 -SRec 3 -SEnum True
     powershell -W 1 -File "$Env:TMP\webserver.ps1" -SPort 8111 -SPath "$Env:USERPROFILE\Desktop"
     powershell -W 1 -File "$Env:TMP\webserver.ps1" -Download "192.168.1.73,Client.ps1"
-    powershell -W 1 -File "$Env:TMP\webserver.ps1" -Sessions List -SEnum SSIDump
+    powershell -W 1 -File "$Env:TMP\webserver.ps1" -Sessions List
     powershell -W 1 -File "$Env:TMP\webserver.ps1" -SKill 2
 
 <br /><br />
