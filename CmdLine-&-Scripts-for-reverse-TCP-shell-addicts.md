@@ -56,6 +56,10 @@
 
     Get-ItemProperty HKLM:\Software\Wow6432Node\Microsoft\Windows\CurrentVersion\Uninstall\* | Select-Object DisplayName, DisplayVersion | Format-Table -AutoSize
 
+⭕ Anti-Virus Enumeration 🔑 **Privileges:** UserLand
+
+    Get-MpComputerStatus
+
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/CmdLine-&-Scripts-for-reverse-TCP-shell-addicts#octocat-description)**<br />
 <br /><br />
 
@@ -109,10 +113,6 @@
 ⭕ List SMB shares 🔑 **Privileges:** UserLand
 
     Get-SmbShare|Select-Object Name,Path,Description
-
-⭕ Anti-Virus Enumeration 🔑 **Privileges:** UserLand
-
-    Get-MpComputerStatus
 
 ⭕ Get User Agent 🔑 **Privileges:** UserLand
 
