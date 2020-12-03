@@ -110,6 +110,10 @@
 
     Get-SmbShare|Select-Object Name,Path,Description
 
+⭕ Anti-Virus Enumeration 🔑 **Privileges:** UserLand
+
+    Get-MpComputerStatus
+
 ⭕ Get User Agent 🔑 **Privileges:** UserLand
 
     Get-ItemProperty -Path "HKCU:\Software\Microsoft\Windows\CurrentVersion\internet settings" -Name 'User Agent' -ErrorAction SilentlyContinue|Select-Object 'User Agent'
