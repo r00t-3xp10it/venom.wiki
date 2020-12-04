@@ -16,16 +16,6 @@
 
 ### :octocat: Enumeration
 
-|⭕ Description|📟 cmdline|🔑 Privileges|
-|---|---|---|
-|target host enumeration|systeminfo\|findstr "Host OS Type"|UserLand|
-|List Host Accounts|Get-LocalUser\|Select-Object Name,Enabled,Description|UserLand|
-|List last logon|Get-LocalUser\|ft Name,Enabled,LastLogon|UserLand|
-
-
-<br /><br />
-
-
 |⭕ Description|🔑 Privileges|📟 Interpreter|
 |---|---|---|
 |target host enumeration|UserLand|cmd\|powershell|
