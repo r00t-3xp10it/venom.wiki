@@ -103,7 +103,7 @@
 
     Get-MpComputerStatus
 
-<br /><br />
+<br />
 
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/CmdLine-&-Scripts-for-reverse-TCP-shell-addicts#octocat-description)**<br />
 <br /><br />
@@ -301,7 +301,7 @@
 
     netsh advfirewall firewall show rule name="Mine Webserver"
 
-<br /><br />
+<br />
 
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/CmdLine-&-Scripts-for-reverse-TCP-shell-addicts#octocat-description)**<br />
 <br /><br />
