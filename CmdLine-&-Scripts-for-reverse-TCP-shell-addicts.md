@@ -50,33 +50,55 @@
 
 |Description|Privileges|Interpreter|
 |---|---|---|
-|Capture screenshots and userclicks for 4 seconds (storage: $Env:TMP)|UserLand|cmd Or powershell|
+|Capture screenshots of mouseclicks for 4 seconds (storage: $Env:TMP)|UserLand|cmd Or powershell|
 
     psr.exe /start /output $Env:TMP\SHot.zip /sc 1 /gui 0;Start-Sleep -Seconds 4;psr.exe /stop
 
 <br />
 
-⭕ List Host Schedule Tasks. 🔑 **Privileges:** UserLand
+|Description|Privileges|Interpreter|
+|---|---|---|
+|List Host Schedule Tasks|UserLand|cmd Or powershell|
 
     cmd /c schtasks|findstr "Ready Running"
 
-⭕ List Host Process(s) Running. 🔑 **Privileges:** UserLand
+<br />
+
+|Description|Privileges|Interpreter|
+|---|---|---|
+|List Host Process(s) Running|UserLand|powershell|
 
     Get-Process|Select-Object Name,Path,Company,Product,StartTime
 
-⭕ List Host Process(s) Running. 🔑 **Privileges:** UserLand
+<br />
+
+|Description|Privileges|Interpreter|
+|---|---|---|
+|List Host Process(s) Running|UserLand|cmd Or powershell|
 
     cmd /c tasklist /SVC
 
-⭕ Stop remote process(s) 🔑 **Privileges:** UserLand
+<br />
+
+|Description|Privileges|Interpreter|
+|---|---|---|
+|Stop remote process(s)|UserLand|cmd Or powershell|
 
     cmd /c Taskkill /F /IM Python.exe
 
-⭕ List Host Applications Installed. 🔑 **Privileges:** UserLand
+<br />
+
+|Description|Privileges|Interpreter|
+|---|---|---|
+|List Host Applications Installed.|UserLand|powershell|
 
     Get-ItemProperty HKLM:\Software\Wow6432Node\Microsoft\Windows\CurrentVersion\Uninstall\* | Select-Object DisplayName, DisplayVersion | Format-Table -AutoSize
 
-⭕ Anti-Virus Enumeration 🔑 **Privileges:** UserLand
+<br />
+
+|Description|Privileges|Interpreter|
+|---|---|---|
+|Anti-Virus Enumeration|UserLand|powershell|
 
     Get-MpComputerStatus
 
