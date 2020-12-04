@@ -28,11 +28,13 @@
 
 |⭕ Description|🔑 Privileges|📟 Interpreter|
 |---|---|---|
-|target host enumeration|UserLand|cmd\|ps|
+|target host enumeration|UserLand|cmd\|powershell|
 
     systeminfo|findstr "Host OS Type"
 
-⭕ List Host Accounts 🔑 **Privileges:** UserLand
+|⭕ Description|🔑 Privileges|📟 Interpreter|
+|---|---|---|
+|List Host Accounts|UserLand|powershell|
 
     Get-LocalUser|Select-Object Name,Enabled,Description
 
