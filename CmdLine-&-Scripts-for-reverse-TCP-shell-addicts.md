@@ -251,6 +251,10 @@
 
     cmd /R shutdown /r /c "my shutdown msg" /t 10
 
+⭕ List Recycle Bin entrys 🔑 **Privileges:** UserLand
+
+    $shell = New-Object -com shell.application;$rb = $shell.Namespace(10);$rb.Items()
+
 ⭕ List Host Drives Available 🔑 **Privileges:** UserLand
 
     Get-PSDrive -PSProvider 'FileSystem'|Select-Object Name,Used,Free,Root|Format-Table
