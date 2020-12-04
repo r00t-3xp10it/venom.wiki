@@ -26,7 +26,9 @@
 <br /><br />
 
 
-⭕ Basic target host enumeration 🔑 **Privileges:** UserLand
+|⭕ Description|🔑 Privileges|📟 Interpreter|
+|---|---|---|
+|target host enumeration|UserLand|cmd\|ps|
 
     systeminfo|findstr "Host OS Type"
 
