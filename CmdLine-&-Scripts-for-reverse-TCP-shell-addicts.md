@@ -114,6 +114,10 @@
 
     cmd /c netstat -ano|findstr "ESTABLISHED"
 
+⭕ List established connections 🔑 **Privileges:** UserLand
+
+    Get-NetTcpConnection -State "Established"|Format-Table -AutoSize
+
 ⭕ Start remote firefox browser in sellected url 🔑 **Privileges:** UserLand
 
     cmd /c start firefox.exe https://www.bing.com/search?q=hacking
@@ -335,6 +339,10 @@
 ⭕ Disable AV Real time Monitoring 🔑 **Privileges:** UserLand
 
     Set-MpPreference -DisableRealtimeMonitoring $True
+
+⭕ Disable PowerShell command logging 🔑 **Privileges:** UserLand
+
+    Set-PSReadlineOption –HistorySaveStyle SaveNothing
 
 ⭕ Search for paswords inside text (txt) or log (log) files recursive 🔑 **Privileges:** UserLand
 
