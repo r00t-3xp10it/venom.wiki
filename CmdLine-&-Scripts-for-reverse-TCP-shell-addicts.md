@@ -16,7 +16,7 @@
 
 ### :octocat: Enumeration
 
-|⭕ Description|🔑 Privileges|📟 Interpreter|
+|Description|Privileges|Interpreter|
 |---|---|---|
 |target host enumeration|UserLand|cmd Or powershell|
 
@@ -24,7 +24,7 @@
 
 <br />
 
-|⭕ Description|🔑 Privileges|📟 Interpreter|
+|Description|Privileges|Interpreter|
 |---|---|---|
 |List Host Accounts|UserLand|powershell|
 
@@ -32,7 +32,7 @@
 
 <br />
 
-|⭕ Description|🔑 Privileges|📟 Interpreter|
+|Description|Privileges|Interpreter|
 |---|---|---|
 |List last logon|UserLand|powershell|
 
@@ -40,7 +40,7 @@
 
 <br />
 
-|⭕ Description|🔑 Privileges|📟 Interpreter|
+|Description|Privileges|Interpreter|
 |---|---|---|
 |Capture desktop screenshot and save to TMP (FileLess)|UserLand|powershell|
 
@@ -48,7 +48,7 @@
 
 <br />
 
-|⭕ Description|🔑 Privileges|📟 Interpreter|
+|Description|Privileges|Interpreter|
 |---|---|---|
 |Capture screenshots and userclicks for 4 seconds (storage: $Env:TMP)|UserLand|cmd Or powershell|
 
