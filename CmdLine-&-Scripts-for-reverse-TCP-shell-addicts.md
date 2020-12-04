@@ -32,15 +32,23 @@
 
     systeminfo|findstr "Host OS Type"
 
+<br />
+
 |⭕ Description|🔑 Privileges|📟 Interpreter|
 |---|---|---|
 |List Host Accounts|UserLand|powershell|
 
     Get-LocalUser|Select-Object Name,Enabled,Description
 
-⭕ List last logon 🔑 **Privileges:** UserLand
+<br />
+
+|⭕ Description|🔑 Privileges|📟 Interpreter|
+|---|---|---|
+|List last logon|UserLand|powershell|
 
     Get-LocalUser | ft Name,Enabled,LastLogon
+
+<br />
 
 ⭕ Capture desktop screenshot and save to TMP (FileLess) 🔑 **Privileges:** UserLand
 
