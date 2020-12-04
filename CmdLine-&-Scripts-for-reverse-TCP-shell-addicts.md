@@ -16,9 +16,9 @@
 
 ### :octocat: Enumeration
 
-|Description|Privileges|Interpreter|
-|---|---|---|
-|target host enumeration|UserLand|cmd or powershell|
+|Description|Privileges|Interpreter|LolBin|
+|---|---|---|---|
+|target host enumeration|UserLand|cmd or powershell|systeminfo|
 
     systeminfo|findstr "Host OS Type"
 
@@ -36,7 +36,7 @@
 |---|---|---|
 |List last logon|UserLand|powershell|
 
-    Get-LocalUser | ft Name,Enabled,LastLogon
+    Get-LocalUser|ft Name,Enabled,LastLogon
 
 <br /><br />
 
@@ -48,9 +48,9 @@
 
 <br /><br />
 
-|Description|Privileges|Interpreter|
-|---|---|---|
-|Capture screenshots of mouseclicks for 4 seconds (storage: $Env:TMP)|UserLand|cmd or powershell|
+|Description|Privileges|Interpreter|LolBin|
+|---|---|---|---|
+|Capture screenshots of mouseclicks for 4 seconds (storage: $Env:TMP)|UserLand|cmd or powershell|psr.exe|
 
     psr.exe /start /output $Env:TMP\SHot.zip /sc 1 /gui 0;Start-Sleep -Seconds 4;psr.exe /stop
 
@@ -92,7 +92,7 @@
 |---|---|---|
 |List Host Applications Installed.|UserLand|powershell|
 
-    Get-ItemProperty HKLM:\Software\Wow6432Node\Microsoft\Windows\CurrentVersion\Uninstall\* | Select-Object DisplayName, DisplayVersion | Format-Table -AutoSize
+    Get-ItemProperty HKLM:\Software\Wow6432Node\Microsoft\Windows\CurrentVersion\Uninstall\* |Select-Object DisplayName, DisplayVersion|Format-Table -AutoSize
 
 <br /><br />
 
@@ -126,17 +126,17 @@
 
 <br /><br />
 
-|Description|Privileges|Interpreter|
-|---|---|---|
-|Start firefox browser in sellected url|UserLand|cmd or powershell|
+|Description|Privileges|Interpreter|LolBin|
+|---|---|---|---|
+|Start firefox browser in sellected url|UserLand|cmd or powershell|firefox.exe|
 
     cmd /c start firefox.exe https://www.bing.com/search?q=hacking
 
 <br /><br />
 
-|Description|Privileges|Interpreter|
-|---|---|---|
-|Start webserver in current directory|UserLand|cmd or powershell|
+|Description|Privileges|Interpreter|LolBin|
+|---|---|---|---|
+|Start webserver in current directory|UserLand|cmd or powershell|python.exe|
 
     python -m http.server --bind 192.168.1.72 8080
 
@@ -170,13 +170,13 @@
 |---|---|---|
 |List target host Interfaces|UserLand|powershell|
 
-    Get-NetIPConfiguration | ft InterfaceAlias,InterfaceDescription,IPv4Address
+    Get-NetIPConfiguration|ft InterfaceAlias,InterfaceDescription,IPv4Address
 
 <br /><br />
 
 |Description|Privileges|Interpreter|LolBin|
 |---|---|---|---|
-|Fetch HTML headers|UserLand|powershell|Curl|
+|Fetch HTML headers|UserLand|powershell|curl.exe|
 
     cmd /c curl --head "https://example.com"
 
@@ -184,7 +184,7 @@
 
 |Description|Privileges|Interpreter|LolBin|
 |---|---|---|---|
-|List contents of remote directory|UserLand|cmd or powershell|Curl|
+|List contents of remote directory|UserLand|cmd or powershell|curl.exe|
 
     cmd /c curl --list-only "https://example.com/foo/"
 
@@ -194,13 +194,13 @@
 |---|---|---|
 |List Host DNS Cache Entrys|UserLand|cmd or powershell|
 
-    cmd /c ipconfig /displaydns | findstr /C:"Record Name" /C:"A (Host) Record"
+    cmd /c ipconfig /displaydns|findstr /C:"Record Name" /C:"A (Host) Record"
 
 <br /><br />
 
 |Description|Privileges|Interpreter|
 |---|---|---|
-|List Host DNS Cache Entrys|UserLand|powershell|
+|List Host DNS Cache Entrys|UserLand|Wmi + powershell|
 
     Get-WmiObject -query "Select * from MSFT_DNSClientCache" -Namespace "root\standardcimv2" -ErrorAction stop|Select-Object Entry,Name,Data|Format-Table -Wrap|Out-String
 
@@ -208,15 +208,23 @@
 
 |Description|Privileges|Interpreter|
 |---|---|---|
-|List firewall rules|UserLand|cmd or powershell|
+|List Host DNS Cache Entrys|UserLand|powershell|
+
+    Get-DNSClientCache|Select-Object Entry,Data|Format-Table -AutoSize
+
+<br /><br />
+
+|Description|Privileges|Interpreter|LolBin|
+|---|---|---|---|
+|List firewall rules|UserLand|cmd or powershell|netsh.exe|
 
     cmd /c netsh advfirewall show allprofiles
 
 <br /><br />
 
-|Description|Privileges|Interpreter|
-|---|---|---|
-|List firewall rules|UserLand|cmd or powershell|
+|Description|Privileges|Interpreter|LolBin|
+|---|---|---|---|
+|List firewall rules|UserLand|cmd or powershell|netsh.exe|
 
     cmd /c netsh advfirewall show currentprofile
 
@@ -238,41 +246,41 @@
 
 <br /><br />
 
-|Description|Privileges|Interpreter|
-|---|---|---|
-|Stop remote firewall|Administrator|cmd or powershell|
+|Description|Privileges|Interpreter|LolBin|
+|---|---|---|---|
+|Stop remote firewall|🔑 Administrator|cmd or powershell|netsh.exe|
 
     cmd /c netsh advfirewall set allprofiles state off
 
 <br /><br />
 
-|Description|Privileges|Interpreter|
-|---|---|---|
-|Start remote firewall|Administrator|cmd or powershell|
+|Description|Privileges|Interpreter|LolBin|
+|---|---|---|---|
+|Start remote firewall|🔑 Administrator|cmd or powershell|netsh.exe|
 
     cmd /c netsh advfirewall set allprofiles state on
 
 <br /><br />
 
-|Description|Privileges|Interpreter|
-|---|---|---|
-|Add Rule to firewall|Administrator|cmd or powershell|
+|Description|Privileges|Interpreter|LolBin|
+|---|---|---|---|
+|Add Rule to firewall|🔑 Administrator|cmd or powershell|netsh.exe|
 
     cmd /c netsh advfirewall firewall add rule name="Mine Webserver" dir=in action=allow protocol=TCP localport=8080
 
 <br /><br />
 
-|Description|Privileges|Interpreter|
-|---|---|---|
-|Add Rule to firewall|Administrator|cmd or powershell|
+|Description|Privileges|Interpreter|LolBin|
+|---|---|---|---|
+|Add Rule to firewall|🔑 Administrator|cmd or powershell|netsh.exe|
 
     netsh advfirewall firewall add rule name="Mine Webserver" description="venom v1.0.17 - python (SE) webserver" program="$Env:LOCALAPPDATA\Programs\python.exe" dir=in action=allow protocol=TCP enable=yes
 
 <br /><br />
 
-|Description|Privileges|Interpreter|
-|---|---|---|
-|Delete Rule from firewall|Administrator|cmd or powershell|
+|Description|Privileges|Interpreter|LolBin|
+|---|---|---|---|
+|Delete Rule from firewall|🔑 Administrator|cmd or powershell|netsh.exe|
 
     cmd /c netsh advfirewall firewall delete rule name="Mine Webserver"
 
@@ -280,15 +288,15 @@
 
 |Description|Privileges|Interpreter|
 |---|---|---|
-|Delete Rule from firewall|Administrator|powershell|
+|Delete Rule from firewall|🔑 Administrator|powershell|
 
     Remove-NetFirewallRule -DisplayName "Mine Webserver"
 
 <br /><br />
 
-|Description|Privileges|Interpreter|
-|---|---|---|
-|Review firewall rule (Name)|Administrator|cmd or powershell|
+|Description|Privileges|Interpreter|LolBin|
+|---|---|---|---|
+|Review firewall rule (Name)|🔑 Administrator|cmd or powershell|netsh.exe|
 
     netsh advfirewall firewall show rule name="Mine Webserver"
 
