@@ -51,7 +51,7 @@
 
 |Description|Privileges|Interpreter|LolBin|Storage|
 |---|---|---|---|---|
-|Capture screenshots of mouseclicks for 4 seconds|🚶 UserLand|cmd or powershell|psr.exe|$Env:TMP|
+|Capture screenshots of mouseclicks for 4 seconds|🚶 UserLand|powershell|psr.exe|$Env:TMP (SHot.zip)|
 
     psr.exe /start /output $Env:TMP\SHot.zip /sc 1 /gui 0;Start-Sleep -Seconds 4;psr.exe /stop
 
