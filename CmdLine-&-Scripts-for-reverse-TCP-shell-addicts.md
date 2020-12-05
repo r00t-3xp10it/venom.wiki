@@ -175,7 +175,7 @@
 
 |Description|Privileges|Interpreter|LolBin|
 |---|---|---|---|
-|Fetch HTML headers|🚶 UserLand|powershell|curl.exe|
+|Fetch HTML headers|🚶 UserLand|cmd or powershell|curl.exe|
 
     cmd /c curl --head "https://example.com"
 
