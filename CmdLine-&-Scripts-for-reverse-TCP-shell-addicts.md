@@ -304,21 +304,37 @@
 
 ### :octocat: FileSystem
 
-⭕ Print Working Directory 🔑 **Privileges:** UserLand
+|Description|Privileges|Interpreter|
+|---|---|---|
+|Print Working Directory|🚶 UserLand|cmd or powershell|
 
     pwd
 
-⭕ Hidde file with 'system' attribute 🔑 **Privileges:** UserLand
+<br /><br />
+
+|Description|Privileges|Interpreter|
+|---|---|---|
+|Hidde file with 'system' attribute|🚶 UserLand|cmd or powershell|
 
     cmd /c attrib +H +S C:\path\to\your\file.doc
 
-⭕ Un-Hidde file with 'system' attribute 🔑 **Privileges:** UserLand
+<br /><br />
+
+|Description|Privileges|Interpreter|
+|---|---|---|
+|Un-Hidde file with 'system' attribute|🚶 UserLand|cmd or powershell|
 
     cmd /c attrib -H -S C:\path\to\your\file.doc
 
-⭕ List hidden files recursive 🔑 **Privileges:** UserLand
+<br /><br />
+
+|Description|Privileges|Interpreter|
+|---|---|---|
+|List hidden files recursive|🚶 UserLand|cmd or powershell|
 
     cmd /c dir %USERPROFILE% /A:H /S /B
+
+<br /><br />
 
 ⭕ List ADS (Alternate Data Streams) entrys 🔑 **Privileges:** UserLand
 
