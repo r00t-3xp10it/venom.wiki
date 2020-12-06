@@ -336,79 +336,153 @@
 
 <br /><br />
 
-⭕ List ADS (Alternate Data Streams) entrys 🔑 **Privileges:** UserLand
+|Description|Privileges|Interpreter|
+|---|---|---|
+|List ADS (Alternate Data Streams) entrys|🚶 UserLand|cmd or powershell|
 
     cmd /c dir /r
 
-⭕ List all event logs 🔑 **Privileges:** UserLand
+<br /><br />
+
+|Description|Privileges|Interpreter|
+|---|---|---|
+|List all event logs|🚶 UserLand|cmd or powershell|
 
     Get-EventLog -List
 
-⭕ Read FileName.txt text file on terminal (PS) 🔑 **Privileges:** UserLand
+<br /><br />
+
+|Description|Privileges|Interpreter|
+|---|---|---|
+|Read FileName.txt text file on terminal (PS)|🚶 UserLand|cmd or powershell|
 
     Get-Content FileName.tx
 
-⭕ Read FileName.txt text file on terminal (cmd) 🔑 **Privileges:** UserLand
+<br /><br />
+
+|Description|Privileges|Interpreter|
+|---|---|---|
+|Read FileName.txt text file on terminal (PS)|🚶 UserLand|cmd or powershell|
 
     cmd /c type FileName.txt
 
-⭕ List startup entrys 🔑 **Privileges:** UserLand
+<br /><br />
 
-    Get-CimInstance Win32_StartupCommand | Select Name, command, Location, User
+|Description|Privileges|Interpreter|
+|---|---|---|
+|List startup entrys|🚶 UserLand|powershell|
 
-⭕ List last 10 system eventlogs 🔑 **Privileges:** UserLand
+    Get-CimInstance Win32_StartupCommand|Select-Object Name,Command,Location,User
+
+<br /><br />
+
+|Description|Privileges|Interpreter|
+|---|---|---|
+|List last 10 system eventlogs|🚶 UserLand|powershell|
 
     Get-EventLog -LogName "System" -newest 10
 
-⭕ List last 10 security eventlogs 🔑 **Privileges:** UserLand
+<br /><br />
+
+|Description|Privileges|Interpreter|
+|---|---|---|
+|List last 10 security eventlogs|🚶 UserLand|powershell|
 
     Get-EventLog -LogName "Security" -newest 10
 
-⭕ List last 10 Powershell eventlogs 🔑 **Privileges:** UserLand
+<br /><br />
+
+|Description|Privileges|Interpreter|
+|---|---|---|
+|List last 10 Powershell eventlogs|🚶 UserLand|powershell|
 
     Get-EventLog -LogName "Windows Powershell" -newest 10
 
-⭕ List Installed Software 🔑 **Privileges:** UserLand
+<br /><br />
 
-    Get-ChildItem "C:\Program Files", "C:\Program Files (x86)" | ft Parent,Name,LastWriteTime
+|Description|Privileges|Interpreter|
+|---|---|---|
+|List Installed Software|🚶 UserLand|powershell|
 
-⭕ Shutdown remote pc in 10 seconds 🔑 **Privileges:** UserLand
+    Get-ChildItem "C:\Program Files", "C:\Program Files (x86)"|ft Parent,Name,LastWriteTime
+
+<br /><br />
+
+|Description|Privileges|Interpreter|
+|---|---|---|
+|Shutdown remote pc in 10 seconds|🚶 UserLand|cmd or powershell|
 
     cmd /R shutdown /r /c "my shutdown msg" /t 10
 
-⭕ List Recycle Bin entrys 🔑 **Privileges:** UserLand
+<br /><br />
+
+|Description|Privileges|Interpreter|
+|---|---|---|
+|List Recycle Bin entrys|🚶 UserLand|powershell|
 
     $shell = New-Object -com shell.application;$rb = $shell.Namespace(10);$rb.Items()
 
-⭕ List Host Drives Available 🔑 **Privileges:** UserLand
+<br /><br />
+
+|Description|Privileges|Interpreter|
+|---|---|---|
+|List Host Drives Available|🚶 UserLand|powershell|
 
     Get-PSDrive -PSProvider 'FileSystem'|Select-Object Name,Used,Free,Root|Format-Table
 
-⭕ Hidde Drives from explorer 🔑 **Privileges:** Adminitrator
+<br /><br />
+
+|Description|Privileges|Interpreter|
+|---|---|---|
+|Hidde Drives from explorer|🔑 Administrator|cmd or powershell|
 
     cmd /c reg add HKCU\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer /v NoDrives /t REG_DWORD /d 67108863 /f;cmd /c taskkill /F /IM explorer.exe;start explorer.exe
 
-⭕ Show Drives on explorer 🔑 **Privileges:** Adminitrator
+<br /><br />
+
+|Description|Privileges|Interpreter|
+|---|---|---|
+|Show Drives on explorer|🔑 Administrator|powershell|
 
     Remove-Itemproperty -path 'HKCU:\Software\Microsoft\Windows\CurrentVersion\policies\Explorer' -Name 'NoDrives' -Force;cmd /c taskkill /F /IM explorer.exe;start explorer.exe
 
-⭕ Clear windows event logs 🔑 **Privileges:** Administrator
+<br /><br />
 
-    wevtutil el | Foreach-Object {wevtutil cl "$_"}
+|Description|Privileges|Interpreter|
+|---|---|---|
+|Clear windows event logs|🔑 Administrator|powershell|
 
-⭕ Disable remote UAC 🔑 **Privileges:** Administrator
+    wevtutil el|Foreach-Object {wevtutil cl "$_"}
+
+<br /><br />
+
+|Description|Privileges|Interpreter|
+|---|---|---|
+|Disable remote UAC|🔑 Administrator|powershell|
 
     Set-Itemproperty -path 'HKLM:\Software\Microsoft\Windows\CurrentVersion\policies\system' -Name 'EnableLUA' -value 0 -Force
 
-⭕ Disable remote ASLR 🔑 **Privileges:** Administrator
+<br /><br />
+
+|Description|Privileges|Interpreter|
+|---|---|---|
+|Disable remote ASLR|🔑 Administrator|powershell|
 
     Set-Itemproperty -path 'HKLM\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Management' -Name 'MoveImages' -value 0 -Force
 
-⭕ Disable Task Manager 🔑 **Privileges:** Administrator
+<br /><br />
+
+|Description|Privileges|Interpreter|
+|---|---|---|
+|Disable Task Manager|🔑 Administrator|cmd or powershell|
 
     cmd /c REG ADD HKCU\Software\Microsoft\Windows\CurrentVersion\policies\system /v DisableTaskMgr /t REG_DWORD /d 1 /f;cmd /c taskkill /F /IM explorer.exe;start explorer.exe
 
-⭕ Enable Task Manager 🔑 **Privileges:** Administrator
+<br /><br />
+
+|Description|Privileges|Interpreter|
+|---|---|---|
+|Enable Task Manager|🔑 Administrator|cmd or powershell|
 
     cmd /c REG ADD HKCU\Software\Microsoft\Windows\CurrentVersion\policies\system /v DisableTaskMgr /t REG_DWORD /d 0 /f;cmd /c taskkill /F /IM explorer.exe;start explorer.exe
 
