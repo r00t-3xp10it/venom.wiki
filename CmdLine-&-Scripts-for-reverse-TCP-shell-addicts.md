@@ -346,7 +346,7 @@
 
 |Description|Privileges|Interpreter|
 |---|---|---|
-|List all event logs|🚶 UserLand|cmd or powershell|
+|List all event logs|🚶 UserLand|powershell|
 
     Get-EventLog -List
 
@@ -354,7 +354,7 @@
 
 |Description|Privileges|Interpreter|
 |---|---|---|
-|Read FileName.txt text file on terminal (PS)|🚶 UserLand|cmd or powershell|
+|Read FileName.txt text file on terminal (PS)|🚶 UserLand|powershell|
 
     Get-Content FileName.tx
 
