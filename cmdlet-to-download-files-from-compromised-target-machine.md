@@ -7,7 +7,7 @@
    Author: r00t-3xp10it (SSA RedTeam @2020)<br />
    Tested Under: Windows 10 - Build 18363<br />
    Required Dependencies: python (http.server)<br />
-   Optional Dependencies: curl|Start-BitsTransfer<br />
+   Optional Dependencies: curl|BitsTransfer<br />
    PS cmdlet Dev version: v1.5<br /><br />
 
 ## :octocat: Wiki Jump Links
