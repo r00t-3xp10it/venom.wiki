@@ -1,4 +1,4 @@
-![logo](https://user-images.githubusercontent.com/23490060/98838145-c44d4200-243b-11eb-8cb2-a63415c4a634.png)<br /><br />
+![banner](https://user-images.githubusercontent.com/23490060/101556777-80564a00-39b3-11eb-8229-d3e45d253c5e.png)<br /><br />
 
 ### :octocat: Description
    This WIKI describes some of the available **cmdline(s)** & **Scripts** that can be executed directly in our reverse tcp shell prompt<br />
