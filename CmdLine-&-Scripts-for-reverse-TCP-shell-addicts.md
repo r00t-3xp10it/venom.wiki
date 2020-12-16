@@ -622,13 +622,27 @@
 
 |Description|Privileges|Interpreter|
 |---|---|---|
+|List execution policy|🚶 UserLand|powerhell|
+
+    Get-ExecutionPolicy -List
+
+<br /><br />
+
+|Description|Privileges|Interpreter|
+|---|---|---|
 |Change execution policy for this session|🚶 UserLand|powershell|
 
     Set-ExecutionPolicy Bypass -Scope Process
 
 <br /><br />
 
-**[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/CmdLine-&-Scripts-for-reverse-TCP-shell-addicts#octocat-description)**<br />
+|Description|Privileges|Interpreter|
+|---|---|---|
+|Change execution policy (sillent)|🚶 UserLand|cmd or powerhell|
+
+    cmd /R echo Y | powershell Set-ExecutionPolicy Unrestricted -Scope CurrentUser
+
+**[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/CmdLine-&-Scripts-for-reverse-TCP-shell-addicts#octocat-description)**
 <br /><br />
 
 ### :octocat: Auxiliary-Modules
