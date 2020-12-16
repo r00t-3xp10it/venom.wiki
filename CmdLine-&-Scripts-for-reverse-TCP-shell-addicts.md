@@ -553,7 +553,7 @@
 |---|---|---|
 |List Host Folder Permissions|🚶 UserLand|cmd|
 
-    icacls "$Env:PROGRAMFILES"
+    icacls "%PROGRAMFILES%"
 
 <br /><br />
 
