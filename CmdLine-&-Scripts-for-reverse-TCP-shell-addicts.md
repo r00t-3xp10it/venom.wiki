@@ -103,6 +103,14 @@
 
     Get-MpComputerStatus
 
+<br /><br />
+
+|Description|Privileges|Interpreter|
+|---|---|---|
+|Enumerate protections|🚶 UserLand|powershell|
+
+    MpPreference
+
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/CmdLine-&-Scripts-for-reverse-TCP-shell-addicts#octocat-description)**<br />
 <br /><br />
 
