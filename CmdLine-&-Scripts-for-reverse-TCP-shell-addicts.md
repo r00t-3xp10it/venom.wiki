@@ -84,9 +84,17 @@
 
 |Description|Privileges|Interpreter|
 |---|---|---|
-|Stop remote process(s)|🚶 UserLand|cmd or powershell|
+|Stop remote process(s) by FileName|🚶 UserLand|cmd or powershell|
 
     cmd /c Taskkill /F /IM Python.exe
+
+<br /><br />
+
+|Description|Privileges|Interpreter|
+|---|---|---|
+|Stop remote process(s) by PID Number|🚶 UserLand|cmd or powershell|
+
+    cmd /c Taskkill /F /PID 1234
 
 <br /><br />
 
