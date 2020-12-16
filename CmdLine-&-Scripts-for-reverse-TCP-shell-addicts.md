@@ -2,7 +2,8 @@
 
 ### :octocat: Description
    This WIKI describes some of the available **cmdline(s)** & **Scripts** that can be executed directly in our reverse tcp shell prompt<br />
-   to help pentesters (red teams) in there enumeration tasks or to perform simple remote host shell functions (onelinners),
+   to help pentesters (red teams) in there enumeration tasks or to perform simple remote host shell functions (onelinners).<br />
+   Venom v1.0.17.7 release replaced the **`xterm`** terminal by **`gnome-terminal`** because xterm does not allow users to copy/paste.
 
 <br /><br />
 
