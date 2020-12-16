@@ -237,6 +237,22 @@
 
 <br /><br />
 
+|Description|Privileges|Interpreter|LolBin|
+|---|---|---|---|
+|List firewall rules|🚶 UserLand|powershell|null|
+
+    Get-NetFirewallRule -All
+
+<br /><br />
+
+|Description|Privileges|Interpreter|LolBin|
+|---|---|---|---|
+|Filter firewall ruleName|🚶 UserLand|powershell|null|
+
+    Get-NetFirewallRule|Where { $_.DisplayName -eq 'python.exe' }|Select-Object DisplayName,Description,Enabled,Profile,Direction,Action|Format-Table -AutoSize
+
+<br /><br />
+
 |Description|Privileges|Interpreter|
 |---|---|---|
 |List SMB shares|🚶 UserLand|powershell|
