@@ -69,8 +69,8 @@ If executed with administrator privileges then this cmdlet **add's one firewall 
 
 ** *Advantages Of using this script insted of executing: `python -m http.server LHOST LPORT` on reverse shell prompt* **<br />
 **1º** - This cmdlet uses **Social Engineering** technic to trick target user into installing python http.server (IF needed).<br />
-     And has written to be one venom amsi evasion (handler) auxiliary with the obvious advantages (hidden execution) And an<br />
-    abundance of many post-exploitation functions available such as keyloggers, capture desktop screenshots, etc...<br />
+     And has written to be one venom amsi evasion (handler) auxiliary with the obvious advantages (hidden execution)<br />
+     And an abundance of post-exploitation functions available such as keyloggers, capture desktop screenshots, etc...<br />
 
 **2º** - This script executes the python process (python -m http.server) **detach (background)** from the parent process<br />
      Contrary to execute the command directly from the reverse tcp shell prompt that the only way to kill the server process<br />
