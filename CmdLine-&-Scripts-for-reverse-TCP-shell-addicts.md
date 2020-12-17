@@ -651,6 +651,14 @@
 
     cmd /R echo Y | powershell Set-ExecutionPolicy Unrestricted -Scope CurrentUser
 
+<br /><br />
+
+|Description|Privileges|Interpreter|LolBin|
+|---|---|---|---|
+|List security updates installed|🚶 UserLand|cmd or powerhell|Wmic|
+
+    wmic qfe get Hotfixid,installedon,description,installedby
+
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/CmdLine-&-Scripts-for-reverse-TCP-shell-addicts#octocat-description)**
 <br /><br /><br />
 
