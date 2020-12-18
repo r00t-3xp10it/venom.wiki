@@ -108,7 +108,7 @@ If executed with administrator privileges then this cmdlet **add's one firewall 
 |-Keylogger|Capture remote host keystrokes ($Env:TMP\void.exe\|void.log)<br />**Capture remote host keystrokes:** .\webserver.ps1 -Keylogger Start<br />**Stop keylogger process and delete files:** .\webserver.ps1 -Keylogger Stop|string|False|
 |-EOP|Find missing software patchs for privilege escalation<br />This parameter can not be used together with other parameters<br />**Find missing software patchs:** .\webserver.ps1 -EOP True|string|False|
 
-![rastamouse](https://user-images.githubusercontent.com/23490060/102531616-7d85e400-409a-11eb-95c7-2cb28da938dd.jpg)<br />
+![rasta-mouse-EOP](https://user-images.githubusercontent.com/23490060/102644892-7f62ac80-4159-11eb-8ad2-83eb7a3318af.png)<br />
 
 <br />
 
