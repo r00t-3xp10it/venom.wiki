@@ -419,7 +419,7 @@
 
 |Description|Privileges|Interpreter|
 |---|---|---|
-|List last 10 security eventlogs|🚶 UserLand|powershell|
+|List last 10 security eventlogs|🔑 Administrator|powershell|
 
     Get-EventLog -LogName "Security" -newest 10
 
