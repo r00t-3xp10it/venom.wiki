@@ -535,6 +535,14 @@
 
 |Description|Privileges|Interpreter|
 |---|---|---|
+|List stored credentials|🚶 UserLand|cmd or powershell|
+
+    cmdkey /list
+
+<br /><br />
+
+|Description|Privileges|Interpreter|
+|---|---|---|
 |List Host Groups Available (SID)|🚶 UserLand|powershell|
 
     Get-LocalUser|Select-Object -Property Name,SID,Enabled,PasswordRequired,LastLogon|ft
