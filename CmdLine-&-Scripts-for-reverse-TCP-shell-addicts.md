@@ -543,6 +543,14 @@
 
 |Description|Privileges|Interpreter|
 |---|---|---|
+|Verify If You Are in Constrained Mode|🚶 UserLand|powershell|
+
+    $ExecutionContext.SessionState.LanguageMode
+
+<br /><br />
+
+|Description|Privileges|Interpreter|
+|---|---|---|
 |List Host Groups Available (SID)|🚶 UserLand|powershell|
 
     Get-LocalUser|Select-Object -Property Name,SID,Enabled,PasswordRequired,LastLogon|ft
