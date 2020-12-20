@@ -639,6 +639,14 @@
 
 |Description|Privileges|Interpreter|
 |---|---|---|
+|Clear PowerShell command logging|🚶 UserLand|powershell|
+
+    $CleanTracks = (Get-PSReadlineOption).HistorySavePath;echo "null" > $CleanTracks
+
+<br /><br />
+
+|Description|Privileges|Interpreter|
+|---|---|---|
 |List execution policy|🚶 UserLand|powerhell|
 
     Get-ExecutionPolicy -List
