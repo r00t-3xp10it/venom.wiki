@@ -691,6 +691,28 @@
 
     wmic qfe get Hotfixid,installedon,description,installedby
 
+<br /><br />
+
+|Description|Operative system|
+|---|---|
+|World Writable Folders|Default on Windows 10 1803|
+
+    C:\Windows\Tasks 
+    C:\Windows\Temp 
+    C:\windows\tracing
+    C:\Windows\Registration\CRMLog
+    C:\Windows\System32\FxsTmp
+    C:\Windows\System32\com\dmp
+    C:\Windows\System32\Microsoft\Crypto\RSA\MachineKeys
+    C:\Windows\System32\spool\PRINTERS
+    C:\Windows\System32\spool\SERVERS
+    C:\Windows\System32\spool\drivers\color
+    C:\Windows\System32\Tasks\Microsoft\Windows\SyncCenter
+    C:\Windows\SysWOW64\FxsTmp
+    C:\Windows\SysWOW64\com\dmp
+    C:\Windows\SysWOW64\Tasks\Microsoft\Windows\SyncCenter
+    C:\Windows\SysWOW64\Tasks\Microsoft\Windows\PLA\System
+
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/CmdLine-&-Scripts-for-reverse-TCP-shell-addicts#octocat-description)**
 <br /><br /><br />
 
