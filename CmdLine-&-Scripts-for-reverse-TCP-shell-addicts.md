@@ -593,7 +593,7 @@
 |---|---|---|
 |List Host Unquoted Service Paths.|🚶 UserLand|powershell|
 
-    gwmi -class Win32_Service -Property Name, DisplayName, PathName, StartMode|Where {$_.StartMode -eq "Auto" -and $_.PathName -notlike "C:\Windows\*" -and $_.PathName -notlike '"*"'}|Select PathName,DisplayName,Name
+    gwmi -class Win32_Service -Property Name,DisplayName,PathName,StartMode|Where {$_.StartMode -eq "Auto" -and $_.PathName -NotLike "C:\Windows\*" -and $_.PathName -NotMatch '"*"'}|Select PathName,Name
 
 <br /><br />
 
