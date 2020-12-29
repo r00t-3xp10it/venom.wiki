@@ -70,7 +70,7 @@ Most computer systems are designed for use with multiple user accounts, each of 
 
 |Function|Argument|Privileges|Description|Supported|
 |---|---|---|---|---|
-|Get-Paths|ACL|🚶 UserLand|Recursive search for folders with Everyone:(F) permissions|Windows ( vista \| 7 \| 8 \| 8.1 \| 10 )|
+|Get-Paths|ACL|🚶 UserLand|Search for folders with Everyone:(F) permissions|Windows ( vista \| 7 \| 8 \| 8.1 \| 10 )|
 
 ![oki](https://user-images.githubusercontent.com/23490060/103298009-64adf480-49f1-11eb-85af-6ca53e79d44f.png)<br /><br />
 
