@@ -74,6 +74,13 @@ Most computer systems are designed for use with multiple user accounts, each of 
 
 ![oki](https://user-images.githubusercontent.com/23490060/103298009-64adf480-49f1-11eb-85af-6ca53e79d44f.png)<br /><br />
 
+|Function|Argument|Privileges|Description|Supported|
+|---|---|---|---|---|
+|Find-AllVulns|$null|🚶 UserLand|Scan pre-defined CVE's (EoP) using Sherlock `$dATAbASE|Windows (vista\|7\|8\|8.1\|10)|
+
+![oki3](https://user-images.githubusercontent.com/23490060/103300167-2a932180-49f6-11eb-8611-5e871129772c.png)<br /><br />
+
+
 
 ![rasta-mouse-EOP](https://user-images.githubusercontent.com/23490060/102644892-7f62ac80-4159-11eb-8ad2-83eb7a3318af.png)<br />
 
