@@ -57,7 +57,8 @@ Most computer systems are designed for use with multiple user accounts, each of 
 |---|---|---|---|---|
 |Get-HotFixs|$null|🚶 UserLand|Find missing KB (HotFix) security packages|Windows ( vista \| 7 \| 8 \| 8.1 \| 10 )|
 
-![oki1](https://user-images.githubusercontent.com/23490060/103299743-23b7df00-49f5-11eb-8e34-798b7e2edfd9.png)<br /><br />
+![oki1](https://user-images.githubusercontent.com/23490060/103299743-23b7df00-49f5-11eb-8e34-798b7e2edfd9.png)<br />
+![kb](https://user-images.githubusercontent.com/23490060/103318643-fedc5f80-4a26-11eb-8ae5-dd38c3a6a300.png)<br /><br />
 
 |Function|Argument|Privileges|Description|Supported|
 |---|---|---|---|---|
