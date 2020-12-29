@@ -21,11 +21,10 @@ Most computer systems are designed for use with multiple user accounts, each of 
 
 ## :octocat: Wiki Jump Links
 **[1] - [Cmdlet Description](https://github.com/r00t-3xp10it/venom/wiki/Find-missing-software-patchs-for-privilege-escalation-(windows).#octocat-cmdlet-description)**<br />
-**[2] - [Cmdlet Parameters](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine#octocat-cmdlet-parameters)**<br />
-**[3] - [Remarks|Final Notes](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine#octocat-remarksfinal-notes)**<br />
-**[4] - [Download Cmdlet](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine#octocat-download-cmdlet)**<br />
-**[5] - [Get-Help Cmdlet](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine#octocat-download-cmdlet)**<br />
-**[6] - [Report Issues](https://github.com/r00t-3xp10it/venom/issues)**<br /><br />
+**[2] - [Cmdlet Parameters](https://github.com/r00t-3xp10it/venom/wiki/Find-missing-software-patchs-for-privilege-escalation-(windows).#octocat-cmdlet-parameters)**<br />
+**[3] - [Download Cmdlet](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine#octocat-download-cmdlet)**<br />
+**[4] - [Get-Help Cmdlet](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine#octocat-download-cmdlet)**<br />
+**[5] - [Report Issues](https://github.com/r00t-3xp10it/venom/issues)**<br /><br />
 
 <br /><br />
 
