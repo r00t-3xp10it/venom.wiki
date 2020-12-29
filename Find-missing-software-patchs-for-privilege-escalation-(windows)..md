@@ -50,7 +50,7 @@ Most computer systems are designed for use with multiple user accounts, each of 
 
 ![oki3](https://user-images.githubusercontent.com/23490060/103300167-2a932180-49f6-11eb-8611-5e871129772c.png)<br /><br />
 
-**[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine#octocat-synopsis)**<br />
+**[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/Find-missing-software-patchs-for-privilege-escalation-(windows).#octocat-synopsis)**<br />
 
 <br /><br />
 
@@ -79,10 +79,9 @@ Most computer systems are designed for use with multiple user accounts, each of 
 |Find-AllVulns|$null|🚶 UserLand|Scan's for CVE's (EoP) using Sherlock $dATAbASE|W (vista\|7\|8\|8.1\|10)|
 
 ![oki3](https://user-images.githubusercontent.com/23490060/103300167-2a932180-49f6-11eb-8611-5e871129772c.png)<br /><br />
+![rasta-mouse-EOP](https://user-images.githubusercontent.com/23490060/102644892-7f62ac80-4159-11eb-8ad2-83eb7a3318af.png)<br /><br />
 
-
-
-![rasta-mouse-EOP](https://user-images.githubusercontent.com/23490060/102644892-7f62ac80-4159-11eb-8ad2-83eb7a3318af.png)<br />
+**[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/Find-missing-software-patchs-for-privilege-escalation-(windows).#octocat-synopsis)**<br />
 
 <br /><br />
 
@@ -100,7 +99,7 @@ Wget Download|[Manual download](https://github.com/r00t-3xp10it/venom/blob/maste
 
 <br />
 
-**[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine#octocat-synopsis)**<br />
+**[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/Find-missing-software-patchs-for-privilege-escalation-(windows).#octocat-synopsis)**<br />
 
 <br />
 
