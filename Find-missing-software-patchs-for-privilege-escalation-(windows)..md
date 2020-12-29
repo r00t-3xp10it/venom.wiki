@@ -60,7 +60,8 @@ Most computer systems are designed for use with multiple user accounts, each of 
 
 |Function|Argument|Description|
 |---|---|---|
-|Get-HotFixs|$null|Find Unquoted service vulnerable paths (EoP)|
+|Get-HotFixs|$null|Find missing KB Id security packages|
+
 ![oki1](https://user-images.githubusercontent.com/23490060/103299743-23b7df00-49f5-11eb-8e34-798b7e2edfd9.png)<br />
 
 ![rasta-mouse-EOP](https://user-images.githubusercontent.com/23490060/102644892-7f62ac80-4159-11eb-8ad2-83eb7a3318af.png)<br />
