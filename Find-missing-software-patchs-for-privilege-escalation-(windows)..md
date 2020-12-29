@@ -4,7 +4,7 @@
 
 ## :octocat: SYNOPSIS
 
-**'Find missing software patchs for privilege escalation (windows)'.**
+<b><i>'Find missing software patchs for privilege escalation (windows)'.</i></b>
 
    Author: @_RastaMouse (Deprecated)<br />
    Update: @r00t-3xp10it (v1.3)<br />
@@ -28,7 +28,7 @@
 ## :octocat: Cmdlet Description
 
    CmdLet to find missing software patchs (or vulnerabilitys) for privilege escalation on windows (vista|7|8|8.1|10).<br />
-   This CmdLet continues [@rasta-mouse](https://github.com/rasta-mouse) (Deprecated) Module with new 2020 CVE entrys and a new function to find missing security KB patches by comparing the list of installed patches againts Sherlock KB List entrys ($dATAbASE). This Cmdlet also Searchs for 'Unquoted service paths' (EoP vulnerability) and recursive search for folders with Everyone:(F) permissions.<br /><b><i>The follow 3 steps describes how to use Sherlock post-auxiliary script on venom reverse tcp shells</i></b><br /><br />
+   This CmdLet continues [@rasta-mouse](https://github.com/rasta-mouse) (Deprecated) Module with new 2020 CVE entrys and a new function to find missing security KB patches by comparing the list of installed patches againts Sherlock KB List entrys ($dATAbASE). This Cmdlet also Searchs for 'Unquoted service paths' (EoP vulnerability) and recursive search for folders with Everyone:(F) permissions.<br /><b><i>The follow 3 steps describes how to use Sherlock post-auxiliary PS script on venom reverse tcp shells</i></b><br /><br />
 
    1º - Place this cmdlet in attacker machine [apache2](https://httpd.apache.org/) webroot (bash prompt)<br />
 
