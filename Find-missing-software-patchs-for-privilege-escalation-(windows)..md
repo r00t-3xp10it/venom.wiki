@@ -29,8 +29,6 @@ Most computer systems are designed for use with multiple user accounts, each of 
 **[5] - [Get-Help Cmdlet](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine#octocat-download-cmdlet)**<br />
 **[6] - [Report Issues](https://github.com/r00t-3xp10it/venom/issues)**<br /><br />
 
----
-
 <br /><br />
 
 ## :octocat: Cmdlet Description
