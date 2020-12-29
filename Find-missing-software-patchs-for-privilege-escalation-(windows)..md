@@ -1,14 +1,14 @@
-![SEnum](https://user-images.githubusercontent.com/23490060/98781772-d359d300-23ee-11eb-8b91-06f141baa773.png)<br /><br />
+![oki](https://user-images.githubusercontent.com/23490060/103298009-64adf480-49f1-11eb-85af-6ca53e79d44f.png)<br /><br />
 
 ## :octocat: SYNOPSIS
 
-**'cmdlet to read/browse/download files from compromised target machine (windows)'.**
+**'Find missing software patchs for privilege escalation (windows)'.**
 
    Author: r00t-3xp10it (SSA RedTeam @2020)<br />
    Tested Under: Windows 10 - Build 18363<br />
-   Required Dependencies: python (http.server)<br />
-   Optional Dependencies: curl|BitsTransfer<br />
-   PS cmdlet Dev version: v1.17<br /><br />
+   Required Dependencies: none<br />
+   Optional Dependencies: none<br />
+   PS cmdlet Dev version: v1.3<br /><br />
 
 ## :octocat: Wiki Jump Links
 **[1] - [The Reason Why](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine#octocat-the-reason-why)**<br />
