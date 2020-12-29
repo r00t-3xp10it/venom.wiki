@@ -11,7 +11,13 @@
    Tested Under: <i>Windows 10 (18363) x64 bits</i><br />
    Required Dependencies: <i>none</i><br />
    Optional Dependencies: <i>none</i><br />
-   PS cmdlet Dev version: <i>v1.3</i><br /><br />
+   PS cmdlet Dev version: <i>v1.3</i><br />
+
+<b><i>What Is Privilege Escalation and Why Is It Important?</i></b><br />
+Privilege escalation happens when a malicious user exploits a bug, design flaw, or configuration error in an application or operating system to gain elevated access to resources that should normally be unavailable to that user. The attacker can then use the newly gained privileges to steal confidential data, run administrative commands or deploy malware – and potentially do serious damage to your operating system, server applications, organization, and reputation
+
+
+<br />
 
 ## :octocat: Wiki Jump Links
 **[1] - [Cmdlet Description](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine#octocat-cmdlet-description)**<br />
