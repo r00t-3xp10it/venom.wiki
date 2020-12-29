@@ -6,12 +6,12 @@
 
 <b><i>'Find missing software patchs (or vulnerabilitys) for privilege escalation on windows (vista|7|8|8.1|10)'</i></b>
 
-   Author                 : @_RastaMouse (Deprecated)<br />
-   CmdLet                 : @r00t-3xp10it (v1.3)<br />
-   Tested Under           : Windows 10 (18363) x64 bits<br />
-   Required Dependencies  : none<br />
-   Optional Dependencies  : none<br />
-   PS cmdlet Dev version  : v1.3<br /><br />
+   Author: <b><i>@_RastaMouse (Deprecated)</i></b><br />
+   CmdLet: <b><i>@r00t-3xp10it (v1.3)</i></b><br />
+   Tested Under: <b><i>Windows 10 (18363) x64 bits</i></b><br />
+   Required Dependencies: <b><i>none</i></b><br />
+   Optional Dependencies: <b><i>none</i></b><br />
+   PS cmdlet Dev version: <b><i>v1.3</i></b><br /><br />
 
 ## :octocat: Wiki Jump Links
 **[1] - [Cmdlet Description](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine#octocat-cmdlet-description)**<br />
