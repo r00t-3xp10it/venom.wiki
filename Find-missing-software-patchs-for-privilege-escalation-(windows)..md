@@ -4,7 +4,7 @@
 
 ## :octocat: SYNOPSIS
 
-<b><i>'Find missing software patchs for privilege escalation (windows)'.</i></b>
+<b><i>'Find missing software patchs (or vulnerabilitys) for privilege escalation on windows (vista|7|8|8.1|10)'.</i></b>
 
    Author: @_RastaMouse (Deprecated)<br />
    Update: @r00t-3xp10it (v1.3)<br />
