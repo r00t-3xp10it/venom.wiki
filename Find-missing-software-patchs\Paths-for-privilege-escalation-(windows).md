@@ -64,6 +64,7 @@ Most computer systems are designed for use with multiple user accounts, each of 
 |---|---|---|---|---|
 |Get-Paths|$null|🚶 UserLand|Find Unquoted service vuln paths (EoP)|Windows ( vista \| 7 \| 8 \| 8.1 \| 10 )|
 
+![kb2](https://user-images.githubusercontent.com/23490060/103318865-993ca300-4a27-11eb-8459-5b123a5deb01.png)<br />
 ![oki2](https://user-images.githubusercontent.com/23490060/103299968-b22c6080-49f5-11eb-975b-fcdd58e67252.png)<br /><br />
 
 |Function|Argument|Privileges|Description|Supported|
