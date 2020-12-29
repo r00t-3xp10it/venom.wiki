@@ -1,5 +1,4 @@
-![oki1](https://user-images.githubusercontent.com/23490060/103299743-23b7df00-49f5-11eb-8e34-798b7e2edfd9.png)<br />
-![oki](https://user-images.githubusercontent.com/23490060/103298009-64adf480-49f1-11eb-85af-6ca53e79d44f.png)<br /><br />
+![oki1](https://user-images.githubusercontent.com/23490060/103299743-23b7df00-49f5-11eb-8e34-798b7e2edfd9.png)<br /><br />
 
 ## :octocat: SYNOPSIS
 
@@ -67,8 +66,13 @@ Most computer systems are designed for use with multiple user accounts, each of 
 |---|---|---|---|---|
 |Get-Paths|$null|🚶 UserLand|Find Unquoted service vuln paths (EoP)|Windows ( vista \| 7 \| 8 \| 8.1 \| 10 )|
 
-
 ![oki2](https://user-images.githubusercontent.com/23490060/103299968-b22c6080-49f5-11eb-975b-fcdd58e67252.png)<br /><br />
+
+|Function|Argument|Privileges|Description|Supported|
+|---|---|---|---|---|
+|Get-Paths|ACL|🚶 UserLand|Recursive search for folders with Everyone:(F) permissions|Windows ( vista \| 7 \| 8 \| 8.1 \| 10 )|
+
+![oki](https://user-images.githubusercontent.com/23490060/103298009-64adf480-49f1-11eb-85af-6ca53e79d44f.png)<br /><br />
 
 
 ![rasta-mouse-EOP](https://user-images.githubusercontent.com/23490060/102644892-7f62ac80-4159-11eb-8ad2-83eb7a3318af.png)<br />
