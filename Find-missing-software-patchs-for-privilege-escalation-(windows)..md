@@ -4,7 +4,7 @@
 
 ## :octocat: SYNOPSIS
 
-<b><i>'Find missing software patchs (or vulnerabilitys) for privilege escalation on windows (vista|7|8|8.1|10)'</i></b><br /><br />
+<b><i>'Find missing software patchs (or vulnerabilitys) for privilege escalation on windows ( vista | 7 | 8 | 8.1 | 10 )'</i></b><br /><br />
 
    Author: <i>@_RastaMouse (Deprecated)</i><br />
    CmdLet: <i>@r00t-3xp10it (v1.3)</i><br />
@@ -13,7 +13,7 @@
    Optional Dependencies: <i>none</i><br />
    PS cmdlet Dev version: <i>v1.3</i><br /><br />
 
-<b><i>**What Is Privilege Escalation and Why Is It Important?**</i></b><br />
+<b><i>What Is Privilege Escalation and Why Is It Important?</i></b><br />
 Privilege escalation is the act of exploiting a bug, design flaw or configuration oversight in an operating system or software application to gain elevated access to resources that are normally protected from an application or user. The result is that an application with more privileges than intended by the application developer or system admin can perform unauthorized actions.<br />
 
 Most computer systems are designed for use with multiple user accounts, each of which has abilities known as privileges. Common privileges include viewing and editing files, or modifying system files. Privilege escalation means a user receives privileges they are not entitled to. These privileges can be used to delete files, view private information, or install unwanted programs such as viruses. It usually occurs when a system has a bug that allows security to be bypassed or, alternatively, has flawed design assumptions about how it will be used.
