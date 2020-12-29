@@ -20,10 +20,10 @@ Most computer systems are designed for use with multiple user accounts, each of 
 <br />
 
 ## :octocat: Wiki Jump Links
-**[1] - [Cmdlet Description](https://github.com/r00t-3xp10it/venom/wiki/Find-missing-software-patchs-for-privilege-escalation-(windows)#octocat-cmdlet-description)**<br />
-**[2] - [Cmdlet Parameters](https://github.com/r00t-3xp10it/venom/wiki/Find-missing-software-patchs-for-privilege-escalation-(windows)#octocat-cmdlet-parameters)**<br />
-**[3] - [Download Cmdlet](https://github.com/r00t-3xp10it/venom/wiki/Find-missing-software-patchs-for-privilege-escalation-(windows)#octocat-download-cmdlet)**<br />
-**[4] - [Get-Help Cmdlet](https://github.com/r00t-3xp10it/venom/wiki/Find-missing-software-patchs-for-privilege-escalation-(windows)#octocat-get-help-cmdlet)**<br />
+**[1] - [Cmdlet Description](https://github.com/r00t-3xp10it/venom/wiki/Find-missing-software-patchs%5CPaths-for-privilege-escalation-(windows)#octocat-cmdlet-description)**<br />
+**[2] - [Cmdlet Parameters](https://github.com/r00t-3xp10it/venom/wiki/Find-missing-software-patchs%5CPaths-for-privilege-escalation-(windows)#octocat-cmdlet-parameters)**<br />
+**[3] - [Download Cmdlet](https://github.com/r00t-3xp10it/venom/wiki/Find-missing-software-patchs%5CPaths-for-privilege-escalation-(windows)#octocat-download-cmdlet)**<br />
+**[4] - [Get-Help Cmdlet](https://github.com/r00t-3xp10it/venom/wiki/Find-missing-software-patchs%5CPaths-for-privilege-escalation-(windows)#octocat-get-help-cmdlet)**<br />
 **[5] - [Report Issues](https://github.com/r00t-3xp10it/venom/issues)**<br /><br />
 
 <br /><br />
@@ -49,7 +49,7 @@ Most computer systems are designed for use with multiple user accounts, each of 
 
 ![oki3](https://user-images.githubusercontent.com/23490060/103300167-2a932180-49f6-11eb-8611-5e871129772c.png)<br /><br />
 
-**[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/Find-missing-software-patchs-for-privilege-escalation-(windows)#octocat-synopsis)**<br />
+**[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/Find-missing-software-patchs%5CPaths-for-privilege-escalation-(windows)#octocat-synopsis)**<br />
 
 <br /><br />
 
@@ -80,7 +80,7 @@ Most computer systems are designed for use with multiple user accounts, each of 
 ![oki3](https://user-images.githubusercontent.com/23490060/103300167-2a932180-49f6-11eb-8611-5e871129772c.png)<br /><br />
 ![rasta-mouse-EOP](https://user-images.githubusercontent.com/23490060/102644892-7f62ac80-4159-11eb-8ad2-83eb7a3318af.png)<br /><br />
 
-**[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/Find-missing-software-patchs-for-privilege-escalation-(windows)#octocat-synopsis)**<br />
+**[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/Find-missing-software-patchs%5CPaths-for-privilege-escalation-(windows)#octocat-synopsis)**<br />
 
 <br /><br />
 
@@ -98,7 +98,7 @@ Wget Download|[Manual download](https://github.com/r00t-3xp10it/venom/blob/maste
 
 <br />
 
-**[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/Find-missing-software-patchs-for-privilege-escalation-(windows)#octocat-synopsis)**<br />
+**[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/Find-missing-software-patchs%5CPaths-for-privilege-escalation-(windows)#octocat-synopsis)**<br />
 
 <br />
 
