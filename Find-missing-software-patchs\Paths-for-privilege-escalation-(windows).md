@@ -7,7 +7,7 @@
    Author: <i>@_RastaMouse (Deprecated)</i><br />
    CmdLet: <i>@r00t-3xp10it (v1.3)</i><br />
    Tested Under: <i>Windows 10 (18363) x64 bits</i><br />
-   ____________: <i>Windows 7 x64 bits</i><br />
+   _______________: <i>Windows 7 x64 bits</i><br />
    Required Dependencies: <i>none</i><br />
    Optional Dependencies: <i>none</i><br />
    PS cmdlet Dev version: <i>v1.3</i><br /><br />
