@@ -6,8 +6,9 @@
 
 **'Find missing software patchs for privilege escalation (windows)'.**
 
-   Author: r00t-3xp10it (SSA RedTeam @2020)<br />
-   Tested Under: Windows 10 - Build 18363<br />
+   Author: @_RastaMouse (Deprecated)<br />
+   Update: @r00t-3xp10it (v1.3)<br />
+   Tested Under: Windows 10 (18363) x64 bits<br />
    Required Dependencies: none<br />
    Optional Dependencies: none<br />
    PS cmdlet Dev version: v1.3<br /><br />
