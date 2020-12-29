@@ -86,9 +86,9 @@ Most computer systems are designed for use with multiple user accounts, each of 
 
 ## :octocat: Download Cmdlet
 
-Wget Download|[Manual download](https://github.com/r00t-3xp10it/venom/blob/master/aux/Sherlock.ps1)
+Wget Download|[Manual download](https://github.com/r00t-3xp10it/venom/blob/master/aux/sherlock.ps1)
 
-    wget https://raw.githubusercontent.com/r00t-3xp10it/venom/master/aux/Sherlock.ps1
+    wget https://raw.githubusercontent.com/r00t-3xp10it/venom/master/aux/sherlock.ps1
 
 ## :octocat: Get-Help Cmdlet
 
