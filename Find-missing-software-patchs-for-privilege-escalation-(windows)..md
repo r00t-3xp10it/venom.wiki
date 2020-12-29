@@ -26,7 +26,8 @@
 
 ## :octocat: Cmdlet Description
 
-   This cmdlet has written to assist [venom](https://github.com/r00t-3xp10it/venom) amsi evasion reverse tcp shell's (agents) with the ability to download files from target machine. It uses social engineering to trick target user into install Python-3.9.0.exe as a python security update (if the target user does not have python installed). This cmdlet uses curl|Start-BitsTransfer native binary [(LolBins)](https://lolbas-project.github.io/#) to download the python windows installer from www.python.org - The follow 4 steps describes how to use [webserver.ps1](https://github.com/r00t-3xp10it/venom/blob/master/aux/webserver.ps1) on venom reverse tcp shell's<br />
+   CmdLet to find missing software patchs for privilege escalation (windows).<br />
+   This CmdLet continues @_RastaMouse (Deprecated) Module with new 2020 CVE entrys and a new function to find missing security KB patches by comparing the list of installed patches againts Sherlock KB List entrys ($dATAbASE). This Cmdlet also Searchs for 'Unquoted service paths' (EoP vulnerability) and recursive search for folders with Everyone:(F) permissions in **`$Env:PROGRAMFILES`** and **`${Env:PROGRAMFILES(x86)}`**<br />
 
    1º - Place this cmdlet in attacker machine [apache2](https://httpd.apache.org/) webroot (bash prompt)<br />
 
