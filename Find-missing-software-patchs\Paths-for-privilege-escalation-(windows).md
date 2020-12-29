@@ -58,26 +58,32 @@ Most computer systems are designed for use with multiple user accounts, each of 
 |Get-HotFixs|$null|🚶 UserLand|Find missing KB (HotFix) security packages|Windows ( vista \| 7 \| 8 \| 8.1 \| 10 )|
 
 ![kb](https://user-images.githubusercontent.com/23490060/103318643-fedc5f80-4a26-11eb-8ae5-dd38c3a6a300.png)<br />
-![oki1](https://user-images.githubusercontent.com/23490060/103299743-23b7df00-49f5-11eb-8e34-798b7e2edfd9.png)<br /><br />
+![oki1](https://user-images.githubusercontent.com/23490060/103299743-23b7df00-49f5-11eb-8e34-798b7e2edfd9.png)<br />
+[**Exploitation:**](https://NOT-SET-YET)<br /><br />
 
 |Function|Argument|Privileges|Description|Supported|
 |---|---|---|---|---|
 |Get-Paths|$null|🚶 UserLand|Find Unquoted service vuln paths (EoP)|Windows ( vista \| 7 \| 8 \| 8.1 \| 10 )|
 
 ![kb2](https://user-images.githubusercontent.com/23490060/103318865-993ca300-4a27-11eb-8459-5b123a5deb01.png)<br />
-![oki2](https://user-images.githubusercontent.com/23490060/103299968-b22c6080-49f5-11eb-975b-fcdd58e67252.png)<br /><br />
+![oki2](https://user-images.githubusercontent.com/23490060/103299968-b22c6080-49f5-11eb-975b-fcdd58e67252.png)<br />
+[**Exploitation:**](https://NOT-SET-YET)<br /><br />
 
 |Function|Argument|Privileges|Description|Supported|
 |---|---|---|---|---|
 |Get-Paths|ACL|🚶 UserLand|Search for folders with Everyone:(F) permissions|Windows (vista\|7\|8\|8.1\|10)|
 
-![oki](https://user-images.githubusercontent.com/23490060/103298009-64adf480-49f1-11eb-85af-6ca53e79d44f.png)<br /><br />
+![oki](https://user-images.githubusercontent.com/23490060/103298009-64adf480-49f1-11eb-85af-6ca53e79d44f.png)<br />
+[**Exploitation:**](https://NOT-SET-YET)<br /><br />
 
 |Function|Argument|Privileges|Description|Supported|
 |---|---|---|---|---|
 |Find-AllVulns|$null|🚶 UserLand|Scan's for CVE's (EoP) using Sherlock $dATAbASE|W (vista\|7\|8\|8.1\|10)|
 
-![oki3](https://user-images.githubusercontent.com/23490060/103300167-2a932180-49f6-11eb-8611-5e871129772c.png)<br /><br />
+![oki3](https://user-images.githubusercontent.com/23490060/103300167-2a932180-49f6-11eb-8611-5e871129772c.png)<br />
+[**Exploitation:**](https://NOT-SET-YET)<br /><br />
+
+
 ![rasta-mouse-EOP](https://user-images.githubusercontent.com/23490060/102644892-7f62ac80-4159-11eb-8ad2-83eb7a3318af.png)<br />
 
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/Find-missing-software-patchs%5CPaths-for-privilege-escalation-(windows)#octocat-synopsis)**<br />
