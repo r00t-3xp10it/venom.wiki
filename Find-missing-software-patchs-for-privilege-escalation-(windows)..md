@@ -58,9 +58,9 @@ Most computer systems are designed for use with multiple user accounts, each of 
 
 ## :octocat: Cmdlet Parameters
 
-|Function|Argument|Description|
-|---|---|---|
-|Get-HotFixs|$null|Find missing KB Id security packages|
+|Function|Argument|Privileges|Description|
+|---|---|---|---|
+|Get-HotFixs|$null|🚶 UserLand|Find missing KB Id security packages|
 
 ![oki1](https://user-images.githubusercontent.com/23490060/103299743-23b7df00-49f5-11eb-8e34-798b7e2edfd9.png)<br />
 
