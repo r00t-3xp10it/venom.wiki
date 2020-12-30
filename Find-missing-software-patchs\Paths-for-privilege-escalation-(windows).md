@@ -133,15 +133,15 @@ Find folders with Everyone:(F) permissions
 
     Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-Paths ACL
 
-Find folders with Everyone:(ReadAndExecute) permissions
-SYNTAX : Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-Paths ACL **<FileSystemRights>**
+Find folders with Everyone:(ReadAndExecute) permissions<br />
+<i>SYNTAX : Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-Paths ACL **\<FileSystemRights\>**</i>
 
-    EXAMPLE: Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-Paths ACL ReadAndExecute
+    Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-Paths ACL ReadAndExecute
 
 Find folders with BUILTIN\Users:(FullControl) permissions
+<i>SYNTAX : Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-Paths ACL **\<FileSystemRights\>** **\<IdentityReference\>**</i>
 
-    SYNTAX : Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-Paths ACL <FileSystemRights> <IdentityReference>
-    EXAMPLE: Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-Paths ACL FullControl BUILTIN\\Users
+    Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-Paths ACL FullControl BUILTIN\\Users
 
 Scan's for CVE's (EoP) using Sherlock $dATAbASE
 
