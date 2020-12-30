@@ -94,30 +94,6 @@ Most computer systems are designed for use with multiple user accounts, each of 
 ![todo6](https://user-images.githubusercontent.com/23490060/103364453-bf108900-4ab5-11eb-820d-3ac9650bf7eb.png)<br />
 ![oki3](https://user-images.githubusercontent.com/23490060/103300167-2a932180-49f6-11eb-8611-5e871129772c.png)<br />
 
-Sherlock <b><i>v1.3</i></b> (Find-AllVulns) Currently looks for
-
-    MS10-015
-    MS10-092
-    MS13-053
-    MS13-081
-    MS14-058
-    MS15-051
-    MS15-078
-    MS16-016
-    MS16-032
-    MS16-034
-    MS16-135
-    CVE-2017-7199
-    CVE-2019-1215
-    CVE-2019-1458
-    CVE-2020-0624
-    CVE-2020-0642
-    CVE-2020-1054
-    CVE-2020-5752
-    CVE-2020-13162
-    CVE-2020-17382
-
-
 <br /><br />
 
 ## :octocat: Basic Usage
