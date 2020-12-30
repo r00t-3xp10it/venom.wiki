@@ -125,23 +125,33 @@ Find missing KB (HotFix) patches
 
     Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-HotFixs
 
+<br />
+
 Find Unquoted service vuln paths
 
     Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-Paths
 
+<br />
+
 Find folders with Everyone:(F) permissions
 
     Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-Paths ACL
+
+<br />
 
 Find folders with Everyone:(ReadAndExecute) permissions<br />
 <i>SYNTAX : Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-Paths ACL **\<FileSystemRights\>**</i>
 
     Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-Paths ACL ReadAndExecute
 
-Find folders with BUILTIN\Users:(FullControl) permissions
+<br />
+
+Find folders with BUILTIN\Users:(FullControl) permissions<br />
 <i>SYNTAX : Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-Paths ACL **\<FileSystemRights\>** **\<IdentityReference\>**</i>
 
     Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-Paths ACL FullControl BUILTIN\\Users
+
+<br />
 
 Scan's for CVE's (EoP) using Sherlock $dATAbASE
 
