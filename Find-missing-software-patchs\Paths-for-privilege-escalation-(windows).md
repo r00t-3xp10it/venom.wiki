@@ -94,6 +94,39 @@ Most computer systems are designed for use with multiple user accounts, each of 
 [**Exploitation:**](https://NOT-SET-YET)<br /><br />
 
 
+
+
+Currently looks for:
+
+    MS10-015
+    MS10-092
+    MS13-053
+    MS13-081
+    MS14-058
+    MS15-051
+    MS15-078
+    MS16-016
+    MS16-032
+    MS16-034
+    MS16-135
+    CVE-2017-7199
+    CVE-2019-1215
+    CVE-2019-1458
+    CVE-2020-0624
+    CVE-2020-0642
+    CVE-2020-1054
+    CVE-2020-5752
+    CVE-2020-13162
+    CVE-2020-17382
+
+Basic Usage:
+
+    import-Module $Env:TMP\Sherlock.ps1 -Force;Get-HotFixs
+
+<br /><br />
+
+
+
 ![rasta-mouse-EOP](https://user-images.githubusercontent.com/23490060/102644892-7f62ac80-4159-11eb-8ad2-83eb7a3318af.png)<br />
 
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/Find-missing-software-patchs%5CPaths-for-privilege-escalation-(windows)#octocat-synopsis)**<br />
