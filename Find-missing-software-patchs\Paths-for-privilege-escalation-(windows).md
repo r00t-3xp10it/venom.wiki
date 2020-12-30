@@ -23,9 +23,10 @@ Most computer systems are designed for use with multiple user accounts, each of 
 ## :octocat: Wiki Jump Links
 **[1] - [Cmdlet Description](https://github.com/r00t-3xp10it/venom/wiki/Find-missing-software-patchs%5CPaths-for-privilege-escalation-(windows)#octocat-cmdlet-description)**<br />
 **[2] - [Cmdlet Parameters](https://github.com/r00t-3xp10it/venom/wiki/Find-missing-software-patchs%5CPaths-for-privilege-escalation-(windows)#octocat-cmdlet-parameters)**<br />
-**[3] - [Download Cmdlet](https://github.com/r00t-3xp10it/venom/wiki/Find-missing-software-patchs%5CPaths-for-privilege-escalation-(windows)#octocat-download-cmdlet)**<br />
-**[4] - [Get-Help Cmdlet](https://github.com/r00t-3xp10it/venom/wiki/Find-missing-software-patchs%5CPaths-for-privilege-escalation-(windows)#octocat-get-help-cmdlet)**<br />
-**[5] - [Report Issues](https://github.com/r00t-3xp10it/venom/issues)**<br /><br />
+**[3] - [CmdLet Basic Usage](https://github.com/r00t-3xp10it/venom/wiki/Find-missing-software-patchs%5CPaths-for-privilege-escalation-(windows)#octocat-basic-usage)**<br />
+**[4] - [Download Cmdlet](https://github.com/r00t-3xp10it/venom/wiki/Find-missing-software-patchs%5CPaths-for-privilege-escalation-(windows)#octocat-download-cmdlet)**<br />
+**[5] - [Get-Help Cmdlet](https://github.com/r00t-3xp10it/venom/wiki/Find-missing-software-patchs%5CPaths-for-privilege-escalation-(windows)#octocat-get-help-cmdlet)**<br />
+**[6] - [Report Issues](https://github.com/r00t-3xp10it/venom/issues)**<br /><br />
 
 <br /><br />
 
