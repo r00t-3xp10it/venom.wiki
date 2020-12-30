@@ -65,7 +65,7 @@ Most computer systems are designed for use with multiple user accounts, each of 
 
 |Function|Argument|Privileges|Description|Supported|
 |---|---|---|---|---|
-|Get-Rotten|$null|🚶 UserLand|Find <b><i>Rotten Potato</i></b> vulnerable settings (EoP)|Windows ( vista \| 7 \| 8 \| 8.1 \| 10 )|
+|Get-Rotten|$null|🚶 UserLand|Find <b><i>Rotten Potato</i></b> vuln settings (EoP)|Windows ( vista \| 7 \| 8 \| 8.1 \| 10 )|
 
 ![fs1](https://user-images.githubusercontent.com/23490060/103370915-00109980-4ac6-11eb-9b2d-155b03dfe5d5.png)<br />
 ![fs](https://user-images.githubusercontent.com/23490060/103370898-f6873180-4ac5-11eb-96ea-b6845d51e7ec.png)<br />
