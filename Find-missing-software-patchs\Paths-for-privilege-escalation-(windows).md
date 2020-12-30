@@ -83,7 +83,7 @@ Most computer systems are designed for use with multiple user accounts, each of 
 |Get-Paths|ACL|🚶 UserLand|Search for folders with <b><i>Everyone:(F)</i></b> permissions|Windows (vista\|7\|8\|8.1\|10)|
 
 ![kb3](https://user-images.githubusercontent.com/23490060/103319079-66df7580-4a28-11eb-863f-55f870172b4a.png)<br />
-![oki](https://user-images.githubusercontent.com/23490060/103298009-64adf480-49f1-11eb-85af-6ca53e79d44f.png)<br />
+![ju](https://user-images.githubusercontent.com/23490060/103385951-8ba11f00-4af4-11eb-9ff3-321cce154f03.png)<br />
 [**<travisaltman - EoP by weak service permissions>**](http://travisaltman.com/windows-privilege-escalation-via-weak-service-permissions/)<br /><br />
 
 |Function|Argument|Privileges|Description|Supported|
@@ -91,7 +91,7 @@ Most computer systems are designed for use with multiple user accounts, each of 
 |Get-Paths|ACL|🚶 UserLand|Search for <b><i>BUILTIN\Users</i></b> GroupName folders|Windows (vista\|7\|8\|8.1\|10)|
 
 ![todo2](https://user-images.githubusercontent.com/23490060/103328968-b3d84180-4a52-11eb-9793-79595f043290.png)<br />
-![todo3](https://user-images.githubusercontent.com/23490060/103354616-ebbba500-4aa3-11eb-816d-d9c7a9eb9709.png)<br />
+![ju2](https://user-images.githubusercontent.com/23490060/103386145-4fba8980-4af5-11eb-84c3-50d54c38e5cb.png)<br />
 [**<travisaltman - EoP by weak service permissions>**](http://travisaltman.com/windows-privilege-escalation-via-weak-service-permissions/)<br /><br />
 
 |Function|Argument|Privileges|Description|Supported|
