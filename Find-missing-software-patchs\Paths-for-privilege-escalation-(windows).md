@@ -134,8 +134,8 @@ Find folders with Everyone:(F) permissions
     Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-Paths ACL
 
 Find folders with Everyone:(ReadAndExecute) permissions
+SYNTAX : Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-Paths ACL **<FileSystemRights>**
 
-    SYNTAX : Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-Paths ACL <FileSystemRights>
     EXAMPLE: Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-Paths ACL ReadAndExecute
 
 Find folders with BUILTIN\Users:(FullControl) permissions
