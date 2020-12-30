@@ -115,7 +115,10 @@ Currently looks for
     CVE-2020-13162
     CVE-2020-17382
 
-Basic Usage:
+
+<br /><br />
+
+## :octocat: Basic Usage
 
 Find missing KB (HotFix) patches
 
@@ -142,8 +145,6 @@ Scan's for CVE's (EoP) using Sherlock $dATAbASE
     Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Find-AllVulns
 
 <br /><br />
-
-
 
 ![rasta-mouse-EOP](https://user-images.githubusercontent.com/23490060/102644892-7f62ac80-4159-11eb-8ad2-83eb7a3318af.png)<br />
 
