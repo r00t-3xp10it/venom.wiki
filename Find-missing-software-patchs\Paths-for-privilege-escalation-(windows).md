@@ -80,6 +80,13 @@ Most computer systems are designed for use with multiple user accounts, each of 
 
 |Function|Argument|Privileges|Description|Supported|
 |---|---|---|---|---|
+|Get-Paths|ACL|🚶 UserLand|Search for folders with BUILTIN\\Users:(F) permissions|Windows (vista\|7\|8\|8.1\|10)|
+
+![todo2](https://user-images.githubusercontent.com/23490060/103328968-b3d84180-4a52-11eb-9793-79595f043290.png)<br />
+[**<travisaltman - EoP by weak service permissions>**](http://travisaltman.com/windows-privilege-escalation-via-weak-service-permissions/)<br /><br />
+
+|Function|Argument|Privileges|Description|Supported|
+|---|---|---|---|---|
 |Find-AllVulns|$null|🚶 UserLand|Scan's for CVE's (EoP) using Sherlock $dATAbASE|W (vista\|7\|8\|8.1\|10)|
 
 ![oki3](https://user-images.githubusercontent.com/23490060/103300167-2a932180-49f6-11eb-8611-5e871129772c.png)<br />
