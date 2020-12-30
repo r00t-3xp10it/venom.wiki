@@ -48,7 +48,6 @@ Most computer systems are designed for use with multiple user accounts, each of 
         powershell -W 1 Import-Module -Name "$Env:TMP\Sherlock.ps1" -Force;Find-AllVulns
 
 ![rasta-mouse-EOP](https://user-images.githubusercontent.com/23490060/102644892-7f62ac80-4159-11eb-8ad2-83eb7a3318af.png)<br />
-
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/Find-missing-software-patchs%5CPaths-for-privilege-escalation-(windows)#octocat-synopsis)**<br />
 
 <br /><br />
@@ -153,8 +152,6 @@ Scan's for CVE's (EoP) using Sherlock $dATAbASE
 Use **ALL** Sherlock Modules (functions)
 
     Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-HotFixs;Get-Rotten;Get-paths ACL;Find-AllVulns
-
-<br />
 
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/Find-missing-software-patchs%5CPaths-for-privilege-escalation-(windows)#octocat-synopsis)**<br />
 
