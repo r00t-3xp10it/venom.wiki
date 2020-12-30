@@ -112,6 +112,12 @@ Find missing KB (HotFix) patches
 
 <br />
 
+Find Rotten Potato vulnerable settings (EoP)
+
+    Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-Rotten
+
+<br />
+
 Find Unquoted service vuln paths
 
     Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-Paths
