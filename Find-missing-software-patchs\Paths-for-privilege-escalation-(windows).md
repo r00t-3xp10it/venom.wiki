@@ -65,6 +65,14 @@ Most computer systems are designed for use with multiple user accounts, each of 
 
 |Function|Argument|Privileges|Description|Supported|
 |---|---|---|---|---|
+|Get-Rotten|$null|🚶 UserLand|Find <b><i>Rotten Potato</i></b> vulnerable settings (EoP)|Windows ( vista \| 7 \| 8 \| 8.1 \| 10 )|
+
+![fs1](https://user-images.githubusercontent.com/23490060/103370915-00109980-4ac6-11eb-9b2d-155b03dfe5d5.png)<br />
+![fs](https://user-images.githubusercontent.com/23490060/103370898-f6873180-4ac5-11eb-96ea-b6845d51e7ec.png)<br />
+[**<rotten potato - from account to system>**](https://foxglovesecurity.com/2016/09/26/rotten-potato-privilege-escalation-from-service-accounts-to-system/)<br /><br />
+
+|Function|Argument|Privileges|Description|Supported|
+|---|---|---|---|---|
 |Get-Paths|$null|🚶 UserLand|Find <b><i>Unquoted</i></b> service vuln paths (EoP)|Windows ( vista \| 7 \| 8 \| 8.1 \| 10 )|
 
 ![kb2](https://user-images.githubusercontent.com/23490060/103318865-993ca300-4a27-11eb-8459-5b123a5deb01.png)<br />
@@ -157,5 +165,9 @@ Wget Download|[Manual download](https://github.com/r00t-3xp10it/venom/blob/maste
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/Find-missing-software-patchs%5CPaths-for-privilege-escalation-(windows)#octocat-synopsis)**<br />
 
 <br />
+
+## Links
+https://medium.com/bugbountywriteup/privilege-escalation-in-windows-380bee3a2842
+https://foxglovesecurity.com/2016/09/26/rotten-potato-privilege-escalation-from-service-accounts-to-system/
 
 ## :octocat: SSA RedTeam @2020
