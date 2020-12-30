@@ -148,11 +148,11 @@ Scan's for CVE's (EoP) using Sherlock $dATAbASE
 
     Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Find-AllVulns
 
-<br /><br />
+<br />
 
 Use **ALL** Sherlock Modules (functions)
 
-    Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-HotFixs;Get-Rotten;Get-paths ACL FullControl Everyone;Find-AllVulns
+    Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-HotFixs;Get-Rotten;Get-paths ACL;Find-AllVulns
 
 <br />
 
