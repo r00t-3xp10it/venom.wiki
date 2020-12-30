@@ -91,12 +91,8 @@ Most computer systems are designed for use with multiple user accounts, each of 
 |Find-AllVulns|$null|🚶 UserLand|Scan's for CVE's (EoP) using Sherlock $dATAbASE|W (vista\|7\|8\|8.1\|10)|
 
 ![oki3](https://user-images.githubusercontent.com/23490060/103300167-2a932180-49f6-11eb-8611-5e871129772c.png)<br />
-[**Exploitation:**](https://NOT-SET-YET)<br /><br />
 
-
-
-
-Currently looks for:
+Currently looks for
 
     MS10-015
     MS10-092
@@ -121,7 +117,29 @@ Currently looks for:
 
 Basic Usage:
 
-    import-Module $Env:TMP\Sherlock.ps1 -Force;Get-HotFixs
+Find missing KB (HotFix) patches
+
+    Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-HotFixs
+
+Find Unquoted service vuln paths
+
+    Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-Paths
+
+Find folders with Everyone:(F) permissions
+
+    Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-Paths ACL
+
+Find folders with Everyone:(ReadAndExecute) permissions
+
+    Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-Paths ACL ReadAndExecute
+
+Find folders with BUILTIN\Users:(FullControl) permissions
+
+    Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-Paths ACL FullControl BUILTIN\\Users
+
+Scan's for CVE's (EoP) using Sherlock $dATAbASE
+
+    Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Find-AllVulns
 
 <br /><br />
 
