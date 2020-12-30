@@ -76,7 +76,7 @@ Most computer systems are designed for use with multiple user accounts, each of 
 
 ![kb3](https://user-images.githubusercontent.com/23490060/103319079-66df7580-4a28-11eb-863f-55f870172b4a.png)<br />
 ![oki](https://user-images.githubusercontent.com/23490060/103298009-64adf480-49f1-11eb-85af-6ca53e79d44f.png)<br />
-[**Exploitation:**](https://NOT-SET-YET)<br /><br />
+[**<travisaltman - EoP by >**](http://travisaltman.com/windows-privilege-escalation-via-weak-service-permissions/)<br /><br />
 
 |Function|Argument|Privileges|Description|Supported|
 |---|---|---|---|---|
