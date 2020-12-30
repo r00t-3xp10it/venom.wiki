@@ -81,7 +81,7 @@ Most computer systems are designed for use with multiple user accounts, each of 
 
 |Function|Argument|Privileges|Description|Supported|
 |---|---|---|---|---|
-|Get-Paths|ACL|🚶 UserLand|Search for <b><i>BUILTIN\\Users</i></b> GroupName folders|Windows (vista\|7\|8\|8.1\|10)|
+|Get-Paths|ACL|🚶 UserLand|Search for <b><i>BUILTIN\Users</i></b> GroupName folders|Windows (vista\|7\|8\|8.1\|10)|
 
 ![todo2](https://user-images.githubusercontent.com/23490060/103328968-b3d84180-4a52-11eb-9793-79595f043290.png)<br />
 ![todo3](https://user-images.githubusercontent.com/23490060/103354616-ebbba500-4aa3-11eb-816d-d9c7a9eb9709.png)<br />
