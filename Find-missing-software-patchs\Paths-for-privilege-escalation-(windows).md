@@ -126,7 +126,7 @@ Find folders with Everyone:(ReadAndExecute) permissions<br />
 Find folders with BUILTIN\Users:(FullControl) permissions<br />
 <i>SYNTAX : Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-Paths ACL **\<FileSystemRights\>** **\<IdentityReference\>**</i>
 
-    Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-Paths ACL FullControl BUILTIN\\Users
+    Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-Paths ACL FullControl BUILTIN\Users
 
 <br />
 
