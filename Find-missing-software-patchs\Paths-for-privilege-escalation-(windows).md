@@ -80,6 +80,13 @@ Most computer systems are designed for use with multiple user accounts, each of 
 
 |Function|Argument|Privileges|Description|Supported|
 |---|---|---|---|---|
+|Get-RegAcl|$null|🚶 UserLand|Find <b><i>services</i></b> with FullControl permissions (EoP)|Windows ( vista \| 7 \| 8 \| 8.1 \| 10 )|
+
+![ju4](https://user-images.githubusercontent.com/23490060/103386315-18001180-4af6-11eb-85fe-a4f81300081f.png)<br />
+![ju3](https://user-images.githubusercontent.com/23490060/103386301-09b1f580-4af6-11eb-81a5-89ac2219fe00.png)<br /><br />
+
+|Function|Argument|Privileges|Description|Supported|
+|---|---|---|---|---|
 |Get-Paths|ACL|🚶 UserLand|Search for folders with <b><i>Everyone:(F)</i></b> permissions|Windows (vista\|7\|8\|8.1\|10)|
 
 ![kb3](https://user-images.githubusercontent.com/23490060/103319079-66df7580-4a28-11eb-863f-55f870172b4a.png)<br />
