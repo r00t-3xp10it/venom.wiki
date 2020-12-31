@@ -33,7 +33,9 @@ Most computer systems are designed for use with multiple user accounts, each of 
 ## :octocat: Cmdlet Description
 
    CmdLet to find missing software patchs (or vulnerabilitys) for privilege escalation on windows ( <b><i>vista | 7 | 8 | 8.1 | 10</i></b> )<br />
-   This CmdLet continues [@rasta-mouse](https://github.com/rasta-mouse) (Deprecated) Module with new 2020 CVE entrys and a new function to find missing security KB patches by comparing the list of installed patches againts Sherlock KB List entrys ($dATAbASE). This Cmdlet also Searchs for 'Unquoted service paths' (EoP vulnerability) and recursive search for folders with Everyone:(F) permissions (ACL)<br /><b><i>'The follow 3 steps describes how to use Sherlock post-auxiliary PS script on venom reverse tcp shells'</i></b><br />
+   This CmdLet continues [@rasta-mouse](https://github.com/rasta-mouse) (Deprecated) Module with new 2020 CVE entrys and a new function to find missing security KB patches by comparing the list of installed patches againts Sherlock KB List entrys ($dATAbASE). This Cmdlet also Searchs for 'Unquoted service paths' (EoP vulnerability) and recursive search for folders with Everyone:(F) permissions (ACL)<br /><br />
+
+   Sherlock CmdLet was created to be one **Venom v1.0.17.7** post-exploitation auxiliary script to be used in our reverse tcp shell prompt<br /><b><i>'The follow 3 steps describes how to use Sherlock post-auxiliary PS script on venom reverse tcp shells'</i></b><br />
 
    1º - Place this cmdlet in attacker machine [apache2](https://httpd.apache.org/) webroot (bash prompt)<br />
 
