@@ -35,7 +35,7 @@ Most computer systems are designed for use with multiple user accounts, each of 
    CmdLet to find missing software patchs (or vulnerabilitys) for privilege escalation on windows ( <b><i>vista | 7 | 8 | 8.1 | 10</i></b> )<br />
    This CmdLet continues [@rasta-mouse](https://github.com/rasta-mouse) (Deprecated) Module with new 2020 CVE entrys and a new function to find missing security KB patches by comparing the list of installed patches againts Sherlock KB List entrys ($dATAbASE). This Cmdlet also Searchs for 'Unquoted service paths' (EoP vulnerability) and recursive search for folders with Everyone:(F) permissions (ACL)<br />
 
-   Sherlock CmdLet was created to be one **[Venom v1.0.17.7](https://github.com/r00t-3xp10it/venom/releases/tag/v1.0.17.7)** post-exploitation auxiliary script to be executed in venom amsi<br />evasion reverse tcp shell's. But it can be executed in a Local environement also to help Blue Teams to identify EoP entry points\Vulnerabilitys (CVE).<br /><b><i>'The follow 3 steps describes how to use Sherlock post-exploitation auxiliary PS script on venom reverse tcp shells'</i></b><br />
+   Sherlock CmdLet was created to be one **[Venom v1.0.17.7](https://github.com/r00t-3xp10it/venom/releases/tag/v1.0.17.7)** post-exploitation auxiliary script to be executed in venom amsi<br />evasion reverse tcp shell's. But it can be executed in a Local environement to help Blue Teams to identify EoP entry points.<br /><b><i>'The follow 3 steps describes how to use Sherlock post-exploitation auxiliary PS script on venom reverse tcp shells'</i></b><br />
 
    1º - Place this cmdlet in attacker machine [apache2](https://httpd.apache.org/) webroot (bash prompt)<br />
 
