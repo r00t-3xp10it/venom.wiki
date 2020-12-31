@@ -95,7 +95,7 @@ Most computer systems are designed for use with multiple user accounts, each of 
 |Get-Paths|ACL|🚶 UserLand|Search for folders with <b><i>Everyone:(F)</i></b> permissions|Windows (vista\|7\|8\|8.1\|10)|
 
 ![kb3](https://user-images.githubusercontent.com/23490060/103319079-66df7580-4a28-11eb-863f-55f870172b4a.png)<br />
-![ju](https://user-images.githubusercontent.com/23490060/103385951-8ba11f00-4af4-11eb-9ff3-321cce154f03.png)<br />
+![final1](https://user-images.githubusercontent.com/23490060/103425675-db8eed00-4bab-11eb-865b-3d8825cc8004.png)<br />
 [**<travisaltman - EoP by weak service permissions>**](http://travisaltman.com/windows-privilege-escalation-via-weak-service-permissions/)<br /><br />
 
 |Function|Argument|Privileges|Description|Supported|
