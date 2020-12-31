@@ -72,7 +72,7 @@ Most computer systems are designed for use with multiple user accounts, each of 
 
 |Function|Argument|Privileges|Description|Supported|
 |---|---|---|---|---|
-|Get-RegPaths|$null|🚶 UserLand|Find Weak <b><i>Registry Permissions</i></b> (EoP)|Windows ( vista \| 7 \| 8 \| 8.1 \| 10 )|
+|Get-RegPaths|Everyone|🚶 UserLand|Find Weak <b><i>Registry Permissions</i></b> (EoP)|Windows ( vista \| 7 \| 8 \| 8.1 \| 10 )|
 
 ![reg2](https://user-images.githubusercontent.com/23490060/103421000-02402a00-4b92-11eb-888c-554de3b87a42.png)<br />
 ![reg1](https://user-images.githubusercontent.com/23490060/103421003-08360b00-4b92-11eb-9503-00f7e4da2583.png)<br /><br />
