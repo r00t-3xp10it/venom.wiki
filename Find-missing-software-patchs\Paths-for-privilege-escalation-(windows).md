@@ -138,7 +138,7 @@ Find Weak Registry Permissions (EoP) Everyone:(F)
 <br />
 
 Find Weak Registry Permissions (EoP) BUILTIN\Users:(F)<br />
-<i>SYNTAX : Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-RegPaths **\<RegistryRights\>**</i>
+<i>SYNTAX : Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-RegPaths **\<IdentityReference\>**</i>
 
     Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-RegPaths BUILTIN\Users
 
