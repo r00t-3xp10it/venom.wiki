@@ -86,7 +86,7 @@ Most computer systems are designed for use with multiple user accounts, each of 
 |---|---|---|---|---|
 |Get-RegPaths|Everyone|🚶 UserLand|Find Weak <b><i>Registry Permissions</i></b> (EoP)|Windows ( vista \| 7 \| 8 \| 8.1 \| 10 )|
 
-![reg2](https://user-images.githubusercontent.com/23490060/103421000-02402a00-4b92-11eb-888c-554de3b87a42.png)<br />
+![final2](https://user-images.githubusercontent.com/23490060/103425756-7f789880-4bac-11eb-862d-97eb2c52e0b9.png)<br />
 ![reg1](https://user-images.githubusercontent.com/23490060/103421213-159fc500-4b93-11eb-8a2c-53d571c1234e.png)<br />
 [**<travisaltman - EoP by weak service permissions>**](http://travisaltman.com/windows-privilege-escalation-via-weak-service-permissions/)<br /><br />
 
