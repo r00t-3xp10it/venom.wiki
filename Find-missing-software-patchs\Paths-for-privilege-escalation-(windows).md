@@ -132,13 +132,13 @@ Find Unquoted service vuln paths
 
 <br />
 
-Find Weak Registry Permissions (EoP) Everyone:(F)
+Find Weak Services Registry Permissions (EoP) Everyone:(F)
 
     Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-RegPaths
 
 <br />
 
-Find Weak Registry Permissions (EoP) BUILTIN\Users:(F)<br />
+Find Weak Services Registry Permissions (EoP) BUILTIN\Users:(F)<br />
 <i>SYNTAX : Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-RegPaths **\<IdentityReference\>**</i>
 
     Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-RegPaths BUILTIN\Users
