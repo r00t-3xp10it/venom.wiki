@@ -175,7 +175,7 @@ Scan's for CVE's (EoP) using Sherlock $dATAbASE
 
 Use **ALL** Sherlock Modules (functions)
 
-    Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-HotFixs;Get-Rotten;Get-RegPaths;Get-Paths ACL;Find-AllVulns
+    Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-HotFixs;Get-Paths ACL;Get-RegPaths;Get-Rotten;Find-AllVulns
 
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/Find-missing-software-patchs%5CPaths-for-privilege-escalation-(windows)#octocat-synopsis)**<br />
 
