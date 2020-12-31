@@ -94,7 +94,7 @@ Most computer systems are designed for use with multiple user accounts, each of 
 |---|---|---|---|---|
 |Get-Paths|ACL|🚶 UserLand|Search for <b><i>BUILTIN\Users</i></b> GroupName folders|Windows (vista\|7\|8\|8.1\|10)|
 
-![todo2](https://user-images.githubusercontent.com/23490060/103328968-b3d84180-4a52-11eb-9793-79595f043290.png)<br />
+![tf](https://user-images.githubusercontent.com/23490060/103426139-3544e680-4baf-11eb-9d96-370fae2bb377.png)<br />
 ![ju2](https://user-images.githubusercontent.com/23490060/103386145-4fba8980-4af5-11eb-84c3-50d54c38e5cb.png)<br />
 [**<travisaltman - EoP by weak service permissions>**](http://travisaltman.com/windows-privilege-escalation-via-weak-service-permissions/)<br /><br />
 
