@@ -84,14 +84,6 @@ Most computer systems are designed for use with multiple user accounts, each of 
 
 |Function|Argument|Privileges|Description|Supported|
 |---|---|---|---|---|
-|Get-RegPaths|Everyone|🚶 UserLand|Find Weak <b><i>Registry Permissions</i></b> (EoP)|Windows ( vista \| 7 \| 8 \| 8.1 \| 10 )|
-
-![final2](https://user-images.githubusercontent.com/23490060/103425756-7f789880-4bac-11eb-862d-97eb2c52e0b9.png)<br />
-![reg1](https://user-images.githubusercontent.com/23490060/103421213-159fc500-4b93-11eb-8a2c-53d571c1234e.png)<br />
-[**<travisaltman - EoP by weak service permissions>**](http://travisaltman.com/windows-privilege-escalation-via-weak-service-permissions/)<br /><br />
-
-|Function|Argument|Privileges|Description|Supported|
-|---|---|---|---|---|
 |Get-Paths|ACL|🚶 UserLand|Search for folders with <b><i>Everyone:(F)</i></b> permissions|Windows (vista\|7\|8\|8.1\|10)|
 
 ![kb3](https://user-images.githubusercontent.com/23490060/103319079-66df7580-4a28-11eb-863f-55f870172b4a.png)<br />
@@ -104,6 +96,14 @@ Most computer systems are designed for use with multiple user accounts, each of 
 
 ![todo2](https://user-images.githubusercontent.com/23490060/103328968-b3d84180-4a52-11eb-9793-79595f043290.png)<br />
 ![ju2](https://user-images.githubusercontent.com/23490060/103386145-4fba8980-4af5-11eb-84c3-50d54c38e5cb.png)<br />
+[**<travisaltman - EoP by weak service permissions>**](http://travisaltman.com/windows-privilege-escalation-via-weak-service-permissions/)<br /><br />
+
+|Function|Argument|Privileges|Description|Supported|
+|---|---|---|---|---|
+|Get-RegPaths|Everyone|🚶 UserLand|Find Weak <b><i>Registry Permissions</i></b> (EoP)|Windows ( vista \| 7 \| 8 \| 8.1 \| 10 )|
+
+![final2](https://user-images.githubusercontent.com/23490060/103425756-7f789880-4bac-11eb-862d-97eb2c52e0b9.png)<br />
+![reg1](https://user-images.githubusercontent.com/23490060/103421213-159fc500-4b93-11eb-8a2c-53d571c1234e.png)<br />
 [**<travisaltman - EoP by weak service permissions>**](http://travisaltman.com/windows-privilege-escalation-via-weak-service-permissions/)<br /><br />
 
 |Function|Argument|Privileges|Description|Supported|
