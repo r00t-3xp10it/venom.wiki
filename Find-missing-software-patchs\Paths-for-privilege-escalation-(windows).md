@@ -219,7 +219,13 @@ Wget Download|[Manual download](https://github.com/r00t-3xp10it/venom/blob/maste
 
 <br />
 
-## Links
+## :octocat: Final Notes
+
+<b><i>Sherlock has proven to be a project in permanent development, simply because escalation of privileges encompasses many techniques. For this reason I will continue to develop Sherlock whenever possible (new version releases)</i></b>
+
+<br />
+
+## :octocat: Links
 <b><i>Url:</i></b> https://github.com/r00t-3xp10it/venom/blob/master/aux/sherlock.ps1<br />
 <b><i>Url:</i></b> https://medium.com/bugbountywriteup/privilege-escalation-in-windows-380bee3a2842<br />
 <b><i>Url:</i></b> https://github.com/r00t-3xp10it/venom/wiki/CmdLine-&-Scripts-for-reverse-TCP-shell-addicts<br />
