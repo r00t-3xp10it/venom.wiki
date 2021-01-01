@@ -221,7 +221,7 @@ Wget Download|[Manual download](https://github.com/r00t-3xp10it/venom/blob/maste
 
 ## :octocat: Final Notes
 
-<b><i>Sherlock has proven to be a project in permanent development, simply because escalation of privileges encompasses many diferent techniques. For that reason I will continue to develop Sherlock whenever possible (with new version releases) and HotFix\|CVE's entrys</i></b>
+<b><i>Sherlock has proven to be a project in permanent development, simply because escalation of privileges encompasses many diferent techniques. For that reason I will continue to develop Sherlock whenever possible. (with new version releases)</i></b>
 
 <br />
 
