@@ -118,6 +118,8 @@ Most computer systems are designed for use with multiple user accounts, each of 
 
 ## :octocat: Basic Usage
 
+![note1](https://user-images.githubusercontent.com/23490060/103433727-698bc780-4bee-11eb-901a-622f143e92b2.png)<br /><br />
+
 Find missing KB (HotFix) patches
 
     Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-HotFixs
