@@ -51,7 +51,7 @@ Most computer systems are designed for use with multiple user accounts, each of 
 
 <br />
 
-In the follow screenshot we can see **[Sherlock](https://github.com/r00t-3xp10it/venom/blob/master/aux/sherlock.ps1)** beeing executed through **[webserver](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine)**  (**[Venom v1.0.17.7 auxiliary script](https://github.com/r00t-3xp10it/venom/releases/tag/v1.0.17.7)**)
+The follow screenshot shows **[Sherlock](https://github.com/r00t-3xp10it/venom/blob/master/aux/sherlock.ps1)** beeing executed through **[webserver](https://github.com/r00t-3xp10it/venom/wiki/cmdlet-to-download-files-from-compromised-target-machine)**  (**[Venom v1.0.17.7 auxiliary script](https://github.com/r00t-3xp10it/venom/releases/tag/v1.0.17.7)**) rev tcp shell.
 ![rasta-mouse-EOP](https://user-images.githubusercontent.com/23490060/102644892-7f62ac80-4159-11eb-8ad2-83eb7a3318af.png)<br />
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/Find-missing-software-patchs%5CPaths-for-privilege-escalation-(windows)#octocat-synopsis)**<br />
 
