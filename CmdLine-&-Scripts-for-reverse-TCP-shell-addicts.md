@@ -28,6 +28,14 @@
 
 |Description|Privileges|Interpreter|
 |---|---|---|
+|Get current username|🚶 UserLand|powershell|
+
+    $Env:USERNAME|whoami
+
+<br /><br />
+
+|Description|Privileges|Interpreter|
+|---|---|---|
 |List Host Accounts|🚶 UserLand|powershell|
 
     Get-LocalUser|Select-Object Name,Enabled,Description
