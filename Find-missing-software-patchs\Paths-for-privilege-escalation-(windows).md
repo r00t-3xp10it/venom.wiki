@@ -95,7 +95,7 @@ The follow screenshot shows **[Sherlock](https://github.com/r00t-3xp10it/venom/b
 |---|---|---|---|---|
 |Get-Paths|ACL|🚶 UserLand|Search for <b><i>BUILTIN\Users</i></b> GroupName folders|Windows (vista\|7\|8\|8.1\|10)|
 
-![tf](https://user-images.githubusercontent.com/23490060/103426139-3544e680-4baf-11eb-9d96-370fae2bb377.png)<br />
+![acl](https://user-images.githubusercontent.com/23490060/103434883-56352800-4bff-11eb-8675-55e7f392b809.png)<br />
 ![ju2](https://user-images.githubusercontent.com/23490060/103386145-4fba8980-4af5-11eb-84c3-50d54c38e5cb.png)<br />
 [**<travisaltman - EoP by weak service permissions>**](http://travisaltman.com/windows-privilege-escalation-via-weak-service-permissions/)<br /><br />
 
@@ -103,7 +103,7 @@ The follow screenshot shows **[Sherlock](https://github.com/r00t-3xp10it/venom/b
 |---|---|---|---|---|
 |Get-RegPaths|Everyone|🚶 UserLand|Find Weak <b><i>Registry Permissions</i></b> (EoP)|Windows ( vista \| 7 \| 8 \| 8.1 \| 10 )|
 
-![final2](https://user-images.githubusercontent.com/23490060/103425756-7f789880-4bac-11eb-862d-97eb2c52e0b9.png)<br />
+![reg](https://user-images.githubusercontent.com/23490060/103434880-51707400-4bff-11eb-87ef-bf8f072eb9db.png)<br />
 ![reg1](https://user-images.githubusercontent.com/23490060/103421213-159fc500-4b93-11eb-8a2c-53d571c1234e.png)<br />
 [**<travisaltman - EoP by weak service permissions>**](http://travisaltman.com/windows-privilege-escalation-via-weak-service-permissions/)<br /><br />
 
