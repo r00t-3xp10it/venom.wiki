@@ -217,7 +217,7 @@ Wget Download|[Manual download](https://github.com/r00t-3xp10it/venom/blob/maste
 **URL:** [CmdLine & Scripts for reverse TCP shell addicts](https://github.com/r00t-3xp10it/venom/wiki/CmdLine-&-Scripts-for-reverse-TCP-shell-addicts)<br />
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/Find-missing-software-patchs%5CPaths-for-privilege-escalation-(windows)#octocat-synopsis)**<br />
 
-<br />
+<br /><br />
 
 ## :octocat: Final Notes
 
@@ -231,4 +231,6 @@ Wget Download|[Manual download](https://github.com/r00t-3xp10it/venom/blob/maste
 <b><i>Url:</i></b> https://github.com/r00t-3xp10it/venom/wiki/CmdLine-&-Scripts-for-reverse-TCP-shell-addicts<br />
 <b><i>Url:</i></b> https://foxglovesecurity.com/2016/09/26/rotten-potato-privilege-escalation-from-service-accounts-to-system/<br /><br />
 
+
+**[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/Find-missing-software-patchs%5CPaths-for-privilege-escalation-(windows)#octocat-synopsis)**<br />
 ## :octocat: SSA RedTeam @2020
