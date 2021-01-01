@@ -195,7 +195,7 @@ Use **ALL** Sherlock Modules at once (functions)
     Import-Module -Name $Env:TMP\Sherlock.ps1 -Force
     Get-HotFixs;Get-Rotten;Get-Paths ACL;Get-RegPaths;Find-AllVulns
 
-**OR**
+Use ALL Sherlock Modules at once (With Arguments)
 
     Get-HotFixs;Get-Rotten;Get-Paths ACL ReadAndExecute BUILTIN\Users;Get-RegPaths BUILTIN\Administrators;Find-AllVulns
 
