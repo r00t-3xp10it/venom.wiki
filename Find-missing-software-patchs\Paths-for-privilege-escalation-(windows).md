@@ -233,6 +233,7 @@ Wget Download|[Manual download](https://github.com/r00t-3xp10it/venom/blob/maste
 <b><i>Url:</i></b> https://packetstormsecurity.com/files/os/windows/<br />
 <b><i>Url:</i></b> https://github.com/r00t-3xp10it/venom/blob/master/aux/sherlock.ps1<br />
 <b><i>Url:</i></b> https://medium.com/bugbountywriteup/privilege-escalation-in-windows-380bee3a2842<br />
+<b><i>Url:</i></b> http://travisaltman.com/windows-privilege-escalation-via-weak-service-permissions/<br />
 <b><i>Url:</i></b> https://github.com/r00t-3xp10it/venom/wiki/CmdLine-&-Scripts-for-reverse-TCP-shell-addicts<br />
 <b><i>Url:</i></b> https://foxglovesecurity.com/2016/09/26/rotten-potato-privilege-escalation-from-service-accounts-to-system/<br />
 
