@@ -116,6 +116,14 @@
 
 |Description|Privileges|Interpreter|
 |---|---|---|
+|List Powershell History|🚶 UserLand|powershell|
+
+    type $Env:APPDATA\Microsoft\Windows\PowerShell\PSReadLine\ConsoleHost_history.txt
+
+<br /><br />
+
+|Description|Privileges|Interpreter|
+|---|---|---|
 |Anti-Virus Enumeration|🚶 UserLand|powershell|
 
     Get-MpComputerStatus
