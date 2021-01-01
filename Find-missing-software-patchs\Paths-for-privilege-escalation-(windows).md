@@ -126,11 +126,11 @@ The follow screenshot shows **[Sherlock](https://github.com/r00t-3xp10it/venom/b
 
 **Recomended Group Names to scan for EoP vulnerabilitys**<br >
 
-         Vulnerable Group Name     Privileges   Sherlock Scan
-         ---------------------     ----------   -------------
-         Everyone                  FullControl  Default
-         BUILTIN\Users             FullControl  Manual
-         NT AUTHORITY\INTERACTIVE  FullControl  Manual
+    Vulnerable Group Name     Privileges   Sherlock Scan
+    ---------------------     ----------   -------------
+    Everyone                  FullControl  Default
+    BUILTIN\Users             FullControl  Manual
+    NT AUTHORITY\INTERACTIVE  FullControl  Manual
 
 <br /><br />
 
