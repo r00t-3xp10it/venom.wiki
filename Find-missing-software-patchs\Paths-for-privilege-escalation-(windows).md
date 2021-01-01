@@ -120,66 +120,80 @@ Most computer systems are designed for use with multiple user accounts, each of 
 
 ![note1](https://user-images.githubusercontent.com/23490060/103433727-698bc780-4bee-11eb-901a-622f143e92b2.png)<br /><br />
 
-Find missing KB (HotFix) patches
+Get-Help Cmdlet
 
-    Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-HotFixs
+    Get-Help .\Sherlock.ps1 -full
 
 <br />
 
-Find Rotten Potato vulnerable settings (EoP)
+Import Module<br />
+<i>SYNTAX : Import-Module -Name **\<Absoluct-Path\>** -Force</i>
 
-    Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-Rotten
+    Import-Module -Name $Env:TMP\Sherlock.ps1 -Force
+
+<br />
+
+Find missing KB (HotFix) patches
+
+    Get-HotFixs
+
+<br />
+
+Find Rotten Potato vulnerable settings
+
+    Get-Rotten
 
 <br />
 
 Find Unquoted service vuln paths
 
-    Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-Paths
+    Get-Paths
 
 <br />
 
 Find folders with Everyone:(F) permissions
 
-    Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-Paths ACL
+    Get-Paths ACL
 
 <br />
 
 Find folders with Everyone:(ReadAndExecute) permissions<br />
-<i>SYNTAX : Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-Paths ACL **\<FileSystemRights\>**</i>
+<i>SYNTAX : Get-Paths ACL **\<FileSystemRights\>**</i>
 
-    Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-Paths ACL ReadAndExecute
+    Get-Paths ACL ReadAndExecute
 
 <br />
 
 Find folders with BUILTIN\Users:(FullControl) permissions<br />
-<i>SYNTAX : Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-Paths ACL **\<FileSystemRights\>** **\<IdentityReference\>**</i>
+<i>SYNTAX : Get-Paths ACL **\<FileSystemRights\>** **\<IdentityReference\>**</i>
 
-    Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-Paths ACL FullControl BUILTIN\Users
-
-<br />
-
-Find Weak Services Registry Permissions (EoP) Everyone:(F)
-
-    Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-RegPaths
+    Get-Paths ACL FullControl BUILTIN\Users
 
 <br />
 
-Find Weak Services Registry Permissions (EoP) BUILTIN\Users:(F)<br />
-<i>SYNTAX : Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-RegPaths **\<IdentityReference\>**</i>
+Find Weak Services Registry Permissions - Everyone:(F)
 
-    Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-RegPaths BUILTIN\Users
+    Get-RegPaths
+
+<br />
+
+Find Weak Services Registry Permissions - BUILTIN\Users:(F)<br />
+<i>SYNTAX : Get-RegPaths **\<IdentityReference\>**</i>
+
+    Get-RegPaths BUILTIN\Users
 
 <br />
 
 Scan's for CVE's (EoP) using Sherlock $dATAbASE
 
-    Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Find-AllVulns
+    Find-AllVulns
 
 <br />
 
-Use **ALL** Sherlock Modules (functions)
+Use **ALL** Sherlock Modules at once (functions)
 
-    Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-HotFixs;Get-Rotten;Get-Paths ACL;Get-RegPaths;Find-AllVulns
+    Import-Module -Name $Env:TMP\Sherlock.ps1 -Force
+    Get-HotFixs;Get-Rotten;Get-Paths ACL;Get-RegPaths;Find-AllVulns
 
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/Find-missing-software-patchs%5CPaths-for-privilege-escalation-(windows)#octocat-synopsis)**<br />
 
