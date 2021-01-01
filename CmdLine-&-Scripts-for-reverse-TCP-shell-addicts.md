@@ -649,7 +649,8 @@
 |---|---|---|
 |Disable AV Real time Monitoring|🚶 UserLand|powershell|
 
-    Set-MpPreference -DisableRealtimeMonitoring $True
+    Set-MpPreference -DisableRealtimeMonitoring $True; Get-MpComputerStatus
+    Set-MpPreference -DisableIOAVProtection $true
 
 <br /><br />
 
