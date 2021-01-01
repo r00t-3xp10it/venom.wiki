@@ -136,19 +136,6 @@ Find Unquoted service vuln paths
 
 <br />
 
-Find Weak Services Registry Permissions (EoP) Everyone:(F)
-
-    Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-RegPaths
-
-<br />
-
-Find Weak Services Registry Permissions (EoP) BUILTIN\Users:(F)<br />
-<i>SYNTAX : Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-RegPaths **\<IdentityReference\>**</i>
-
-    Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-RegPaths BUILTIN\Users
-
-<br />
-
 Find folders with Everyone:(F) permissions
 
     Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-Paths ACL
@@ -166,6 +153,19 @@ Find folders with BUILTIN\Users:(FullControl) permissions<br />
 <i>SYNTAX : Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-Paths ACL **\<FileSystemRights\>** **\<IdentityReference\>**</i>
 
     Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-Paths ACL FullControl BUILTIN\Users
+
+<br />
+
+Find Weak Services Registry Permissions (EoP) Everyone:(F)
+
+    Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-RegPaths
+
+<br />
+
+Find Weak Services Registry Permissions (EoP) BUILTIN\Users:(F)<br />
+<i>SYNTAX : Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-RegPaths **\<IdentityReference\>**</i>
+
+    Import-Module -Name $Env:TMP\Sherlock.ps1 -Force;Get-RegPaths BUILTIN\Users
 
 <br />
 
