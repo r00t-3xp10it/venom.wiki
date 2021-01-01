@@ -122,7 +122,17 @@ The follow screenshot shows **[Sherlock](https://github.com/r00t-3xp10it/venom/b
 **Remark: Allways use double quotes if the <b><i>'Group Name'</i></b> contains any <b><i>'empty spaces' in arguments declarations</i></b>.**<br />
 ![ep](https://user-images.githubusercontent.com/23490060/103440503-25c0ae80-4c3e-11eb-911f-70833e535c72.png)<br />
 **Remark: Sherlock by default uses <b><i>'Everyone' (Group Name)</i></b> to search for <b><i>'FullControl' privileges set</i></b>. (weak folders\|services)**<br />
-![note1](https://user-images.githubusercontent.com/23490060/103434070-f08f6e80-4bf3-11eb-980c-f24ed9fc6ecf.png)<br /><br />
+![note1](https://user-images.githubusercontent.com/23490060/103434070-f08f6e80-4bf3-11eb-980c-f24ed9fc6ecf.png)<br />
+
+**Vulnerable Group Names to scan for EoP vulnerabilitys**<br >
+
+         Vulnerable Group Name     Privileges   Sherlock Scan
+         ---------------------     ----------   -------------
+         Everyone                  FullControl  Default
+         BUILTIN\Users             FullControl  Manual
+         NT AUTHORITY\INTERACTIVE  FullControl  Manual
+
+<br /><br />
 
 Get-Help Cmdlet
 
