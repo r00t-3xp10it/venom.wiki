@@ -227,6 +227,10 @@ Wget Download|[Manual download](https://github.com/r00t-3xp10it/venom/blob/maste
 <br />
 
 ## :octocat: Links
+
+<b><i>Url:</i></b> https://www.exploit-db.com/<br />
+<b><i>Url:</i></b> https://0day.today/platforms/windows<br />
+<b><i>Url:</i></b> https://packetstormsecurity.com/files/os/windows/<br />
 <b><i>Url:</i></b> https://github.com/r00t-3xp10it/venom/blob/master/aux/sherlock.ps1<br />
 <b><i>Url:</i></b> https://medium.com/bugbountywriteup/privilege-escalation-in-windows-380bee3a2842<br />
 <b><i>Url:</i></b> https://github.com/r00t-3xp10it/venom/wiki/CmdLine-&-Scripts-for-reverse-TCP-shell-addicts<br />
