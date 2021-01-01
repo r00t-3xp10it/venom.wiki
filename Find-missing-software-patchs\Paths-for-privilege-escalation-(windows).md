@@ -112,7 +112,7 @@ The follow screenshot shows **[Sherlock](https://github.com/r00t-3xp10it/venom/b
 |Find-AllVulns|$null|🚶 UserLand|Scan's for <b><i>CVE's</i></b> (EoP) using Sherlock $dATAbASE|W (vista\|7\|8\|8.1\|10)|
 
 ![ola](https://user-images.githubusercontent.com/23490060/103438798-f2c2ee80-4c2e-11eb-8c99-d62e3f4183e3.png)<br />
-![oki3](https://user-images.githubusercontent.com/23490060/103300167-2a932180-49f6-11eb-8611-5e871129772c.png)<br />
+![ola2](https://user-images.githubusercontent.com/23490060/103438958-8d6ffd00-4c30-11eb-9ecb-0e9440e95750.png)<br />
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/Find-missing-software-patchs%5CPaths-for-privilege-escalation-(windows)#octocat-synopsis)**
 
 <br /><br />
