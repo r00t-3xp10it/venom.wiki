@@ -195,6 +195,10 @@ Use **ALL** Sherlock Modules at once (functions)
     Import-Module -Name $Env:TMP\Sherlock.ps1 -Force
     Get-HotFixs;Get-Rotten;Get-Paths ACL;Get-RegPaths;Find-AllVulns
 
+**OR**
+
+    Get-HotFixs;Get-Rotten;Get-Paths ACL ReadAndExecute BUILTIN\Users;Get-RegPaths BUILTIN\Administrators;Find-AllVulns
+
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/Find-missing-software-patchs%5CPaths-for-privilege-escalation-(windows)#octocat-synopsis)**<br />
 
 <br /><br />
