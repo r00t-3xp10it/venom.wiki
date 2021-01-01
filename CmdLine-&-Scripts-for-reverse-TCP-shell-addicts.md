@@ -92,6 +92,22 @@
 
 |Description|Privileges|Interpreter|
 |---|---|---|
+|List Host Process(s) Running with CanStop True|🚶 UserLand|powershell|
+
+    Get-Service|Select-Object CanStop,Status,Name,DisplayName|Where { $_.Status -iMatch 'Running' -and $_.CanStop -ieq 'True' }
+
+<br /><br />
+
+|Description|Privileges|Interpreter|
+|---|---|---|
+|List Host Process(s) Running with StartType automatic|🚶 UserLand|powershell|
+
+    Get-Service|Select-Object Status,StartType,Name,DisplayName|Where { $_.Status -iMatch 'Running' -and $_.StartType -iMatch 'automatic' }
+
+<br /><br />
+
+|Description|Privileges|Interpreter|
+|---|---|---|
 |Stop remote process(s) by FileName|🚶 UserLand|cmd or powershell|
 
     cmd /c Taskkill /F /IM Python.exe
