@@ -119,8 +119,8 @@ The follow screenshot shows **[Sherlock](https://github.com/r00t-3xp10it/venom/b
 
 ## :octocat: Basic Usage
 
-![note1](https://user-images.githubusercontent.com/23490060/103434070-f08f6e80-4bf3-11eb-980c-f24ed9fc6ecf.png)<br />
-<H4>Remark: Allways use double quotes if the Group Name contains any empty spaces in Name declaration.</H4><br /><br />
+![note1](https://user-images.githubusercontent.com/23490060/103434070-f08f6e80-4bf3-11eb-980c-f24ed9fc6ecf.png)
+<H3>Remark: Allways use double quotes if the Group Name contains any empty spaces in Name declaration.</H3><br /><br />
 
 Get-Help Cmdlet
 
