@@ -119,7 +119,7 @@ The follow screenshot shows **[Sherlock](https://github.com/r00t-3xp10it/venom/b
 
 ## :octocat: Basic Usage
 
-**Remark: Allways use double quotes if the <b><i>'Group Name'</i></b> contains any <b><i>'empty spaces'</i></b>.**<br />
+**Remark: Allways use double quotes if the <b><i>'Group Name'</i></b> contains any <b><i>'empty spaces' in value declarations</i></b>.**<br />
 ![note1](https://user-images.githubusercontent.com/23490060/103434070-f08f6e80-4bf3-11eb-980c-f24ed9fc6ecf.png)<br /><br />
 
 Get-Help Cmdlet
