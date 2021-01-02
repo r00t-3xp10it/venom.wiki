@@ -255,7 +255,7 @@ Wget Download|[Manual download](https://github.com/r00t-3xp10it/venom/blob/maste
     v1.3       01/01/2021       Oficial Release      Released sherlock version v1.3                  STABLE    GitHub
     v1.3.1     02/01/2021       CVE-2020-0986        splWOW64 Local Elevation of Privileges          BETA      Gist
     v1.3.1     02/01/2021       Unquoted services    $_.StartName -ieq 'LocalSystem' filter added    BETA      Gist
-    v1.3.1     02/01/2021       Get-DllHijack        Get-DllHijack search dll's for hijack function  BETA      Gist
+    v1.3.1     02/01/2021       Get-DllHijack        Search dll's for hijacking function             BETA      Gist
 
 <b><i>Sherlock v1.3.1 [BETA]</i></b> https://gist.github.com/r00t-3xp10it/7438f5b5dcb7fd02f7bf6dcca64959ee
 
