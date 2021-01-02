@@ -234,9 +234,16 @@ Wget Download|[Manual download](https://github.com/r00t-3xp10it/venom/blob/maste
 
 ## :octocat: Final Notes
 
-<b><i>Sherlock has proven to be a project in permanent development, simply because escalation of privileges encompasses many diferent techniques. For that reason I will continue to develop Sherlock whenever possible. (with new version releases)</i></b>
+<b><i>Sherlock has proven to be a project in permanent development, simply because escalation of privileges encompasses many diferent techniques. For that reason I will continue to develop Sherlock whenever possible. (with new version releases)</i></b><br />
 
-<br />
+**Current ChangeLog**<br />
+
+    Version    Update Date      Update Info          Description
+    -------    -----------      -------------        -----------
+    v1.3.1     02/01/2021       CVE-2020-0986        splWOW64 Local Elevation of Privileges
+    v1.3.1     02/01/2021       Unquoted services    $_.StartName-ieq 'LocalSystem' filter added
+
+<br /><br />
 
 ## :octocat: Links
 
