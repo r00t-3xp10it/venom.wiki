@@ -239,11 +239,11 @@ Wget Download|[Manual download](https://github.com/r00t-3xp10it/venom/blob/maste
 
 **Current ChangeLog**<br />
 
-    Version    Update Date      Update Info          Description
-    -------    -----------      -------------        -----------
-    v1.3       01/01/2021       Oficial Release      Released sherlock version v1.3 (public)
-    v1.3.1     02/01/2021       CVE-2020-0986        splWOW64 Local Elevation of Privileges
-    v1.3.1     02/01/2021       Unquoted services    $_.StartName-ieq 'LocalSystem' filter added
+    Version    Update Date      Update Info          Description                                    Dev
+    -------    -----------      -------------        -----------                                    -------
+    v1.3       01/01/2021       Oficial Release      Released sherlock version v1.3                 STABLE
+    v1.3.1     02/01/2021       CVE-2020-0986        splWOW64 Local Elevation of Privileges         BETA
+    v1.3.1     02/01/2021       Unquoted services    $_.StartName -ieq 'LocalSystem' filter added   BETA
 
 <b><i>Sherlock v1.3.1 [BETA]</i></b> https://gist.github.com/r00t-3xp10it/7438f5b5dcb7fd02f7bf6dcca64959ee
 
