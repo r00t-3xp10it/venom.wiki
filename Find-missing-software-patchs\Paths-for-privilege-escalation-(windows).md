@@ -26,7 +26,8 @@ Most computer systems are designed for use with multiple user accounts, each of 
 **[3] - [CmdLet Basic Usage](https://github.com/r00t-3xp10it/venom/wiki/Find-missing-software-patchs%5CPaths-for-privilege-escalation-(windows)#octocat-basic-usage)**<br />
 **[4] - [Download Cmdlet](https://github.com/r00t-3xp10it/venom/wiki/Find-missing-software-patchs%5CPaths-for-privilege-escalation-(windows)#octocat-download-cmdlet)**<br />
 **[5] - [Get-Help Cmdlet](https://github.com/r00t-3xp10it/venom/wiki/Find-missing-software-patchs%5CPaths-for-privilege-escalation-(windows)#octocat-get-help-cmdlet)**<br />
-**[6] - [Report Issues](https://github.com/r00t-3xp10it/venom/issues)**<br /><br />
+**[6] - [Final Notes](https://github.com/r00t-3xp10it/venom/wiki/Find-missing-software-patchs%5CPaths-for-privilege-escalation-(windows)#octocat-final-notes)**<br />
+**[7] - [Report Issues](https://github.com/r00t-3xp10it/venom/issues)**<br /><br />
 
 <br /><br />
 
