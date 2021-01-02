@@ -257,7 +257,7 @@ Wget Download|[Manual download](https://github.com/r00t-3xp10it/venom/blob/maste
     v1.3.1     02/01/2021       Unquoted services    $_.StartName -ieq 'LocalSystem' filter added    BETA      Gist
     v1.3.1     02/01/2021       Get-DllHijack        Search dll's for hijacking function             BETA      Gist (*)
 
-**(\*)** Requires <b><i>dll_hijack_detect_x64.exe</i></b> binary (venom\bin)<br />
+**(\*)** Requires <b><i>dll_hijack_detect_x64.exe</i></b> binary from venom\bin repository.<br />
 <b><i>Sherlock v1.3.1 [BETA]</i></b> https://gist.github.com/r00t-3xp10it/7438f5b5dcb7fd02f7bf6dcca64959ee
 
 <br /><br />
