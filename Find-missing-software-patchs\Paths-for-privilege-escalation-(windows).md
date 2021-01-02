@@ -125,13 +125,13 @@ The follow screenshot shows **[Sherlock](https://github.com/r00t-3xp10it/venom/b
 **Remark: Allways use double quotes if the <b><i>'Group Name'</i></b> contains any <b><i>'empty spaces' in argument declarations</i></b>.**<br />
 ![ep](https://user-images.githubusercontent.com/23490060/103440503-25c0ae80-4c3e-11eb-911f-70833e535c72.png)<br /><br />
 
-**Recomended Group Names to search for EoP vulnerabilitys**<br >
+**Recomended Group Names and permissions to search for EoP vulnerabilitys**<br >
 
-    Vulnerable Group Name     Permissions   Sherlock Scan   Other Permissions
-    ---------------------     -----------   -------------   ---------------------
-    Everyone                  FullControl   Default         ReadAndExecute - (RX)
-    BUILTIN\Users             FullControl   Manual          Write          - (W)
-    NT AUTHORITY\INTERACTIVE  FullControl   Manual          Modify         - (M)
+    Vulnerable Group Name      Permissions     Sherlock Scan    Other Permissions to check
+    ---------------------      -----------     -------------    --------------------------
+    Everyone                   FullControl     Default          ReadAndExecute  -> (RX)
+    BUILTIN\Users              FullControl     Manual           Write           -> (W)
+    NT AUTHORITY\INTERACTIVE   FullControl     Manual           Modify          -> (M)
 
 <br /><br />
 
