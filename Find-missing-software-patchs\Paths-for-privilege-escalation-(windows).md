@@ -137,12 +137,12 @@ The follow screenshot shows **[Sherlock](https://github.com/r00t-3xp10it/venom/b
 
 **Recomended permissions to search for EoP vulnerabilitys**<br >
 
-    Permissions     icacls    Severity
-    -----------     ------    --------
-    FullControl     (F)       Higth
-    ReadAndExecute  (RX)      Medium
-    Write           (W)       Medium
-    Modify          (M)       Medium
+    Permissions     icacls    Severity    Sherlock Scan
+    -----------     ------    --------    -------------
+    FullControl     (F)       Higth       Automatic
+    ReadAndExecute  (RX)      Medium      Manual
+    Write           (W)       Medium      Manual
+    Modify          (M)       Medium      Manual
 
 <br /><br />
 
