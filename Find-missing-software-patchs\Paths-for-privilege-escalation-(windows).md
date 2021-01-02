@@ -137,8 +137,8 @@ The follow screenshot shows **[Sherlock](https://github.com/r00t-3xp10it/venom/b
 
 **Recomended permissions to search for EoP vulnerabilitys**<br >
 
-    Permissions     icacls    Impact
-    -----------     ------    ------
+    Permissions     icacls    Severity
+    -----------     ------    --------
     FullControl     (F)       Higth
     ReadAndExecute  (RX)      Medium
     Write           (W)       Medium
