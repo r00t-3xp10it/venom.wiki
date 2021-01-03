@@ -110,17 +110,17 @@ The follow screenshot shows **[Sherlock](https://github.com/r00t-3xp10it/venom/b
 
 |Function|Argument|Privileges|Description|Supported|
 |---|---|---|---|---|
+|Get-DllHijack|$null|🚶 UserLand|Scan's for <b><i>DLL's</i></b> prone to hijacking (by @adam kramer)|W (vista\|7\|8\|8.1\|10)|
+
+![dll2](https://user-images.githubusercontent.com/23490060/103481458-145cdb00-4dd3-11eb-8aa0-bdf729f5cbb9.png)<br />
+![dllh](https://user-images.githubusercontent.com/23490060/103481341-46217200-4dd2-11eb-942d-ff9d2c8ee24d.png)<br />
+
+|Function|Argument|Privileges|Description|Supported|
+|---|---|---|---|---|
 |Find-AllVulns|$null|🚶 UserLand|Scan's for <b><i>CVE's</i></b> (EoP) using Sherlock $dATAbASE|W (vista\|7\|8\|8.1\|10)|
 
 ![CVE](https://user-images.githubusercontent.com/23490060/103481386-a31d2800-4dd2-11eb-8af6-953e7c582256.png)<br />
 ![ola2](https://user-images.githubusercontent.com/23490060/103438958-8d6ffd00-4c30-11eb-9ecb-0e9440e95750.png)<br />
-
-|Function|Argument|Privileges|Description|Supported|
-|---|---|---|---|---|
-|Get-DllHijack|$null|🚶 UserLand|Scan's for <b><i>DLL's</i></b> prone to hijacking|W (vista\|7\|8\|8.1\|10)|
-
-![dll2](https://user-images.githubusercontent.com/23490060/103481458-145cdb00-4dd3-11eb-8aa0-bdf729f5cbb9.png)<br />
-![dllh](https://user-images.githubusercontent.com/23490060/103481341-46217200-4dd2-11eb-942d-ff9d2c8ee24d.png)<br />
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/Find-missing-software-patchs%5CPaths-for-privilege-escalation-(windows)#octocat-synopsis)**
 
 <br /><br />
