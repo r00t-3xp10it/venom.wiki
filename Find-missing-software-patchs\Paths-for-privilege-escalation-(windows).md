@@ -210,6 +210,12 @@ Find Weak Services Registry Permissions - BUILTIN\Users:(F)<br />
 
 <br />
 
+Scan's for DLL's Prone to Hijacking
+
+    Get-DllHijack
+
+<br />
+
 Scan's for CVE's (EoP) using Sherlock $dATAbASE
 
     Find-AllVulns
