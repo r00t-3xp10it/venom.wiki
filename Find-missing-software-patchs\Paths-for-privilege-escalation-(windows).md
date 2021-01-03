@@ -114,7 +114,7 @@ The follow screenshot shows **[Sherlock](https://github.com/r00t-3xp10it/venom/b
 
 ![dll2](https://user-images.githubusercontent.com/23490060/103481458-145cdb00-4dd3-11eb-8aa0-bdf729f5cbb9.png)<br />
 ![dllh](https://user-images.githubusercontent.com/23490060/103481341-46217200-4dd2-11eb-942d-ff9d2c8ee24d.png)<br />
-**Remark:** dll_hijack_detect binary might be flag <b><i>'suspicious'</i></b> by Anti-Virus, but it still executes (**`dont send samples to $M`**)<br />
+**Remark:** dll_hijack_detect binary might be flag <b><i>'suspicious'</i></b> by Anti-Virus, but it still executes (**`Just dont send samples to $M`**)<br />
 [**<adamkramer - Detecting dll hijacking on windows>**](https://www.sans.org/blog/detecting-dll-hijacking-on-windows/)<br /><br />
 
 |Function|Argument|Privileges|Description|Supported|
