@@ -110,7 +110,7 @@ The follow screenshot shows **[Sherlock](https://github.com/r00t-3xp10it/venom/b
 
 |Function|Argument|Privileges|Description|Supported|
 |---|---|---|---|---|
-|Get-DllHijack|$null|🚶 UserLand|Scan's for <b><i>DLL's</i></b> prone to hijacking (by @adam kramer)|W (vista\|7\|8\|8.1\|10)|
+|Get-DllHijack|$null|🚶 UserLand|Scan's for <b><i>DLL's</i></b> prone to hijacking (@adamkramer)|W (vista\|7\|8\|8.1\|10)|
 
 ![dll2](https://user-images.githubusercontent.com/23490060/103481458-145cdb00-4dd3-11eb-8aa0-bdf729f5cbb9.png)<br />
 ![dllh](https://user-images.githubusercontent.com/23490060/103481341-46217200-4dd2-11eb-942d-ff9d2c8ee24d.png)<br />
