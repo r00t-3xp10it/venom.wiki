@@ -276,6 +276,7 @@ Wget Download|[Manual download](https://github.com/r00t-3xp10it/venom/blob/maste
      V1.3.1     03/01/2021       Oficial Release      Release Sherlock version v1.3.1                 STABLE    GitHub
 
      v1.3.2     04/01/2021       Get-DllHijack        Corrupted download checks (x86|x64) bugfix      BETA      Gist
+     v1.3.2     04/01/2021       Get-DllHijack        &"$Env:TMP\$ArchiveName.exe" (Ampersand exec)   BETA      Gist
 
 <b><i>Sherlock v1.3.2 [BETA]</i></b> https://gist.github.com/r00t-3xp10it/7438f5b5dcb7fd02f7bf6dcca64959ee
 
