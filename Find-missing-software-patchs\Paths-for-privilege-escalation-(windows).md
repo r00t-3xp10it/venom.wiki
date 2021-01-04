@@ -277,6 +277,7 @@ Wget Download|[Manual download](https://github.com/r00t-3xp10it/venom/blob/maste
      v1.3.2     04/01/2021       Get-DllHijack        Corrupted download checks (x86|x64) bugfix      BETA      Gist
      v1.3.2     04/01/2021       Get-DllHijack        &"$Env:TMP\$ArchiveName.exe" (Ampersand exec)   BETA      Gist
      v1.3.2     04/01/2021       Get-DllHijack        EnvPaths @argument added to Get-DllHijack       BETA      Gist (*)
+     v1.3.2     04/01/2021       Use-AllModules       Run ALL Sherlock enumeration modules            BETA      Gist
 
 **(\*)** Checks if the current <b><i>%PATH%</i></b> has any directories that are <b><i>writeable (W)</i></b> by the current user.<br />
 <b><i>Sherlock v1.3.2 [BETA]</i></b> https://gist.github.com/r00t-3xp10it/7438f5b5dcb7fd02f7bf6dcca64959ee
