@@ -302,7 +302,7 @@ Wget Download|[Manual download](https://github.com/r00t-3xp10it/venom/blob/maste
      v1.3.3     05/01/2021       Use-AllModules       Agressive enumeration @argument added           BETA      Gist
 
 **(\*)** Checks if the current <b><i>%PATH%</i></b> has any directories that are <b><i>writeable (W)</i></b> by the current user.<br />
-<b><i>Sherlock v1.3.2 [BETA]</i></b> https://gist.github.com/r00t-3xp10it/7438f5b5dcb7fd02f7bf6dcca64959ee
+<b><i>Sherlock v1.3.3 [BETA]</i></b> https://gist.github.com/r00t-3xp10it/7438f5b5dcb7fd02f7bf6dcca64959ee
 
 <br /><br />
 
