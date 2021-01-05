@@ -135,7 +135,7 @@ The follow screenshot shows **[Sherlock](https://github.com/r00t-3xp10it/venom/b
 |Use-AllModules|$null|🚶 UserLand|Run <b><i>ALL</i></b> Sherlock enumeration modules|Windows (vista\|7\|8\|8.1\|10)|
 
 ![update1](https://user-images.githubusercontent.com/23490060/103646781-20bb7200-4f52-11eb-9413-7d7ca330405c.png)<br />
-![update3](https://user-images.githubusercontent.com/23490060/103645953-c1109700-4f50-11eb-9435-e5e19bbf04b7.png)<br />
+![update4](https://user-images.githubusercontent.com/23490060/103647030-8dcf0780-4f52-11eb-9e9d-2a3630f4fd3f.png)<br />
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/Find-missing-software-patchs%5CPaths-for-privilege-escalation-(windows)#octocat-synopsis)**
 
 <br /><br />
@@ -238,6 +238,12 @@ Scan's for DLL's Prone to Hijacking
 
 <br />
 
+Finds all %PATH% .DLL hijacking opportunities.
+
+    Get-DllHijack EnvPaths
+
+<br />
+
 Scan's for CVE's (EoP) using Sherlock $dATAbASE
 
     Find-AllVulns
@@ -246,10 +252,9 @@ Scan's for CVE's (EoP) using Sherlock $dATAbASE
 
 Use **ALL** Sherlock Modules at once (**all-functions**)
 
-    Import-Module -Name $Env:TMP\Sherlock.ps1 -Force
-    Get-HotFixs;Get-Rotten;Get-Paths ACL;Get-RegPaths;Find-AllVulns
+    Use-AllModules
 
-Use **ALL** Sherlock Modules at once (**all-function With Arguments**)
+Use **ALL** Sherlock Modules at once (**All-functions With Manual Args User Imputs**)
 
     Get-HotFixs;Get-Rotten;Get-Paths ACL ReadAndExecute BUILTIN\Users;Get-RegPaths BUILTIN\Administrators;Find-AllVulns
 
