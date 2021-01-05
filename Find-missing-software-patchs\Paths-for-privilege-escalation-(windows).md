@@ -149,11 +149,11 @@ The follow screenshot shows **[Sherlock](https://github.com/r00t-3xp10it/venom/b
 
 **Recomended Group Names to search for EoP vulnerabilitys**<br >
 
-    Vulnerable Group Name      Permissions     Sherlock Scan
-    ---------------------      -----------     -------------
-    Everyone                   FullControl     Automatic
-    BUILTIN\Users              FullControl     Manual
-    NT AUTHORITY\INTERACTIVE   FullControl     Manual
+    Vulnerable Group Name      Permissions     Severity     Sherlock Scan
+    ---------------------      -----------     --------     -------------
+    Everyone                   FullControl     Higth        Automatic
+    BUILTIN\Users              FullControl     Medium       Manual
+    NT AUTHORITY\INTERACTIVE   FullControl     Medium       Manual
 
 <br />
 
@@ -162,8 +162,8 @@ The follow screenshot shows **[Sherlock](https://github.com/r00t-3xp10it/venom/b
     Permissions     icacls    Severity    Sherlock Scan
     -----------     ------    --------    -------------
     FullControl     (F)       Higth       Automatic
+    Write           (W)       Higth       Manual
     ReadAndExecute  (RX)      Medium      Manual
-    Write           (W)       Medium      Manual
     Modify          (M)       Medium      Manual
 
 <br /><br />
