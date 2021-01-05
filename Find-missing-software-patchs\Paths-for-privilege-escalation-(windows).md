@@ -271,7 +271,7 @@ Wget Download|[Manual download](https://github.com/r00t-3xp10it/venom/blob/maste
      v1.3.1     02/01/2021       CVE-2020-0986        splWOW64 Local Elevation of Privileges          BETA      Gist
      v1.3.1     02/01/2021       Unquoted services    $_.StartName -ieq 'LocalSystem' filter added    BETA      Gist
      v1.3.1     02/01/2021       Get-DllHijack        Search for dll's prone to hijacking function    BETA      Gist
-     v1.3.1     02/01/2021       $M CVE asign nº      CVE-2020-0986 asigned to CVE-2020-17008         BETA      Gist
+     v1.3.1     02/01/2021       $M CVE assign nº     CVE-2020-0986 assigned to CVE-2020-17008        BETA      Gist
      V1.3.1     03/01/2021       Oficial Release      Released Sherlock version v1.3.1                STABLE    GitHub
 
      v1.3.2     04/01/2021       Get-DllHijack        Corrupted download checks (x86|x64) bugfix      BETA      Gist
