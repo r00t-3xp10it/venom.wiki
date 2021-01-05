@@ -132,7 +132,7 @@ The follow screenshot shows **[Sherlock](https://github.com/r00t-3xp10it/venom/b
 
 |Function|Argument|Privileges|Description|Supported|
 |---|---|---|---|---|
-|Use-AllModules|$null\|Agressive|🚶 UserLand|Run <b><i>ALL</i></b> Sherlock enumeration modules|W (vista\|7\|8\|8.1\|10)|
+|Use-AllModules|$null \| Agressive|🚶 UserLand|Run <b><i>ALL</i></b> Sherlock enumeration modules|W (vista\|7\|8\|8.1\|10)|
 
 ![3](https://user-images.githubusercontent.com/23490060/103666362-7270f600-4f6c-11eb-8030-ae9fa28e506c.png)<br />
 ![update4](https://user-images.githubusercontent.com/23490060/103647030-8dcf0780-4f52-11eb-9e9d-2a3630f4fd3f.png)<br />
