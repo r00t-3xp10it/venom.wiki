@@ -109,6 +109,13 @@ The follow screenshot shows **[Sherlock](https://github.com/r00t-3xp10it/venom/b
 
 |Function|Argument|Privileges|Description|Supported|
 |---|---|---|---|---|
+|Get-DllHijack|EnvPaths|🚶 UserLand|Finds all <b><i>%PATH%</i></b> .DLL hijacking opportunities.|W (vista\|7\|8\|8.1\|10)|
+
+![update2](https://user-images.githubusercontent.com/23490060/103645727-69722b80-4f50-11eb-93ad-e38eb1838d16.png)
+![update3](https://user-images.githubusercontent.com/23490060/103645953-c1109700-4f50-11eb-9435-e5e19bbf04b7.png)
+
+|Function|Argument|Privileges|Description|Supported|
+|---|---|---|---|---|
 |Get-DllHijack|$null|🚶 UserLand|Scan's for <b><i>DLL's</i></b> prone to hijacking (@adamkramer)|W (vista\|7\|8\|8.1\|10)|
 
 ![dll2](https://user-images.githubusercontent.com/23490060/103481458-145cdb00-4dd3-11eb-8aa0-bdf729f5cbb9.png)<br />
