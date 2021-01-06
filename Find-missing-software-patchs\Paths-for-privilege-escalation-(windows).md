@@ -287,7 +287,7 @@ Wget Download|[Manual download](https://github.com/r00t-3xp10it/venom/blob/maste
      -------    -----------      -------------        -----------                                     --------  ----
      v1.3       01/01/2021       Oficial Release      Released sherlock version v1.3                  STABLE    GitHub
 
-     v1.3.1     02/01/2021       CVE-2020-0986        splWOW64 Local Elevation of Privileges          BETA      Gist
+     v1.3.1     02/01/2021       CVE-2020-0986        splWOW64.sys Local Elevation of Privileges      BETA      Gist
      v1.3.1     02/01/2021       Unquoted services    $_.StartName -ieq 'LocalSystem' filter added    BETA      Gist
      v1.3.1     02/01/2021       Get-DllHijack        Search for dll's prone to hijacking function    BETA      Gist
      v1.3.1     02/01/2021       $M CVE assign nº     CVE-2020-0986 assigned to CVE-2020-17008        BETA      Gist
@@ -302,6 +302,7 @@ Wget Download|[Manual download](https://github.com/r00t-3xp10it/venom/blob/maste
      v1.3.3     05/01/2021       Use-AllModules       Agressive enumeration @argument added           BETA      Gist
      v1.3.3     06/01/2021       CVE-2020-25106       SUPREMO (rat) Local Privilege Escalation        BETA      Gist
      v1.3.3     06/01/2021       Get-HotFixs          Windows 8.1 x64 bits HotFix database            BETA      Gist
+     v1.3.3     06/01/2021       CVE-2020-1048        Ualapi.dll Microsoft Spooler Local EoP          BETA      Gist 
 
 **(\*)** Checks if the current <b><i>%PATH%</i></b> has any directories that are <b><i>writeable (W)</i></b> by the current user.<br />
 <b><i>Sherlock v1.3.3 [BETA]</i></b> https://gist.github.com/r00t-3xp10it/7438f5b5dcb7fd02f7bf6dcca64959ee
