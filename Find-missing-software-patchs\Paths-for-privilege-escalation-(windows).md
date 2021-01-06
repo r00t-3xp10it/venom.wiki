@@ -93,7 +93,7 @@ The follow screenshot shows **[Sherlock](https://github.com/r00t-3xp10it/venom/b
 
 |Function|Argument|Privileges|Description|Supported|
 |---|---|---|---|---|
-|Get-Paths|ACL|🚶 UserLand|Search for <b><i>BUILTIN\Users</i></b> GroupName folders|Windows (vista\|7\|8\|8.1\|10)|
+|Get-Paths|ACL|🚶 UserLand|Search for <b><i>BUILTIN\Users</i></b> Group Name folders|Windows (vista\|7\|8\|8.1\|10)|
 
 ![acl](https://user-images.githubusercontent.com/23490060/103434883-56352800-4bff-11eb-8675-55e7f392b809.png)<br />
 ![ju2](https://user-images.githubusercontent.com/23490060/103386145-4fba8980-4af5-11eb-84c3-50d54c38e5cb.png)<br />
@@ -303,7 +303,7 @@ Wget Download|[Manual download](https://github.com/r00t-3xp10it/venom/blob/maste
      v1.3.3     06/01/2021       CVE-2020-25106       SUPREMO (rat) Local Privilege Escalation        BETA      Gist
      v1.3.3     06/01/2021       Get-HotFixs          Windows 8.1 x64 bits HotFix database            BETA      Gist
      v1.3.3     06/01/2021       CVE-2020-1048        Ualapi.dll Microsoft Spooler Local EoP          BETA      Gist
-     v1.3.3     06/02/2021       Use-AllModules       Agressive @argument search for cmdkey creds     BETA      Gist
+     v1.3.3     06/02/2021       Use-AllModules       Agressive @argument searchs for cmdkey creds    BETA      Gist
 
 **(\*)** Checks if the current <b><i>%PATH%</i></b> has any directories that are <b><i>writeable (W)</i></b> by the current user.<br />
 <b><i>Sherlock v1.3.3 [BETA]</i></b> https://gist.github.com/r00t-3xp10it/7438f5b5dcb7fd02f7bf6dcca64959ee
