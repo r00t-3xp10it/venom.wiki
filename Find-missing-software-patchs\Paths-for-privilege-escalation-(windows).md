@@ -156,6 +156,8 @@ The follow screenshot shows **[Sherlock](https://github.com/r00t-3xp10it/venom/b
     BUILTIN\Users              FullControl     Medium       Manual
     NT AUTHORITY\INTERACTIVE   FullControl     Medium       Manual
 
+**Remark:** If used <b><i>Use-AllModules Agressive</i></b> then ALL vulnerable groups will be scanned
+
 <br />
 
 **Recomended permissions to search for EoP vulnerabilitys**<br >
@@ -166,6 +168,8 @@ The follow screenshot shows **[Sherlock](https://github.com/r00t-3xp10it/venom/b
     Write           (W)       Higth       Manual
     ReadAndExecute  (RX)      Medium      Manual
     Modify          (M)       Medium      Manual
+
+**Remark:** If used <b><i>Use-AllModules Agressive</i></b> then Permissions (F) (W) (M) will be scanned.
 
 <br /><br />
 
