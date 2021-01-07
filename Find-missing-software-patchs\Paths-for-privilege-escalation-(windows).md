@@ -156,7 +156,7 @@ The follow screenshot shows **[Sherlock](https://github.com/r00t-3xp10it/venom/b
     BUILTIN\Users              FullControl     Medium       Manual
     NT AUTHORITY\INTERACTIVE   FullControl     Medium       Manual
 
-    Remark: If used 'Use-AllModules Agressive' then ALL vulnerable Group Names will be scanned
+    Remark: If executed 'PS C:\> Use-AllModules Agressive' then ALL vulnerable Group Names will be scanned
 
 <br />
 
@@ -169,7 +169,7 @@ The follow screenshot shows **[Sherlock](https://github.com/r00t-3xp10it/venom/b
     ReadAndExecute  (RX)      Medium      Manual
     Modify          (M)       Medium      Manual
 
-    Remark: If used 'Use-AllModules Agressive' then Permissions (F) (W) (M) will be scanned.
+    Remark: If executed 'PS C:\> Use-AllModules Agressive' then Permissions (F) (W) (M) will be scanned.
 
 <br /><br />
 
