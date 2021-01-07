@@ -301,7 +301,7 @@ Wget Download|[Manual download](https://github.com/r00t-3xp10it/venom/blob/maste
      v1.3.2     04/01/2021       Get-DllHijack        &"$Env:TMP\$ArchiveName.exe" (Ampersand exec)   BETA      Gist
      v1.3.2     04/01/2021       Get-DllHijack        EnvPaths @argument added to Get-DllHijack       BETA      Gist (*)
      v1.3.2     04/01/2021       Use-AllModules       Run ALL Sherlock enumeration modules            BETA      Gist
-     v1.3.2     05/01/2021       Oficial Release      Released Sherlock version v1.3.2                STABLE    GiitHub
+     v1.3.2     05/01/2021       Oficial Release      Released Sherlock version v1.3.2                STABLE    GitHub
 
      v1.3.3     05/01/2021       Use-AllModules       Agressive enumeration @argument added           BETA      Gist
      v1.3.3     06/01/2021       CVE-2020-25106       SUPREMO (rat) Local Privilege Escalation        BETA      Gist
