@@ -269,7 +269,7 @@ Use **ALL** Sherlock Modules at once (**All-functions With Manual Args User Impu
 
 ## :octocat: Download Cmdlet
 
-Wget Download|[Manual download](https://github.com/r00t-3xp10it/venom/blob/master/aux/sherlock.ps1)
+Wget Download|[Manual download](https://github.com/r00t-3xp10it/venom/blob/master/aux/sherlock.ps1) **[STABLE Version]**
 
     wget https://raw.githubusercontent.com/r00t-3xp10it/venom/master/aux/sherlock.ps1
 
@@ -277,7 +277,6 @@ Wget Download|[Manual download](https://github.com/r00t-3xp10it/venom/blob/maste
 
     Get-Help .\Sherlock.ps1 -full
 
-<b><i>Url:</i></b> [CmdLine & Scripts for reverse TCP shell addicts](https://github.com/r00t-3xp10it/venom/wiki/CmdLine-&-Scripts-for-reverse-TCP-shell-addicts)<br />
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/Find-missing-software-patchs%5CPaths-for-privilege-escalation-(windows)#octocat-synopsis)**<br />
 
 <br /><br />
