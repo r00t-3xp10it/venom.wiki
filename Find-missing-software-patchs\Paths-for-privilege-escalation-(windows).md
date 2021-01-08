@@ -95,7 +95,7 @@ The follow screenshot shows **[Sherlock](https://github.com/r00t-3xp10it/venom/b
 |---|---|---|---|---|
 |Get-Paths|BUILTIN\Users|🚶 UserLand|Search for <b><i>BUILTIN\Users</i></b> Group Name folders|Windows (vista\|7\|8\|8.1\|10)|
 
-![acl](https://user-images.githubusercontent.com/23490060/103434883-56352800-4bff-11eb-8675-55e7f392b809.png)<br />
+![un3](https://user-images.githubusercontent.com/23490060/104009006-3cb55280-51a2-11eb-9dab-3233fd6250c7.png)<br />
 ![ju2](https://user-images.githubusercontent.com/23490060/103386145-4fba8980-4af5-11eb-84c3-50d54c38e5cb.png)<br />
 [**<travisaltman - EoP by weak service permissions>**](http://travisaltman.com/windows-privilege-escalation-via-weak-service-permissions/)<br /><br />
 
