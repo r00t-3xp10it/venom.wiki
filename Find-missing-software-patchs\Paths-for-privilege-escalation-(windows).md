@@ -200,27 +200,27 @@ Find Rotten Potato vulnerable settings
 
 Find Unquoted service vuln paths
 
-    Get-Paths
+    Get-Unquoted
 
 <br />
 
 Find folders with Everyone:(F) permissions
 
-    Get-Paths ACL
+    Get-Paths
 
 <br />
 
 Find folders with Everyone:(ReadAndExecute) permissions<br />
-<i>SYNTAX : Get-Paths ACL **\<FileSystemRights\>**</i>
+<i>SYNTAX : Get-Paths **\<FileSystemRights\>**</i>
 
-    Get-Paths ACL ReadAndExecute
+    Get-Paths ReadAndExecute
 
 <br />
 
 Find folders with BUILTIN\Users:(FullControl) permissions<br />
-<i>SYNTAX : Get-Paths ACL **\<FileSystemRights\>** **\<IdentityReference\>**</i>
+<i>SYNTAX : Get-Paths **\<FileSystemRights\>** **\<IdentityReference\>**</i>
 
-    Get-Paths ACL FullControl BUILTIN\Users
+    Get-Paths FullControl BUILTIN\Users
 
 <br />
 
