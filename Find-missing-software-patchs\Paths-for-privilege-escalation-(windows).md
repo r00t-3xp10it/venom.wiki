@@ -309,6 +309,7 @@ Wget Download|[Manual download](https://github.com/r00t-3xp10it/venom/blob/maste
      v1.3.3     06/01/2021       CVE-2020-1048        Ualapi.dll Microsoft Spooler Local EoP          BETA      Gist
      v1.3.3     06/02/2021       Use-AllModules       Agressive @argument searchs for cmdkey creds    BETA      Gist
      v1.3.3     08/01/2021       CVE-2020-5752        Bypassing Anti-Virus amsi string detection      BETA      Gist
+     v1.3.3     08/01/2021       Oficial Release      Released Sherlock version v1.3.3                STABLE    GitHub
 
 **(\*)** Checks if the current <b><i>%PATH%</i></b> has any directories that are <b><i>writeable (W)</i></b> by the current user.<br />
 <b><i>Sherlock v1.3.3 [BETA]</i></b> https://gist.github.com/r00t-3xp10it/7438f5b5dcb7fd02f7bf6dcca64959ee
