@@ -77,23 +77,23 @@ The follow screenshot shows **[Sherlock](https://github.com/r00t-3xp10it/venom/b
 
 |Function|Argument|Privileges|Description|Supported|
 |---|---|---|---|---|
-|Get-Paths|$null|🚶 UserLand|Find <b><i>Unquoted</i></b> service vuln paths (EoP)|Windows ( vista \| 7 \| 8 \| 8.1 \| 10 )|
+|Get-Unquoted|$null|🚶 UserLand|Find <b><i>Unquoted</i></b> service vuln paths (EoP)|Windows ( vista \| 7 \| 8 \| 8.1 \| 10 )|
 
-![kb2](https://user-images.githubusercontent.com/23490060/103318865-993ca300-4a27-11eb-8459-5b123a5deb01.png)<br />
-![oki2](https://user-images.githubusercontent.com/23490060/103299968-b22c6080-49f5-11eb-975b-fcdd58e67252.png)<br />
+![un2](https://user-images.githubusercontent.com/23490060/104008589-87829a80-51a1-11eb-9d3b-ee74cbf1ef4e.png)<br />
+![un](https://user-images.githubusercontent.com/23490060/104008274-21961300-51a1-11eb-99cb-abb4fe7bd070.png)<br />
 [**<pentestlab - unquoted service path>**](https://pentestlab.blog/2017/03/09/unquoted-service-path/)<br /><br />
 
 |Function|Argument|Privileges|Description|Supported|
 |---|---|---|---|---|
-|Get-Paths|ACL|🚶 UserLand|Search for folders with <b><i>Everyone:(F)</i></b> permissions|Windows (vista\|7\|8\|8.1\|10)|
+|Get-Paths|$null|🚶 UserLand|Search for folders with <b><i>Everyone:(F)</i></b> permissions|Windows (vista\|7\|8\|8.1\|10)|
 
-![kb3](https://user-images.githubusercontent.com/23490060/103319079-66df7580-4a28-11eb-863f-55f870172b4a.png)<br />
+![paths1](https://user-images.githubusercontent.com/23490060/104008762-cc0e3600-51a1-11eb-8e0e-c24c2d65ea05.png)<br />
 ![final1](https://user-images.githubusercontent.com/23490060/103425675-db8eed00-4bab-11eb-865b-3d8825cc8004.png)<br />
 [**<travisaltman - EoP by weak service permissions>**](http://travisaltman.com/windows-privilege-escalation-via-weak-service-permissions/)<br /><br />
 
 |Function|Argument|Privileges|Description|Supported|
 |---|---|---|---|---|
-|Get-Paths|ACL|🚶 UserLand|Search for <b><i>BUILTIN\Users</i></b> Group Name folders|Windows (vista\|7\|8\|8.1\|10)|
+|Get-Paths|BUILTIN\Users|🚶 UserLand|Search for <b><i>BUILTIN\Users</i></b> Group Name folders|Windows (vista\|7\|8\|8.1\|10)|
 
 ![acl](https://user-images.githubusercontent.com/23490060/103434883-56352800-4bff-11eb-8675-55e7f392b809.png)<br />
 ![ju2](https://user-images.githubusercontent.com/23490060/103386145-4fba8980-4af5-11eb-84c3-50d54c38e5cb.png)<br />
