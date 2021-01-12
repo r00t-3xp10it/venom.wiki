@@ -261,7 +261,7 @@ Use **ALL** Sherlock Modules at once (**all-functions**)
 
 Use **ALL** Sherlock Modules at once (**All-functions With Manual Args User Imputs**)
 
-    Get-HotFixs;Get-Rotten;Get-Paths ACL ReadAndExecute BUILTIN\Users;Get-RegPaths BUILTIN\Administrators;Find-AllVulns
+    Get-HotFixs;Get-Rotten;Get-Paths ReadAndExecute BUILTIN\Users;Get-RegPaths BUILTIN\Administrators;Find-AllVulns
 
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/Find-missing-software-patchs%5CPaths-for-privilege-escalation-(windows)#octocat-synopsis)**<br />
 
