@@ -347,11 +347,11 @@ FullRecon @argument will auto-detect target host Group Names in diferent languag
      v1.3.2     04/01/2021       Use-AllModules       Run ALL Sherlock enumeration modules            BETA      Gist
      v1.3.2     05/01/2021       Oficial Release      Released Sherlock version v1.3.2                STABLE    GitHub
 
-     v1.3.3     05/01/2021       Use-AllModules       Agressive enumeration @argument added           BETA      Gist
+     v1.3.3     05/01/2021       Use-AllModules       FullRecon enumeration @argument added           BETA      Gist
      v1.3.3     06/01/2021       CVE-2020-25106       SUPREMO (rat) Local Privilege Escalation        BETA      Gist
      v1.3.3     06/01/2021       Get-HotFixs          Windows 8.1 x64 bits HotFix database            BETA      Gist
      v1.3.3     06/01/2021       CVE-2020-1048        Ualapi.dll Microsoft Spooler Local EoP          BETA      Gist
-     v1.3.3     06/02/2021       Use-AllModules       Agressive @argument searchs for cmdkey creds    BETA      Gist
+     v1.3.3     06/02/2021       Use-AllModules       FullRecon @argument searchs for cmdkey creds    BETA      Gist
      v1.3.3     08/01/2021       CVE-2020-5752        Bypassing Anti-Virus amsi string detection      BETA      Gist
      v1.3.3     08/01/2021       Oficial Release      Released Sherlock version v1.3.3                STABLE    GitHub
 
