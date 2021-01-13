@@ -200,6 +200,12 @@ Import Module<br />
 
 <br />
 
+List allGroup Names available<br />
+
+    Get-GroupNames
+
+<br />
+
 Find missing KB (HotFix) patches
 
     Get-HotFixs
