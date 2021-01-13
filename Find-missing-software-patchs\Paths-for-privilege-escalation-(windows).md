@@ -336,6 +336,7 @@ Wget Download|[Manual download](https://github.com/r00t-3xp10it/venom/blob/maste
 
      v1.3.4     12/01/2021     Get-ModifiableRegPaths new EoP scan technic added to Sherlock          BETA      Gist
      v1.3.4     13/01/2021       Get-GroupNames       List ALL Group Names Available                  BETA      Gist
+     v1.3.4     13/01/2021       Get-HotFixs          Windows 10 x64 bits KB list update              BETA      Gist
 
 **(\*)** Checks if the current <b><i>%PATH%</i></b> has any directories that are <b><i>writeable (W)</i></b> by the current user.<br />
 <b><i>Sherlock v1.3.4 [BETA]</i></b> https://gist.github.com/r00t-3xp10it/7438f5b5dcb7fd02f7bf6dcca64959ee
