@@ -291,6 +291,15 @@ Wget Download|[Manual download](https://github.com/r00t-3xp10it/venom/blob/maste
 
     Get-Help .\Sherlock.ps1 -full
 
+## :octocat: Import Module
+<i>SYNTAX : Import-Module -Name **\<Absoluct-Path\>** -Force</i>
+
+    Import-Module -Name $Env:TMP\Sherlock.ps1 -Force
+
+## :octocat: Use-AllModules (FullRecon)
+
+    Use-AllModules FullRecon
+
 **[^] - [Jump to Top](https://github.com/r00t-3xp10it/venom/wiki/Find-missing-software-patchs%5CPaths-for-privilege-escalation-(windows)#octocat-synopsis)**<br />
 
 <br /><br />
