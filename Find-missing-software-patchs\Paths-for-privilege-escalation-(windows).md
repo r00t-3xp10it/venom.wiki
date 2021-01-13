@@ -115,7 +115,7 @@ The follow screenshot shows **[Sherlock](https://github.com/r00t-3xp10it/venom/b
 
 |Function|Argument|Privileges|Description|Supported|
 |---|---|---|---|---|
-|Get-ModifiableRegPaths|$null|🚶 UserLand|Srv registry keys with User:(M)|W ( vista \| 7 \| 8 \| 8.1 \| 10 )|
+|Get-ModifiableRegPaths|$null|🚶 UserLand|Find Srv registry keys with User:(M)|W ( vista \| 7 \| 8 \| 8.1 \| 10 )|
 
 ![mp](https://user-images.githubusercontent.com/23490060/104443814-cee89c80-558e-11eb-81b0-a07dc78cdc23.png)<br />
 ![mp2](https://user-images.githubusercontent.com/23490060/104444123-44546d00-558f-11eb-86d2-3434ddae21ba.png)<br />
