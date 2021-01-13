@@ -298,7 +298,8 @@ Wget Download|[Manual download](https://github.com/r00t-3xp10it/venom/blob/maste
 
 ### Use-AllModules (FullRecon)
 <b><i>Remark:</i></b> FullRecon @argument scans for: **`Everyone`**, **`BUILTIN\Users`**, **`NT AUTHORITY\INTERACTIVE`** Group Names<br />
-and **`FullControl(F)`**, **`Write(W)`**, **`Modify(M)`** Permissions recursive of $Env:PROGRAMFILES|PROGRAMFILES(x86) folders
+and **`FullControl(F)`**, **`Write(W)`**, **`Modify(M)`** Permissions recursive of $Env:PROGRAMFILES|PROGRAMFILES(x86) folders.<br />
+FullRecon @argument will auto-detect target host Group Names in diferent languages ( English, Portuguese ,France ,Germany ,Etc .. )
 
     Use-AllModules FullRecon
 
