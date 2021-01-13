@@ -297,8 +297,8 @@ Wget Download|[Manual download](https://github.com/r00t-3xp10it/venom/blob/maste
     Import-Module -Name $Env:TMP\Sherlock.ps1 -Force
 
 ## :octocat: Use-AllModules (FullRecon)
-<b><i>Remark:</i></b> FullRecon @argument scans: **`Everyone, BUILTIN\Users, NT AUTHORITY\INTERACTIVE`** Group Names<br />
-and **`FullControl(F), Write(W), Modify(M)`** Permissions recursive of $Env:PROGRAMFILES|PROGRAMFILES(x86) folders
+<b><i>Remark:</i></b> FullRecon @argument scans: **`Everyone`**, **`BUILTIN\Users`**, **`NT AUTHORITY\INTERACTIVE`** Group Names<br />
+and **`FullControl(F)`**, **`Write(W)`**, **`Modify(M)`** Permissions recursive of $Env:PROGRAMFILES|PROGRAMFILES(x86) folders
 
     Use-AllModules FullRecon
 
