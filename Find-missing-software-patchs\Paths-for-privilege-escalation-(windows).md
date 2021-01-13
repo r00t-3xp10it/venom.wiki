@@ -133,7 +133,7 @@ The follow screenshot shows **[Sherlock](https://github.com/r00t-3xp10it/venom/b
 |Function|Argument|Privileges|Description|Supported|
 |---|---|---|---|---|
 |Use-AllModules|$null|🚶 UserLand|Run <b><i>ALL</i></b> Sherlock enumeration modules|W (vista\|7\|8\|8.1\|10)|
-|Use-AllModules|Agressive|🚶 UserLand|Run Sherlock <b><i>Agressive</i></b> enumeration modules|W (vista\|7\|8\|8.1\|10)|
+|Use-AllModules|FullRecon|🚶 UserLand|Run Sherlock <b><i>FullRecon</i></b> enumeration modules|W (vista\|7\|8\|8.1\|10)|
 
 ![3](https://user-images.githubusercontent.com/23490060/103666362-7270f600-4f6c-11eb-8030-ae9fa28e506c.png)<br />
 ![update4](https://user-images.githubusercontent.com/23490060/103647030-8dcf0780-4f52-11eb-9e9d-2a3630f4fd3f.png)<br />
@@ -156,7 +156,7 @@ The follow screenshot shows **[Sherlock](https://github.com/r00t-3xp10it/venom/b
     BUILTIN\Users              FullControl     Medium       Manual
     NT AUTHORITY\INTERACTIVE   FullControl     Medium       Manual
 
-    Remark: If executed 'PS C:\> Use-AllModules Agressive' then ALL vulnerable Group Names will be scanned
+    Remark: If executed 'PS C:\> Use-AllModules FullRecon' then ALL vulnerable Group Names will be scanned
 
 <br />
 
@@ -169,7 +169,7 @@ The follow screenshot shows **[Sherlock](https://github.com/r00t-3xp10it/venom/b
     ReadAndExecute  (RX)      Medium      Manual
     Modify          (M)       Medium      Manual
 
-    Remark: If executed 'PS C:\> Use-AllModules Agressive' then Permissions (F) (W) (M) will be scanned.
+    Remark: If executed 'PS C:\> Use-AllModules FullRecon' then Permissions (F) (W) (M) will be scanned.
 
 <br /><br />
 
