@@ -287,16 +287,16 @@ Wget Download|[Manual download](https://github.com/r00t-3xp10it/venom/blob/maste
 
     wget https://raw.githubusercontent.com/r00t-3xp10it/venom/master/aux/sherlock.ps1
 
-## :octocat: Get-Help Cmdlet
+### Get-Help Cmdlet
 
     Get-Help .\Sherlock.ps1 -full
 
-## :octocat: Import Module
+### Import Module
 <i>SYNTAX : Import-Module -Name **\<Absoluct-Path\>** -Force</i>
 
     Import-Module -Name $Env:TMP\Sherlock.ps1 -Force
 
-## :octocat: Use-AllModules (FullRecon)
+### Use-AllModules (FullRecon)
 <b><i>Remark:</i></b> FullRecon @argument scans for: **`Everyone`**, **`BUILTIN\Users`**, **`NT AUTHORITY\INTERACTIVE`** Group Names<br />
 and **`FullControl(F)`**, **`Write(W)`**, **`Modify(M)`** Permissions recursive of $Env:PROGRAMFILES|PROGRAMFILES(x86) folders
 
