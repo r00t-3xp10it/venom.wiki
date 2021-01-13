@@ -115,6 +115,14 @@ The follow screenshot shows **[Sherlock](https://github.com/r00t-3xp10it/venom/b
 
 |Function|Argument|Privileges|Description|Supported|
 |---|---|---|---|---|
+|Get-ModifiableRegPaths|$null|🚶 UserLand|Checks the permissions of a given registry key Everyone:(W)|Windows ( vista \| 7 \| 8 \| 8.1 \| 10 )|
+
+![mp](https://user-images.githubusercontent.com/23490060/104443814-cee89c80-558e-11eb-81b0-a07dc78cdc23.png)<br />
+![mp2](https://user-images.githubusercontent.com/23490060/104444123-44546d00-558f-11eb-86d2-3434ddae21ba.png)<br />
+[**<travisaltman - EoP by weak service permissions>**](http://travisaltman.com/windows-privilege-escalation-via-weak-service-permissions/)<br /><br />
+
+|Function|Argument|Privileges|Description|Supported|
+|---|---|---|---|---|
 |Get-DllHijack|EnvPaths|🚶 UserLand|Finds all <b><i>%PATH%</i></b> .DLL hijacking opportunities.|W (vista\|7\|8\|8.1\|10)|
 
 ![update2](https://user-images.githubusercontent.com/23490060/103645727-69722b80-4f50-11eb-93ad-e38eb1838d16.png)
