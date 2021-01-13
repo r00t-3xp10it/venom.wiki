@@ -289,20 +289,20 @@ Wget Download|[Manual download](https://github.com/r00t-3xp10it/venom/blob/maste
 
 <br />
 
-### Get-Help Cmdlet
+<b><i>Get-Help Cmdlet</i></b>
 
     Get-Help .\Sherlock.ps1 -full
 
 <br />
 
-### Import Module
+<b><i>Import Module</i></b>
 <i>SYNTAX : Import-Module -Name **\<Absoluct-Path\>** -Force</i>
 
     Import-Module -Name $Env:TMP\Sherlock.ps1 -Force
 
 <br />
 
-### Use-AllModules (FullRecon)
+<b><i>Use-AllModules (FullRecon)</i></b>
 <b><i>Remark:</i></b> FullRecon @argument scans for: **`Everyone`**, **`BUILTIN\Users`**, **`NT AUTHORITY\INTERACTIVE`** Group Names<br />
 and **`FullControl(F)`**, **`Write(W)`**, **`Modify(M)`** Permissions recursive of $Env:PROGRAMFILES|PROGRAMFILES(x86) folders.<br />
 FullRecon @argument will auto-detect target host Group Names in diferent languages ( English, Portuguese ,France ,Etc .. )
