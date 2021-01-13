@@ -295,7 +295,7 @@ Wget Download|[Manual download](https://github.com/r00t-3xp10it/venom/blob/maste
 
 <br />
 
-<b><i>Import Module</i></b><br />
+<b><i>Import Module</i></b> **[Mandatory]**<br />
 <i>SYNTAX : Import-Module -Name **\<Absoluct-Path\>** -Force</i>
 
     Import-Module -Name $Env:TMP\Sherlock.ps1 -Force
