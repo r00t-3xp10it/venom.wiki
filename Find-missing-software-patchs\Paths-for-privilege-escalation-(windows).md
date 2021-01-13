@@ -257,6 +257,12 @@ Find Weak Services Registry Permissions - BUILTIN\Users:(F)<br />
 
 <br />
 
+Checks the permissions of registry keys and returns the ones that the current user can modify.<br />
+
+    Get-ModifiableRegPaths
+
+<br />
+
 Scan's for DLL's Prone to Hijacking
 
     Get-DllHijack
