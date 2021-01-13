@@ -69,6 +69,12 @@ The follow screenshot shows **[Sherlock](https://github.com/r00t-3xp10it/venom/b
 
 |Function|Argument|Privileges|Description|Supported|
 |---|---|---|---|---|
+|Get-GroupNames|$null|🚶 UserLand|List ALL Group Names Available|Windows ( vista \| 7 \| 8 \| 8.1 \| 10 )|
+
+![gr1](https://user-images.githubusercontent.com/23490060/104442895-a14f2380-558d-11eb-8633-3cdb574eed55.png)<br />
+
+|Function|Argument|Privileges|Description|Supported|
+|---|---|---|---|---|
 |Get-Rotten|$null|🚶 UserLand|Find <b><i>Rotten Potato</i></b> vuln settings (EoP)|Windows ( vista \| 7 \| 8 \| 8.1 \| 10 )|
 
 ![fs1](https://user-images.githubusercontent.com/23490060/103370915-00109980-4ac6-11eb-9b2d-155b03dfe5d5.png)<br />
@@ -311,7 +317,8 @@ Wget Download|[Manual download](https://github.com/r00t-3xp10it/venom/blob/maste
      v1.3.3     08/01/2021       CVE-2020-5752        Bypassing Anti-Virus amsi string detection      BETA      Gist
      v1.3.3     08/01/2021       Oficial Release      Released Sherlock version v1.3.3                STABLE    GitHub
 
-     v1.3.4     12/01/2021       Get-ModifiableRegPaths new EoP scan technic added to Sherlock        BETA      Gist
+     v1.3.4     12/01/2021     Get-ModifiableRegPaths new EoP scan technic added to Sherlock          BETA      Gist
+     v1.3.4     13/01/2021       Get-GroupNames       List ALL Group Names Available                  BETA      Gist
 
 **(\*)** Checks if the current <b><i>%PATH%</i></b> has any directories that are <b><i>writeable (W)</i></b> by the current user.<br />
 <b><i>Sherlock v1.3.4 [BETA]</i></b> https://gist.github.com/r00t-3xp10it/7438f5b5dcb7fd02f7bf6dcca64959ee
