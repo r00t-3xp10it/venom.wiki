@@ -141,8 +141,8 @@ The follow screenshot shows **[Sherlock](https://github.com/r00t-3xp10it/venom/b
 |---|---|---|---|---|
 |Find-AllVulns|$null|🚶 UserLand|Scan's for <b><i>CVE's</i></b> (EoP) using Sherlock $dATAbASE|W (vista\|7\|8\|8.1\|10)|
 
-![hotfixs](https://user-images.githubusercontent.com/23490060/104404572-dd18c780-5552-11eb-92fa-ff4918a8d36b.png)<br />
-![ola2](https://user-images.githubusercontent.com/23490060/103438958-8d6ffd00-4c30-11eb-9ecb-0e9440e95750.png)<br />
+![h1](https://user-images.githubusercontent.com/23490060/104481756-0d498000-55be-11eb-8f52-2a5efaf44c3f.png)<br />
+![h2](https://user-images.githubusercontent.com/23490060/104481767-120e3400-55be-11eb-804e-832f88c5f723.png)<br />
 
 |Function|Argument|Privileges|Description|Supported|
 |---|---|---|---|---|
