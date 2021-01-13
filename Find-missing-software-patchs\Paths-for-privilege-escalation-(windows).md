@@ -287,14 +287,20 @@ Wget Download|[Manual download](https://github.com/r00t-3xp10it/venom/blob/maste
 
     wget https://raw.githubusercontent.com/r00t-3xp10it/venom/master/aux/sherlock.ps1
 
+<br />
+
 ### Get-Help Cmdlet
 
     Get-Help .\Sherlock.ps1 -full
+
+<br />
 
 ### Import Module
 <i>SYNTAX : Import-Module -Name **\<Absoluct-Path\>** -Force</i>
 
     Import-Module -Name $Env:TMP\Sherlock.ps1 -Force
+
+<br />
 
 ### Use-AllModules (FullRecon)
 <b><i>Remark:</i></b> FullRecon @argument scans for: **`Everyone`**, **`BUILTIN\Users`**, **`NT AUTHORITY\INTERACTIVE`** Group Names<br />
