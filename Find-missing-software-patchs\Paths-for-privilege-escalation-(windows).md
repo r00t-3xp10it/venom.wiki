@@ -358,6 +358,7 @@ FullRecon @argument will auto-detect target host Group Names in diferent languag
      v1.3.4     13/01/2021       Get-GroupNames       List ALL Group Names Available                  BETA      Gist
      v1.3.4     13/01/2021       Get-HotFixs          Windows 10 x64 bits KB list update              BETA      Gist
      v1.3.4     13/01/2021       CVE-2021-1642        AppX Deployment Service (AppXSVC) EoP           BETA      Gist
+     v1.3.4     15/01/2021       Oficial Release      Released Sherlock version v1.3.4                STABLE    GitHub
 
 **(\*)** Checks if the current <b><i>%PATH%</i></b> has any directories that are <b><i>writeable (W)</i></b> by the current user.<br />
 <b><i>Sherlock v1.3.4 [BETA]</i></b> https://gist.github.com/r00t-3xp10it/7438f5b5dcb7fd02f7bf6dcca64959ee
