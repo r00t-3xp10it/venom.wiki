@@ -680,9 +680,17 @@
 
 |Description|Privileges|Interpreter|
 |---|---|---|
-|Disable PowerShell command logging|🚶 UserLand|powershell|
+|Disable PowerShell command logging for current session (open shell)|🚶 UserLand|powershell|
 
     Set-PSReadlineOption –HistorySaveStyle SaveNothing
+
+<br /><br />
+
+|Description|Privileges|Interpreter|
+|---|---|---|
+|List Powershell Options|🚶 UserLand|powershell|
+
+    Get-PSReadlineOption
 
 <br /><br />
 
