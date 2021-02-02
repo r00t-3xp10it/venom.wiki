@@ -58,6 +58,14 @@
 
 <br /><br />
 
+|Description|Privileges|Interpreter|
+|---|---|---|
+|Get current process PID|🚶 UserLand|powershell|
+
+    (Get-Process -PID $PID).Id
+
+<br /><br />
+
 |Description|Privileges|Interpreter|Storage|
 |---|---|---|---|
 |Capture desktop screenshot and save to TMP (FileLess)|🚶 UserLand|powershell|FileLess + $Env:TMP (screenshots)|
