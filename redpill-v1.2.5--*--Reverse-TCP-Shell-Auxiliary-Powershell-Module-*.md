@@ -198,7 +198,7 @@ The goal is to have a similar meterpreter experience in our reverse tcp shell co
 |Name|Function|OS Flavor|
 |---|---|---|
 |<b><i>@youhacker55|For All the help Debugging this cmdlet (Testing BETA version)|Windows 7 x64bits</b>|
-|<b><i>@Shanty_Damayanti|For All the help Debugging this cmdlet (amsi string detection bypass)|Windows 10 x64bits</b>|
+|<b><i>@Shanty_Damayanti|For All the help Debugging this cmdlet (amsi string detection bypasses)|Windows 10 x64bits</b>|
 
 <br />
 
