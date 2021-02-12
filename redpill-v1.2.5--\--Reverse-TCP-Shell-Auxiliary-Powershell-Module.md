@@ -16,12 +16,12 @@ The goal is to have a similar meterpreter experience in our reverse tcp shell co
 
 <br />
 
-|Folder Name|Description|
-|---|---|
-|Bin|Contains redpill main script auxiliarys|
-|Bypass|Contains some bypass scripts|
-|modules|Contains PS modules|
-|utils|Contains PS utils|
+|Folder Name|Description|Notes|
+|---|---|---|
+|Bin|Contains redpill main script auxiliarys|...|
+|Bypass|Contains some bypass scripts|...|
+|modules|Contains PS modules|...|
+|utils|Contains PS utils|...|
 
 <br />
 
