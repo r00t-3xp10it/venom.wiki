@@ -7,18 +7,15 @@
 
 <br />
 
-The redpill project aims to assist reverse tcp shells in post-exploration tasks.
-Often in redteam engagements we need to use unconventional ways to access target
-system, such as reverse tcp shells (not metasploit) in order to bypass the defenses
-implemented by the system administrator. After the first stage was successful compleated
-we face another problem: "I have (shell) access to the target system, and now what can I do?".
+The redpill project aims to assist reverse tcp shells in post-exploration tasks. Often in redteam engagements we need to<br />
+use unconventional ways to access target system, such as reverse tcp shells (not metasploit) in order to bypass the defenses<br />
+implemented by the system administrator. After the first stage was successful compleated we face another problem:<br />
+"I have (shell) access to the target system, and now what can I do with it?".<br />
 
- 
-This project consists of several PowerShell scripts that perform different post-exploitation
-functions and the main script redpill.ps1 that is work its to download / configure / execute
-the PS aux scripts (user selection) contained in this repository.
+This project consists of several PowerShell scripts that perform different post-exploitation functions and the main script redpill.ps1<br />
+that is main work its to download / configure / execute the PS aux scripts (user selection) contained in this repository.<br />
 
-The goal is to have a similar meterpreter experience in our reverse tcp shell prompt.
+The goal is to have a similar meterpreter experience in our reverse tcp shell prompts.
 
 <br />
 
