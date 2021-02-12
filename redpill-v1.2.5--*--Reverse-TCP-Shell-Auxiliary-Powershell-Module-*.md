@@ -14,7 +14,7 @@ redpill.ps1 that is main work its to download/config/execute the PS scripts (use
 
 The goal is to have a similar meterpreter experience in our reverse tcp shell prompts.<br />
 
-<br /><br />
+<br />
 
 |Folder Name|Description|
 |---|---|
@@ -189,11 +189,11 @@ The goal is to have a similar meterpreter experience in our reverse tcp shell pr
 
 <br />
 
-### Video Tutorials
+## :octocat: Video Tutorials
 
 <br />
 
-### Acknowledgments
+## :octocat: Acknowledgments
 
 |Name|Function|OS Flavor|
 |---|---|---|
