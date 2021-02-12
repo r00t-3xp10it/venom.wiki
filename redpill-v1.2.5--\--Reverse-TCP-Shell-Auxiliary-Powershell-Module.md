@@ -77,7 +77,7 @@ The goal is to have a similar meterpreter experience in our reverse tcp shell pr
      Syntax : .\redpill.ps1 -Help [ Parameter Name ]
      Example: .\redpill.ps1 -Help WifiPasswords
 
-![help3](https://user-images.githubusercontent.com/23490060/106375945-91ef1900-6388-11eb-8141-eb7efbd32bcf.png)
+![Parametershelp](https://user-images.githubusercontent.com/23490060/107767610-1e0c2380-6d2d-11eb-946e-ce4988087dca.png)
 
 </details>
 
