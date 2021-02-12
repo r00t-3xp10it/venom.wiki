@@ -3,7 +3,7 @@
 
 <br />
 
-### Description
+## :octocat: Description
 The redpill project aims to assist reverse tcp shells in post-exploration tasks. Often in redteam engagements we need<br />
 to use unconventional ways to access target system, such as reverse tcp shells (not metasploit) in order to bypass the<br />
 defenses implemented by the system administrator. After the first stage was successful compleated we face another<br />
