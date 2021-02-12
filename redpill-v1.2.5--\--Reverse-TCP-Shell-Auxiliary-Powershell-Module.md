@@ -18,10 +18,10 @@ The goal is to have a similar meterpreter experience in our reverse tcp shell pr
 
 |Folder Name|Description|Notes|
 |---|---|---|
-|Bin|Contains redpill main script auxiliarys|...|
-|Bypass|Contains some bypass scripts|...|
+|Bin|Contains redpill main script modules|...|
+|Bypass|Contains some bypass scripts|Manual Execution required|
 |modules|Contains PS modules|...|
-|utils|Contains PS utils|...|
+|utils|Contains PS utils|Convert BAT\|PS1 scripts to binary.EXE|
 
 <br />
 
