@@ -18,9 +18,9 @@ The goal is to have a similar meterpreter experience in our reverse tcp shell pr
 
 |Folder Name|Description|Notes|
 |---|---|---|
-|Bin|Contains redpill main script modules|...|
+|Bin|Contains redpill main script modules|Sysinfo\|GetConnections\|etc.|
 |Bypass|Contains some bypass scripts|Manual Execution required|
-|modules|Contains PS modules|...|
+|modules|Contains PS modules|Sherlock\|CredsPhish\|StartWebServer\|etc.|
 |utils|Contains PS utils|Convert BAT\|PS1 scripts to binary.EXE|
 
 <br />
