@@ -94,7 +94,7 @@ The goal is to have a similar meterpreter experience in our reverse tcp shell co
 
 <br />
 
-1º - Download CmdLet from venom GitHub repository to <b><i>'Local Disk'</i></b>
+1º - Download CmdLet from GitHub repository to <b><i>'Local Disk'</i></b>
 
         PS C:\> iwr -Uri https://raw.githubusercontent.com/r00t-3xp10it/redpill/bin/redpill.ps1 -OutFile $env:TMP\redpill.ps1
 
