@@ -120,7 +120,7 @@ The goal is to have a similar meterpreter experience in our reverse tcp shell pr
 
      PS C:\> .\redpill.ps1 -Help Parameters
 
-![help5](https://user-images.githubusercontent.com/23490060/106393307-41120b80-63ee-11eb-98f7-e4725a523e49.png)
+![menu](https://user-images.githubusercontent.com/23490060/107781666-0c804700-6d40-11eb-9fbc-4826705534e5.png)
 
 <br />
 
