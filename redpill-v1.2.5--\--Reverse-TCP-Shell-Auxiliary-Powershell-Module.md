@@ -96,7 +96,7 @@ The goal is to have a similar meterpreter experience in our reverse tcp shell pr
 
 1º - Download CmdLet from GitHub repository to <b><i>'Local Disk'</i></b>
 
-        PS C:\> iwr -Uri https://raw.githubusercontent.com/r00t-3xp10it/redpill/bin/redpill.ps1 -OutFile redpill.ps1
+        PS C:\> iwr -Uri https://raw.githubusercontent.com/r00t-3xp10it/redpill/redpill.ps1 -OutFile redpill.ps1
 
 <br />
 
@@ -112,7 +112,7 @@ The goal is to have a similar meterpreter experience in our reverse tcp shell pr
 
      PS C:\> cd C:\Users\pedro\Desktop
 
-![help2](https://user-images.githubusercontent.com/23490060/106375735-ba761380-6386-11eb-9c8b-695bac0cc932.png)
+![redpillpath](https://user-images.githubusercontent.com/23490060/107781146-76e4b780-6d3f-11eb-9a41-de1163086c70.png)
 
 <br />
 
@@ -158,7 +158,7 @@ The goal is to have a similar meterpreter experience in our reverse tcp shell pr
 
 <br />
 
-![help5](https://user-images.githubusercontent.com/23490060/106393307-41120b80-63ee-11eb-98f7-e4725a523e49.png)
+![Parametershelp](https://user-images.githubusercontent.com/23490060/107767610-1e0c2380-6d2d-11eb-946e-ce4988087dca.png)
 
 <br />
 
@@ -174,7 +174,7 @@ The goal is to have a similar meterpreter experience in our reverse tcp shell pr
 
      [SKYNET] C:\Users\pedro\AppData\Local\Temp> powershell -File redpill.ps1 -WifiPasswords Dump
 
-![help4](https://user-images.githubusercontent.com/23490060/106376060-73d5e880-6389-11eb-9e2f-5d66c18fbd43.png)
+![wifidump](https://user-images.githubusercontent.com/23490060/107768059-c7531980-6d2d-11eb-9f2a-2e2f2e649f56.png)
 
 </details>
 
@@ -183,7 +183,7 @@ The goal is to have a similar meterpreter experience in our reverse tcp shell pr
 <details>
 <summary>To Manual download the CmdLet for Local Tests, execute:</summary><br />
 
-        PS C:\> iwr -Uri https://raw.githubusercontent.com/r00t-3xp10it/redpill/bin/redpill.ps1 -OutFile redpill.ps1
+        PS C:\> iwr -Uri https://raw.githubusercontent.com/r00t-3xp10it/redpill/redpill.ps1 -OutFile redpill.ps1
 
 </details>
 
