@@ -3,6 +3,16 @@
 
 <br />
 
+[![Version](https://img.shields.io/badge/redpill-1.2.5-brightgreen.svg?maxAge=259200)]()
+[![Stage](https://img.shields.io/badge/Release-Beta-orange.svg)]()
+[![Build](https://img.shields.io/badge/Supported_OS-Windows-orange.svg)]()
+![licence](https://img.shields.io/badge/license-GPLv3-brightgreen.svg)
+![lastupdated](https://img.shields.io/aur/last-modified/redpill)
+![languages](https://img.shields.io/github/languages/count/r00t-3xp10it/redpill)
+![Open issues](https://img.shields.io/github/issues/r00t-3xp10it/redpill?color=red&label=open%20issues)
+
+<br />
+
 ## :octocat: Description
 The redpill project aims to assist reverse tcp shells in post-exploration tasks. Often in redteam engagements we need<br />
 to use unconventional ways to access target system, such as reverse tcp shells (<b><i>not metasploit</i></b>) in order to bypass the<br />
