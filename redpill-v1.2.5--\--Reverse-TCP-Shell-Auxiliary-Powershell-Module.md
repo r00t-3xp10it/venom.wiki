@@ -136,7 +136,7 @@ The goal is to have a similar meterpreter experience in our reverse tcp shell co
 
      PS C:\> .\redpill.ps1 -WifiPasswords Dump
 
-![help4](https://user-images.githubusercontent.com/23490060/106376060-73d5e880-6389-11eb-9e2f-5d66c18fbd43.png)
+![wifidump](https://user-images.githubusercontent.com/23490060/107768059-c7531980-6d2d-11eb-9f2a-2e2f2e649f56.png)
 
 </details>
 
