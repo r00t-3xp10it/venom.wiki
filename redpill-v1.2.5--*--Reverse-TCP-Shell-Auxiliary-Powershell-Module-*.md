@@ -68,7 +68,7 @@ The goal is to have a similar meterpreter experience in our reverse tcp shell co
 |-MsgBox| "Hello World." |Spawns "Hello World." msgBox on local host {wscriptComObject}|
 |-SpeakPrank| "Hello World." |Make remote host speak user input sentence {prank}|
 |-NetTrace| Enum |Agressive Enumeration with the help of netsh {native}|
-|-PingSweep| Enum |Enumerate Active IP Address on Local Lan|
+|-PingSweep| Enum |Enumerate Active IP Address and open ports on Local Lan|
 
 <br />
 
