@@ -166,7 +166,7 @@ The goal is to have a similar meterpreter experience in our reverse tcp shell pr
 
      [SKYNET] C:\Users\pedro\AppData\Local\Temp> powershell -File redpill.ps1 -Help [ Parameter Name ]
 
-![help3](https://user-images.githubusercontent.com/23490060/106375945-91ef1900-6388-11eb-8141-eb7efbd32bcf.png)
+![Parametershelp](https://user-images.githubusercontent.com/23490060/107767610-1e0c2380-6d2d-11eb-946e-ce4988087dca.png)
 
 <br />
 
@@ -174,7 +174,7 @@ The goal is to have a similar meterpreter experience in our reverse tcp shell pr
 
      [SKYNET] C:\Users\pedro\AppData\Local\Temp> powershell -File redpill.ps1 -WifiPasswords Dump
 
-![Parametershelp](https://user-images.githubusercontent.com/23490060/107767610-1e0c2380-6d2d-11eb-946e-ce4988087dca.png)
+![wifidump](https://user-images.githubusercontent.com/23490060/107768059-c7531980-6d2d-11eb-9f2a-2e2f2e649f56.png)
 
 </details>
 
