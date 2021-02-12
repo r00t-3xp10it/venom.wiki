@@ -96,7 +96,7 @@ The goal is to have a similar meterpreter experience in our reverse tcp shell co
 
 1º - Download CmdLet from venom GitHub repository to <b><i>'Local Disk'</i></b>
 
-        PS C:\> iwr -Uri https://raw.githubusercontent.com/r00t-3xp10it/venom/master/bin/redpill/redpill.ps1 -OutFile redpill.ps1
+        PS C:\> iwr -Uri https://raw.githubusercontent.com/r00t-3xp10it/redpill/bin/redpill.ps1 -OutFile $env:TMP\redpill.ps1
 
 <br />
 
@@ -183,7 +183,7 @@ The goal is to have a similar meterpreter experience in our reverse tcp shell co
 <details>
 <summary>To Manual download the CmdLet for Local Tests, execute:</summary><br />
 
-     PS C:\> iwr -Uri https://raw.githubusercontent.com/r00t-3xp10it/venom/master/bin/redpill/redpill.ps1 -OutFile redpill.ps1
+        PS C:\> iwr -Uri https://raw.githubusercontent.com/r00t-3xp10it/redpill/bin/redpill.ps1 -OutFile $env:TMP\redpill.ps1
 
 </details>
 
