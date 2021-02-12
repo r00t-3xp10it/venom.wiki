@@ -21,7 +21,7 @@ The goal is to have a similar meterpreter experience in our reverse tcp shell pr
 |Bin|Contains redpill main PS modules|Sysinfo \| GetConnections \| Persiste \| Keylogger \| etc.|
 |Bypass|Contains redpill bypass scripts|Manual Download/Execution required|
 |modules|Contains redpill PS modules|Sherlock \| CredsPhish \| Webserver \| StartWebServer \| etc.|
-|utils|Contains redpill PS utils|Convert BAT \| PS1 scripts to binary.EXE {manual exec}|
+|utils|Contains redpill BAT \| PS utils scripts|Convert BAT \| PS1 scripts to binary.EXE {manual exec}|
 
 <br />
 
