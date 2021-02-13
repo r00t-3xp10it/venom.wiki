@@ -133,7 +133,8 @@ The goal is to have a similar meterpreter experience in our reverse tcp shell pr
 
 5º - Access <b><i>[ -WifiPasswords ]</i></b> Detailed Parameter Help
 
-     PS C:\> .\redpill.ps1 -Help [ Parameter Name ]
+     Syntax : .\redpill.ps1 -Help [ Parameter Name ]
+     Example: .\redpill.ps1 -Help WifiPasswords
 
 ![Parametershelp](https://user-images.githubusercontent.com/23490060/107767610-1e0c2380-6d2d-11eb-946e-ce4988087dca.png)
 
@@ -141,7 +142,8 @@ The goal is to have a similar meterpreter experience in our reverse tcp shell pr
 
 6º - Running <b><i>[ -WifiPasswords ] [ Dump ]</i></b> Module 
 
-     PS C:\> .\redpill.ps1 -WifiPasswords Dump
+     Syntax : .\redpill.ps1 [ -Parameter Name ] [ @argument ]
+     Example: .\redpill.ps1 -WifiPasswords Dump
 
 ![wifidump](https://user-images.githubusercontent.com/23490060/107768059-c7531980-6d2d-11eb-9f2a-2e2f2e649f56.png)
 
@@ -171,7 +173,7 @@ The goal is to have a similar meterpreter experience in our reverse tcp shell pr
 
 2º - Access <b><i>[ -WifiPasswords ]</i></b> Detailed Parameter Help
 
-     [SKYNET] C:\Users\pedro\AppData\Local\Temp> powershell -File redpill.ps1 -Help [ Parameter Name ]
+     [SKYNET] C:\Users\pedro\AppData\Local\Temp> powershell -File redpill.ps1 -Help WifiPasswords
 
 ![Parametershelp](https://user-images.githubusercontent.com/23490060/107767610-1e0c2380-6d2d-11eb-946e-ce4988087dca.png)
 
