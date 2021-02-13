@@ -207,6 +207,8 @@ The goal is to have a similar meterpreter experience in our reverse tcp shell pr
 |<b><i>@youhacker55|For All the help Debugging this cmdlet (Testing BETA version)|Windows 7 x64bits</b>|
 |<b><i>@Shanty_Damayanti|For All the help Debugging this cmdlet (amsi string detection bypasses)|Windows 10 x64bits</b>|
 
+![pingverbose](https://user-images.githubusercontent.com/23490060/107841656-87834500-6db4-11eb-953c-22e2322577b6.png)
+
 <br />
 
 ## SuspiciousShellActivity - RedTeam @2021
