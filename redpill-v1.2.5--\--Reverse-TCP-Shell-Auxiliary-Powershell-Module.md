@@ -67,6 +67,7 @@ The goal is to have a similar meterpreter experience in our reverse tcp shell pr
 |-GetPasswords| Enum \| Dump |Enumerate passwords of diferent locations {Store\|Regedit\|Disk}|
 |-WifiPasswords| Dump \| ZipDump |Enum Available SSIDs OR ZipDump All Wifi passwords|
 |-EOP| Enum \| Verbose |Find Missing Software Patchs for Privilege Escalation|
+|-ADS| Enum \| Create \| Exec |Hidde scripts {txt|bat|ps1|exe} on $DATA records (ADS)|
 |-BruteZip| $Env:TMP\archive.zip |Brute force sellected Zip archive with the help of 7z.exe|
 |-Upload| script.ps1|Upload script.ps1 from attacker apache2 webroot|
 |-Persiste| $Env:TMP\Script.ps1 |Persiste script.ps1 on every startup {BeaconHome}|
