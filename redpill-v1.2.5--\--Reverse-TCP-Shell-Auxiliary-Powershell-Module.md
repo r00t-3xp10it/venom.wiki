@@ -77,6 +77,7 @@ The goal is to have a similar meterpreter experience in our reverse tcp shell pr
 |-SpeakPrank| "Hello World." |Make remote host speak user input sentence {prank}|
 |-NetTrace| Enum |Agressive Enumeration with the help of netsh {native}|
 |-PingSweep| Enum |Enumerate Active IP Address and open ports on Local Lan|
+|-PsToExe| Create |Converts powershell scripts to standalone executables|
 
 <br />
 
