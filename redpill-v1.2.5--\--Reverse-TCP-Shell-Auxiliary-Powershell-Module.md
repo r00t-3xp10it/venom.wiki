@@ -28,6 +28,7 @@ The goal is to have a similar meterpreter experience in our reverse tcp shell pr
 |Bin|Contains redpill main PS modules|Sysinfo \| GetConnections \| Persiste \| Keylogger \| etc.|
 |Bypass|Contains redpill bypass scripts|Manual Download/Execution required|
 |modules|Contains redpill PS modules|Sherlock \| CredsPhish \| Webserver \| StartWebServer \| etc.|
+|Utils|Contains BAT \| PS1 scripts| Manual execution required|
 
 <br />
 
